@@ -5,6 +5,8 @@ name: Kemas Griya
 on:
   push: { branches: [main] }
   workflow_dispatch:
+    inputs:
+      pc: { description: 'Buat juga .exe', type: boolean, default: true }
 permissions: { contents: read }
 concurrency: { group: '${{ github.workflow }}-${{ github.ref }}-${{ github.event_name }}', cancel-in-progress: true }
 
@@ -36,7 +38,7 @@ jobs:
 
   pc:
     needs: web
-    if: github.event_name == 'workflow_dispatch'
+    if: github.event_name == 'workflow_dispatch' && inputs.pc
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
@@ -75,7 +77,10 @@ jobs:
           GRIYA_SANDI: ${{ secrets.GRIYA_SANDI }}
         run: |
           if [ -n "$KEYSTORE" ]; then echo "$KEYSTORE" | base64 -d > "$RUNNER_TEMP/griya.jks"; export GRIYA_KEYSTORE="$RUNNER_TEMP/griya.jks"; fi
-          chmod +x gradlew && ./gradlew --no-daemon assembleRelease
-      - run: cp mobile/android/app/build/outputs/apk/release/*.apk "Griya-Android.apk"
+          chmod +x gradlew && ./gradlew --no-daemon assembleRelease assembleDebug
+      - run: cp mobile/android/app/build/outputs/apk/release/*.apk Griya-Android.apk && cp mobile/android/app/build/outputs/apk/debug/*.apk Griya-Uji.apk
       - uses: actions/upload-artifact@v4
         with: { name: android, path: Griya-Android.apk, compression-level: 0 }
+      # sama isinya, tetapi bisa diperiksa dari luar; hanya untuk uji-android.yml
+      - uses: actions/upload-artifact@v4
+        with: { name: android-uji, path: Griya-Uji.apk, compression-level: 0, retention-days: 3 }

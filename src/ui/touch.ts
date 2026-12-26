@@ -2,8 +2,9 @@
 import type { Ctx, Dirty, Part } from './context';
 import { h, show } from './dom';
 import { icon } from './icons';
+import { isPhone } from '../platform';
 
-export const isTouch = (): boolean => matchMedia('(pointer: coarse) and (hover: none)').matches;
+export const isTouch = isPhone;
 /** Ukuran dasar huruf supaya antarmuka desktop muat di layar ponsel mendatar. */
 export function touchScale(): number {
   if (!isTouch()) return 1;

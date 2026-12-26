@@ -1,6 +1,7 @@
 /** Mesin render: menyatukan kamera, langit, cuaca, bayangan, pasca-proses, dan loop frame. */
 import * as THREE from 'three';
 import type { CameraMode, Engine, FrameStats, Quality, Vec3, WeatherKind } from '../contracts';
+import { isPhone } from '../platform';
 import { CameraRig } from './cameras';
 import { PostPipeline } from './post';
 import { DynamicResolution, FrameTimes, GpuTimer, QUALITY, detectQuality, gpuName, type QualitySettings } from './quality';
@@ -49,7 +50,7 @@ export function createEngine(canvas: HTMLCanvasElement): GriyaEngine {
   const gpu = gpuName(gl);
   const nav = navigator as Navigator & { deviceMemory?: number };
   let quality: Quality = detectQuality(gpu, {
-    memoryGB: nav.deviceMemory, cores: nav.hardwareConcurrency, mobile: matchMedia('(pointer: coarse) and (hover: none)').matches,
+    memoryGB: nav.deviceMemory, cores: nav.hardwareConcurrency, mobile: isPhone(),
   });
   let settings = QUALITY[quality];
 

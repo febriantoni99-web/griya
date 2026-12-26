@@ -3,6 +3,9 @@ interface Bridge { isNativePlatform?(): boolean; Plugins?: Record<string, Record
 const native = (): Bridge | null => { const c = (globalThis as { Capacitor?: Bridge }).Capacitor; return c?.isNativePlatform?.() ? c : null; };
 export const platform = (): 'web' | 'pc' | 'android' => (native() ? 'android' : location.protocol === 'griya:' ? 'pc' : 'web');
 
+/** Ponsel atau tablet: kendali sentuh dan mutu gambar ringan. Aplikasi Android selalu dianggap ponsel, apa pun jawaban media query-nya. */
+export const isPhone = (): boolean => platform() === 'android' || matchMedia('(pointer: coarse) and (hover: none)').matches || (navigator.maxTouchPoints > 0 && /Android|iPhone|iPad/.test(navigator.userAgent));
+
 /** Simpan berkas ke perangkat. Di Android lewat lembar Bagikan, karena WebView tidak punya unduhan. */
 export async function saveFile(name: string, data: Blob): Promise<void> {
   const c = native();
