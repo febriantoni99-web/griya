@@ -331,6 +331,8 @@ export interface Engine {
   /** titik pandang dan jarak kamera orbit saat ini (dunia) */
   view(): { x: number; z: number; dist: number; yaw: number };
   focus(target: Vec3, distance?: number): void;
+  /** ponsel: periksa beberapa detik ke depan apakah gambar membeku, dan pulihkan bila ya. healed = berapa kali dipulihkan */
+  watch(): void; readonly healed: number; frameAlive(): boolean;
   /** layar sentuh: menjawab apakah satu jari di titik ini milik alat; tuas jalan -1..1 */
   setTouch(tool: (x: number, y: number) => boolean): void; walkStick(x: number, y: number): void;
   /** tinggi titik pandang tanpa mengubah arah, posisi, dan jarak (dipakai saat berganti lantai) */

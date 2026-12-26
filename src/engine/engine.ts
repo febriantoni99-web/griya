@@ -166,7 +166,16 @@ export function createEngine(canvas: HTMLCanvasElement): GriyaEngine {
     sample.cpuMs = cpuMs;
     if (dyn.push(sample)) post.scale = dyn.scale;
     frame++;
+    if (jadwal.length && now >= jadwal[0]) { jadwal.shift(); if (!post.alive()) { pulih++; applyQuality(); } }
   }
+
+  /**
+   * Penjaga gambar di ponsel. Pada sebagian peluncuran di Android target gambar berhenti menerima gambar baru tanpa galat apa pun,
+   * sehingga layar membeku pada bingkai lama. Membuat ulang targetnya selalu memulihkan, jadi beberapa detik setelah dunia dimuat,
+   * ukuran berubah, atau aplikasi dibuka kembali, target itu diuji.
+   */
+  let jadwal: number[] = [], pulih = 0;
+  function watch(): void { if (phone) { const t = performance.now(); jadwal = [2500, 6000, 12000, 25000, 50000].map((d) => t + d); } }
 
   function start(): void {
     if (running) return;
@@ -179,11 +188,11 @@ export function createEngine(canvas: HTMLCanvasElement): GriyaEngine {
     cancelAnimationFrame(raf);
   }
 
-  const observer = new ResizeObserver(() => { resized = true; });
+  const observer = new ResizeObserver(() => { resized = true; watch(); });
   observer.observe(canvas);
   const onDpr = () => { resized = true; };
   window.addEventListener('resize', onDpr);
-  const onVisible = () => { last = 0; }; // jeda tab bukan frame lambat
+  const onVisible = () => { last = 0; if (!document.hidden) watch(); }; // jeda tab bukan frame lambat
   document.addEventListener('visibilitychange', onVisible);
 
   const onLost = (e: Event) => { e.preventDefault(); lost = true; };
@@ -253,6 +262,7 @@ export function createEngine(canvas: HTMLCanvasElement): GriyaEngine {
     view() { const p = rig.pose; return { x: p.x, z: p.z, dist: p.dist, yaw: p.yaw }; },
     focus(t: Vec3, d?: number) { rig.focus(t, d); },
     setTouch(fn) { rig.touchTool = fn; },
+    watch, frameAlive: () => post.alive(), get healed() { return pulih; },
     walkStick(x, y) { rig.stick.x = x; rig.stick.y = y; },
     setFocusHeight(y: number) { rig.setHeight(y); },
     setTime(h) {

@@ -107,7 +107,7 @@ export async function createGame(canvas: HTMLCanvasElement, progress: Progress):
     game.setActiveCharacter(Object.keys(state.characters)[0] ?? null);
     game.setMode('live');
     if (next !== 'live') game.setMode(next);
-    emit('loaded');
+    emit('loaded'); engine.watch();
   }
 
   const makeSave = (name: string, id: Id): SaveFile => ({

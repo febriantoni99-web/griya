@@ -362,6 +362,21 @@ export class PostPipeline {
     r.autoClear = auto;
   }
 
+  /** false bila target adegan membeku: dua warna berbeda dituang bergantian, dan hasil bacanya harus ikut berbeda. */
+  alive(): boolean {
+    const rt = new THREE.WebGLRenderTarget(4, 4, { depthBuffer: false, generateMipmaps: false }), px = new Uint8Array(4), kosong = new THREE.Scene(), cam = new THREE.Camera();
+    const baca = (hex: number): number[] => {
+      kosong.background = new THREE.Color(hex);
+      this.render(kosong, cam, rt, 4, 4, 1);
+      this.renderer.readRenderTargetPixels(rt, 1, 1, 1, 1, px);
+      return [px[0], px[1], px[2]];
+    };
+    const p = baca(0x203048), q = baca(0xc0a060);
+    this.renderer.setRenderTarget(null);
+    rt.dispose();
+    return Math.abs(p[0] - q[0]) + Math.abs(p[1] - q[1]) + Math.abs(p[2] - q[2]) > 60;
+  }
+
   private draw(m: THREE.Material, target: THREE.WebGLRenderTarget | null): void {
     this.renderer.setRenderTarget(target);
     this.quad.material = m;
