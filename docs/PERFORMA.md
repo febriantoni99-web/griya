@@ -9,7 +9,7 @@ Cara ukur sama dengan versi 0.3: Medium, 1920×1080, resolusi dinamis, GPU mulai
 | Metropolitan | Kota | 49,9 | 33,4 ms | 18,6 ms | 4,2 ms | 0,65 | 63 |
 | Metropolitan | Hidup | 53,5 | 33,3 ms | 21,6 ms | 48,7 ms | 0,7 | 377 |
 
-Target 60 FPS tetap belum tercapai di Metropolitan. Kota contohnya dibuat ulang untuk versi ini, jadi angkanya tidak persis sebanding dengan tabel 0.3. Ponsel Android belum pernah diukur.
+Target 60 FPS tetap belum tercapai di Metropolitan. Kota contohnya dibuat ulang untuk versi ini, jadi angkanya tidak persis sebanding dengan tabel 0.3. Ponsel Android sungguhan belum pernah diukur; emulator (3-13 FPS) menggambar dengan CPU, jadi angkanya tidak mewakili ponsel.
 
 ## Versi 0.3: Mode Kota (26 Desember 2026)
 

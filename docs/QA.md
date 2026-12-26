@@ -24,7 +24,8 @@ Uji browser memakai build produksi di Edge tanpa jendela, GTX 1050.
 | Uji | Hasil |
 |---|---|
 | `scripts/qa/android.mjs`: APK di emulator Android 14 tanpa internet; rumah, kota, mutu Low dan Medium, simpan, tutup, buka lagi ([rumah](qa/android-hidup.png), [kota](qa/android-kota.png)) | 10 dari 10 |
-| Pemasang `.exe`: dipasang diam-diam, diuji, lalu dilepas | 8 dari 8 |
+| Pemasang `.exe`: dipasang diam-diam, diuji, lalu dilepas | 8 dari 8 (berkas sebelum bangun ulang terakhir; isi `Griya.exe` akhir diuji langsung, 8 dari 8) |
+| `scripts/qa/pulih.mjs low`: konteks grafis hilang lalu kembali, di laptop | 5 dari 5 |
 | `scripts/qa/pc.mjs` pada `Griya.exe` terpasang: buka, kota contoh, simpan, tutup, lanjutkan, tanpa permintaan internet | 8 dari 8 |
 | `scripts/qa/pc.mjs` pada versi portabel | Semua langkah permainan lulus; perlu 47 detik untuk terbuka karena mengekstrak isinya lebih dulu |
 | `scripts/qa/luring.mjs`: simpan 1.910 berkas, matikan server, buka lagi, jalankan kota contoh | 6 dari 6 |
@@ -32,7 +33,7 @@ Uji browser memakai build produksi di Edge tanpa jendela, GTX 1050.
 
 Uji Android berjalan di emulator (Android 14, WebView Chrome 113, gambar dihitung CPU) lewat `.github/workflows/uji-android.yml`, dengan internet emulator dimatikan. **Belum pernah dicoba di ponsel sungguhan**, jadi FPS dan suhu di ponsel belum diketahui.
 
-Bug yang ditemukan di Android: antarmuka berukuran desktop karena media query emulator menjawab "bukan layar sentuh" (`src/platform.ts`), dan dunia 3D kosong pada mutu Low sesudah layar berubah menjadi layar penuh. Setelah mutu Low di ponsel memakai jalur MSAA yang sama dengan Medium (`src/engine/engine.ts`), uji yang sama lulus; sebab pastinya di dalam penggambar emulator tidak ditemukan.
+Bug yang ditemukan di Android: antarmuka berukuran desktop karena media query emulator menjawab "bukan layar sentuh" (`src/platform.ts`), dan pada sebagian peluncuran dunia 3D membeku pada bingkai pertama tanpa galat apa pun. Sebab pastinya di dalam penggambar emulator tidak ditemukan. Yang dipasang adalah penjaga (`PostPipeline.alive()` dan `watch()` di `src/engine`): target gambar diuji setelah memuat, berubah ukuran, atau aplikasi dibuka kembali, dan dibuat ulang bila beku. Pada dua emulator yang masing-masing membuka aplikasi tujuh kali, 14 dari 14 tampil benar, dan pada 10 di antaranya penjaga itu sempat memulihkan gambar.
 
 Bug lain yang ditemukan: pekerja luring memindai seluruh simpanan untuk tiap permintaan, sehingga kota contoh tidak selesai dimuat tanpa internet; diperbaiki di `web/sw.js`.
 

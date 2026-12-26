@@ -72,6 +72,9 @@ Hasilnya ada di `dist/` dan dapat ditaruh di hosting statis mana pun. Hanya aset
 | `node scripts/qa/kota-fps.mjs 0,2,4 city,live` | FPS tiap era, menunggu GPU dingin lebih dulu |
 | `node scripts/qa/kota-rel.mjs 4` | Kereta, MRT, perlintasan, bus di halte, warga naik, dan alat rel |
 | `node scripts/qa/sentuh.mjs` | Layar sentuh berukuran ponsel: geser, cubit, puntir, menggambar, tuas jalan |
+| `node scripts/qa/pc.mjs <Griya.exe>` | Aplikasi PC: buka, main, simpan, tutup, lanjutkan, tanpa internet |
+| `node scripts/qa/luring.mjs` | Versi web tanpa internet, dengan server yang benar-benar dimatikan |
+| `node scripts/qa/pulih.mjs low` | Gambar kembali setelah konteks grafis hilang |
 | `node scripts/qa/aksesori.mjs` | Aksesori kerja pada tokoh |
 | `node scripts/qa/kota-bagian.mjs 4 city` | Draw call dan segitiga tiap bagian adegan |
 | `node scripts/qa/aset.mjs` | Setiap GLB dimuat di game, komponen dibeli lewat katalog |
