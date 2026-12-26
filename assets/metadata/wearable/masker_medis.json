@@ -1,0 +1,48 @@
+{
+ "id": "masker_medis",
+ "name": "Masker Medis",
+ "pack": "wearable",
+ "category": "wajah",
+ "placement": "ground",
+ "dims": [
+  0.1688,
+  0.1214,
+  0.1616
+ ],
+ "bbox": {
+  "min": [
+   -0.0841,
+   -0.118,
+   -0.1016
+  ],
+  "max": [
+   0.0847,
+   0.0034,
+   0.06
+  ]
+ },
+ "price": 5000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "cat_biru_langit",
+  "plastik_putih",
+  "kain_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/masker_medis.glb",
+ "thumb": "/assets/thumbnails/wearable/masker_medis.png",
+ "blend": "/assets/source-blender/wearable/masker_medis.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 418
+  }
+ ],
+ "version": 1
+}

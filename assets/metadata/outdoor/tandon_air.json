@@ -1,0 +1,100 @@
+{
+ "id": "tandon_air",
+ "name": "Tandon Air 550 L & Menara",
+ "pack": "outdoor",
+ "category": "utilitas_air",
+ "placement": "ground",
+ "dims": [
+  1.1989,
+  3.0734,
+  1.2089
+ ],
+ "bbox": {
+  "min": [
+   -0.611,
+   -0.0004,
+   -0.5879
+  ],
+  "max": [
+   0.5879,
+   3.073,
+   0.621
+  ]
+ },
+ "price": 3250000,
+ "styles": [
+  "kampung",
+  "minimalis"
+ ],
+ "tags": [
+  "sumber:air",
+  "kapasitas:550"
+ ],
+ "materials": [
+  "beton_ekspos",
+  "baja_hitam",
+  "dek_kayu",
+  "plastik_biru",
+  "plastik_putih",
+  "stainless",
+  "plastik_hitam",
+  "kuningan",
+  "plastik_merah"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    1.5,
+    -0.0
+   ],
+   "size": [
+    1.24,
+    3.0,
+    1.24
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "air_keluar",
+   "type": "air",
+   "pos": [
+    0.2,
+    0.3,
+    0.56
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  }
+ ],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": -2
+ },
+ "clearance": {
+  "front": 0.5
+ },
+ "glb": "/assets/game-glb/outdoor/tandon_air.glb",
+ "thumb": "/assets/thumbnails/outdoor/tandon_air.png",
+ "blend": "/assets/source-blender/outdoor/tandon_air.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 7240
+  },
+  {
+   "level": 1,
+   "tris": 3150
+  },
+  {
+   "level": 2,
+   "tris": 1066
+  }
+ ],
+ "version": 1
+}

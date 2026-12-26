@@ -1,0 +1,97 @@
+{
+ "id": "rak_gantung_heksagon",
+ "name": "Rak Gantung Sarang Lebah",
+ "pack": "living",
+ "category": "rak_dinding",
+ "placement": "wall",
+ "dims": [
+  1.006,
+  0.872,
+  0.1863
+ ],
+ "bbox": {
+  "min": [
+   -0.503,
+   -0.0,
+   0.001
+  ],
+  "max": [
+   0.503,
+   0.872,
+   0.1873
+  ]
+ },
+ "price": 420000,
+ "styles": [
+  "scandinavian",
+  "minimalis"
+ ],
+ "tags": [
+  "rak",
+  "gantung",
+  "dinding",
+  "pasang:1.35"
+ ],
+ "materials": [
+  "kayu_pinus",
+  "cat_hijau_sage",
+  "cat_terakota",
+  "daun_hijau",
+  "daun_muda",
+  "plastik_biru",
+  "kertas",
+  "kain_krem",
+  "kain_putih",
+  "kain_hijau",
+  "cat_kuning",
+  "keramik_putih",
+  "karet_hitam"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.436,
+    0.0941
+   ],
+   "size": [
+    1.006,
+    0.872,
+    0.1863
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 7
+ },
+ "glb": "/assets/game-glb/living/rak_gantung_heksagon.glb",
+ "thumb": "/assets/thumbnails/living/rak_gantung_heksagon.png",
+ "blend": "/assets/source-blender/living/rak_gantung_heksagon.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2418
+  },
+  {
+   "level": 1,
+   "tris": 1040
+  },
+  {
+   "level": 2,
+   "tris": 626
+  }
+ ],
+ "version": 1,
+ "surfaces": [
+  [
+   0.218,
+   0.012,
+   0.388,
+   0.12,
+   0.016
+  ]
+ ]
+}

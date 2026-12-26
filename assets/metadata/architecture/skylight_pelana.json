@@ -1,0 +1,70 @@
+{
+ "id": "skylight_pelana",
+ "name": "Skylight Pelana Kaca",
+ "pack": "architecture",
+ "category": "skylight",
+ "placement": "floor",
+ "dims": [
+  1.84,
+  0.6446,
+  1.14
+ ],
+ "bbox": {
+  "min": [
+   -0.92,
+   -0.0,
+   -0.57
+  ],
+  "max": [
+   0.92,
+   0.6446,
+   0.57
+  ]
+ },
+ "price": 5900000,
+ "styles": [
+  "industrial",
+  "minimalis",
+  "klasik"
+ ],
+ "tags": [
+  "skylight",
+  "atap",
+  "cahaya"
+ ],
+ "materials": [
+  "beton_halus",
+  "baja_hitam",
+  "kaca_bening"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.3223,
+    -0.0
+   ],
+   "size": [
+    1.84,
+    0.6446,
+    1.14
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 6
+ },
+ "glb": "/assets/game-glb/architecture/skylight_pelana.glb",
+ "thumb": "/assets/thumbnails/architecture/skylight_pelana.png",
+ "blend": "/assets/source-blender/architecture/skylight_pelana.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 852
+  }
+ ],
+ "version": 1
+}

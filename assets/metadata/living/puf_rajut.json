@@ -1,0 +1,98 @@
+{
+ "id": "puf_rajut",
+ "name": "Puf Rajut Kepang",
+ "pack": "living",
+ "category": "puf",
+ "placement": "floor",
+ "dims": [
+  0.582,
+  0.374,
+  0.5756
+ ],
+ "bbox": {
+  "min": [
+   -0.291,
+   0.0,
+   -0.2878
+  ],
+  "max": [
+   0.291,
+   0.374,
+   0.2878
+  ]
+ },
+ "price": 480000,
+ "styles": [
+  "scandinavian",
+  "tropis"
+ ],
+ "tags": [
+  "duduk",
+  "puf",
+  "rajut"
+ ],
+ "materials": [
+  "kain_krem"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.19,
+    -0.0
+   ],
+   "size": [
+    0.5,
+    0.38,
+    0.5
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "duduk_1",
+   "actions": [
+    "sit",
+    "relax",
+    "play"
+   ],
+   "pos": [
+    0,
+    0.375,
+    0
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    0,
+    0,
+    0.61
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "kenyamanan": 7,
+  "comfort": 4,
+  "beauty": 5
+ },
+ "glb": "/assets/game-glb/living/puf_rajut.glb",
+ "thumb": "/assets/thumbnails/living/puf_rajut.png",
+ "blend": "/assets/source-blender/living/puf_rajut.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 9256
+  },
+  {
+   "level": 1,
+   "tris": 4656
+  },
+  {
+   "level": 2,
+   "tris": 3248
+  }
+ ],
+ "version": 1
+}

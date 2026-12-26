@@ -1,0 +1,150 @@
+{
+ "id": "ranjang_kelambu",
+ "name": "Ranjang Bertiang Kelambu",
+ "pack": "bedroom",
+ "category": "ranjang",
+ "placement": "floor",
+ "dims": [
+  1.9012,
+  2.215,
+  2.3118
+ ],
+ "bbox": {
+  "min": [
+   -0.9542,
+   0.0,
+   -1.1559
+  ],
+  "max": [
+   0.947,
+   2.215,
+   1.1559
+  ]
+ },
+ "price": 12500000,
+ "styles": [
+  "klasik",
+  "tropis"
+ ],
+ "tags": [
+  "tidur",
+  "jati",
+  "kelambu",
+  "queen"
+ ],
+ "materials": [
+  "kayu_mahoni",
+  "kain_putih",
+  "kain_batik",
+  "kayu_pinus",
+  "kain_krem"
+ ],
+ "colliders": [
+  {
+   "center": [
+    -0.0036,
+    1.1075,
+    -0.0
+   ],
+   "size": [
+    1.9012,
+    2.215,
+    2.3118
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "kepala",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -1.09
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "tidur_kiri",
+   "actions": [
+    "sleep",
+    "nap",
+    "relax"
+   ],
+   "pos": [
+    -0.42,
+    0.55,
+    -0.05
+   ],
+   "facing": 0.0,
+   "pose": "lie",
+   "approach": [
+    -1.24,
+    0,
+    -0.05
+   ]
+  },
+  {
+   "id": "tidur_kanan",
+   "actions": [
+    "sleep",
+    "nap",
+    "relax"
+   ],
+   "pos": [
+    0.42,
+    0.55,
+    -0.05
+   ],
+   "facing": 0.0,
+   "pose": "lie",
+   "approach": [
+    1.24,
+    0,
+    -0.05
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "energi": 62,
+  "kenyamanan": 27,
+  "comfort": 9,
+  "beauty": 11
+ },
+ "clearance": {
+  "front": 0.6,
+  "left": 0.6,
+  "right": 0.6
+ },
+ "glb": "/assets/game-glb/bedroom/ranjang_kelambu.glb",
+ "thumb": "/assets/thumbnails/bedroom/ranjang_kelambu.png",
+ "blend": "/assets/source-blender/bedroom/ranjang_kelambu.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 10480
+  },
+  {
+   "level": 1,
+   "tris": 5299
+  },
+  {
+   "level": 2,
+   "tris": 2958
+  }
+ ],
+ "version": 1,
+ "previews": [
+  "/assets/previews/bedroom/ranjang_kelambu_depan.png",
+  "/assets/previews/bedroom/ranjang_kelambu_samping.png",
+  "/assets/previews/bedroom/ranjang_kelambu_belakang.png",
+  "/assets/previews/bedroom/ranjang_kelambu_atas.png"
+ ]
+}

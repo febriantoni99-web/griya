@@ -1,0 +1,62 @@
+{
+ "id": "buldoser",
+ "name": "Buldoser",
+ "pack": "vehicle",
+ "category": "alat_berat",
+ "placement": "ground",
+ "dims": [
+  3.35,
+  3.03,
+  5.25
+ ],
+ "bbox": {
+  "min": [
+   -1.675,
+   0.0,
+   -2.6
+  ],
+  "max": [
+   1.675,
+   3.03,
+   2.65
+  ]
+ },
+ "price": 1850000000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "proyek"
+ ],
+ "materials": [
+  "karet_hitam",
+  "baja_hitam",
+  "bunga_kuning",
+  "plastik_hitam",
+  "aluminium",
+  "krom",
+  "lampu_putih",
+  "plastik_merah"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/buldoser.glb",
+ "thumb": "/assets/thumbnails/vehicle/buldoser.png",
+ "blend": "/assets/source-blender/vehicle/buldoser.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1960
+  },
+  {
+   "level": 1,
+   "tris": 750
+  },
+  {
+   "level": 2,
+   "tris": 250
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,69 @@
+{
+ "id": "truk_molen",
+ "name": "Truk Molen",
+ "pack": "vehicle",
+ "category": "niaga",
+ "placement": "ground",
+ "dims": [
+  2.845,
+  3.64,
+  7.877
+ ],
+ "bbox": {
+  "min": [
+   -1.4225,
+   0.0,
+   -3.85
+  ],
+  "max": [
+   1.4225,
+   3.64,
+   4.027
+  ]
+ },
+ "price": 1150000000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "jalan",
+  "niaga",
+  "proyek"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "cat_putih",
+  "lampu_putih",
+  "krom",
+  "cermin",
+  "plastik_putih",
+  "karet_hitam",
+  "aluminium",
+  "baja_hitam",
+  "cat_abu",
+  "plastik_merah",
+  "bunga_kuning",
+  "plastik_biru"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/truk_molen.glb",
+ "thumb": "/assets/thumbnails/vehicle/truk_molen.png",
+ "blend": "/assets/source-blender/vehicle/truk_molen.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3926
+  },
+  {
+   "level": 1,
+   "tris": 1580
+  },
+  {
+   "level": 2,
+   "tris": 331
+  }
+ ],
+ "version": 1
+}

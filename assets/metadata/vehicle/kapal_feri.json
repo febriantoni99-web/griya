@@ -1,0 +1,63 @@
+{
+ "id": "kapal_feri",
+ "name": "Kapal Feri",
+ "pack": "vehicle",
+ "category": "udara_air",
+ "placement": "ground",
+ "dims": [
+  9.04,
+  13.8,
+  34.2
+ ],
+ "bbox": {
+  "min": [
+   -4.52,
+   -1.5,
+   -18.2
+  ],
+  "max": [
+   4.52,
+   12.3,
+   16.0
+  ]
+ },
+ "price": 86000000000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "air",
+  "umum"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "plastik_merah",
+  "plastik_biru",
+  "plastik_putih",
+  "cat_putih",
+  "kain_hijau",
+  "aluminium",
+  "bunga_kuning"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/kapal_feri.glb",
+ "thumb": "/assets/thumbnails/vehicle/kapal_feri.png",
+ "blend": "/assets/source-blender/vehicle/kapal_feri.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3200
+  },
+  {
+   "level": 1,
+   "tris": 2280
+  },
+  {
+   "level": 2,
+   "tris": 352
+  }
+ ],
+ "version": 1
+}

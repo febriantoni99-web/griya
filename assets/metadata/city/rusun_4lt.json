@@ -1,0 +1,86 @@
+{
+ "id": "rusun_4lt",
+ "name": "Rusun Empat Lantai",
+ "pack": "city",
+ "category": "hunian",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  16.275,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   0.0,
+   -7.8
+  ],
+  "max": [
+   15.8,
+   16.275,
+   7.8
+  ]
+ },
+ "price": 14000000000,
+ "styles": [
+  "tropis",
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:2x1",
+  "rusun",
+  "hunian"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "cat_krem",
+  "cat_hijau_sage",
+  "cat_putih",
+  "plastik_hitam",
+  "kaca_bening",
+  "kayu_mahoni",
+  "cat_terakota",
+  "roster_beton",
+  "lampu_hangat",
+  "kain_biru",
+  "kain_putih",
+  "kain_terakota",
+  "bunga_kuning",
+  "bunga_merah",
+  "genteng_tanah",
+  "kayu_putih",
+  "beton_ekspos",
+  "plastik_biru",
+  "rumput",
+  "pasir",
+  "plastik_merah",
+  "plastik_hijau",
+  "aspal",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/rusun_4lt.glb",
+ "thumb": "/assets/thumbnails/city/rusun_4lt.png",
+ "blend": "/assets/source-blender/city/rusun_4lt.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1880
+  },
+  {
+   "level": 1,
+   "tris": 1516
+  },
+  {
+   "level": 2,
+   "tris": 860
+  }
+ ],
+ "version": 1
+}

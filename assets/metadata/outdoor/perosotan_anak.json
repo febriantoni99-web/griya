@@ -1,0 +1,114 @@
+{
+ "id": "perosotan_anak",
+ "name": "Perosotan Anak",
+ "pack": "outdoor",
+ "category": "permainan",
+ "placement": "ground",
+ "dims": [
+  0.608,
+  1.645,
+  2.6147
+ ],
+ "bbox": {
+  "min": [
+   -0.304,
+   -0.0065,
+   -1.394
+  ],
+  "max": [
+   0.304,
+   1.6385,
+   1.2207
+  ]
+ },
+ "price": 1450000,
+ "styles": [
+  "kampung",
+  "minimalis"
+ ],
+ "tags": [
+  "bermain",
+  "anak",
+  "taman"
+ ],
+ "materials": [
+  "plastik_biru",
+  "plastik_merah",
+  "plastik_hijau",
+  "karet_hitam"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.65,
+    -0.93
+   ],
+   "size": [
+    0.6,
+    1.3,
+    0.95
+   ]
+  },
+  {
+   "center": [
+    0,
+    0.3,
+    0.4
+   ],
+   "size": [
+    0.52,
+    0.6,
+    1.7
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "meluncur",
+   "actions": [
+    "play"
+   ],
+   "pos": [
+    0,
+    1.13,
+    -0.42
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    0,
+    0,
+    -1.72
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "hiburan": 12,
+  "beauty": 2
+ },
+ "clearance": {
+  "front": 0.7,
+  "back": 0.6
+ },
+ "glb": "/assets/game-glb/outdoor/perosotan_anak.glb",
+ "thumb": "/assets/thumbnails/outdoor/perosotan_anak.png",
+ "blend": "/assets/source-blender/outdoor/perosotan_anak.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1912
+  },
+  {
+   "level": 1,
+   "tris": 838
+  },
+  {
+   "level": 2,
+   "tris": 334
+  }
+ ],
+ "version": 1
+}

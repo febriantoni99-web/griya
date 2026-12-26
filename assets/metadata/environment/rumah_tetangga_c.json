@@ -1,0 +1,126 @@
+{
+ "id": "rumah_tetangga_c",
+ "name": "Ruko Tetangga Dua Lantai",
+ "pack": "environment",
+ "category": "rumah_tetangga",
+ "placement": "ground",
+ "dims": [
+  7.337,
+  9.1985,
+  13.1685
+ ],
+ "bbox": {
+  "min": [
+   -3.6685,
+   0.0,
+   -6.7685
+  ],
+  "max": [
+   3.6685,
+   9.1985,
+   6.4
+  ]
+ },
+ "price": 0,
+ "styles": [
+  "minimalis",
+  "kampung"
+ ],
+ "tags": [
+  "tetangga",
+  "ruko"
+ ],
+ "materials": [
+  "beton_halus",
+  "cat_biru_langit",
+  "baja_hitam",
+  "aluminium",
+  "plastik_hitam",
+  "kaca_bening",
+  "stainless",
+  "cat_putih",
+  "kayu_mahoni",
+  "kuningan",
+  "kain_krem",
+  "bata_merah",
+  "cat_arang",
+  "lampu_hangat",
+  "atap_spandek",
+  "ubin_abu_60",
+  "genteng_tanah",
+  "kayu_putih",
+  "baja_putih",
+  "plastik_putih",
+  "daun_hijau",
+  "kain_biru",
+  "kain_terakota",
+  "kain_putih",
+  "paving",
+  "kayu_jati"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    3.5,
+    -1.5
+   ],
+   "size": [
+    6.1,
+    7.0,
+    9.1
+   ]
+  },
+  {
+   "center": [
+    -3.0,
+    0.5,
+    4.65
+   ],
+   "size": [
+    0.2,
+    1.0,
+    3.3
+   ]
+  },
+  {
+   "center": [
+    3.0,
+    0.5,
+    4.65
+   ],
+   "size": [
+    0.2,
+    1.0,
+    3.3
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/environment/rumah_tetangga_c.glb",
+ "thumb": "/assets/thumbnails/environment/rumah_tetangga_c.png",
+ "blend": "/assets/source-blender/environment/rumah_tetangga_c.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 11436
+  },
+  {
+   "level": 1,
+   "tris": 5304
+  },
+  {
+   "level": 2,
+   "tris": 4485
+  }
+ ],
+ "version": 1,
+ "previews": [
+  "/assets/previews/environment/rumah_tetangga_c_depan.png",
+  "/assets/previews/environment/rumah_tetangga_c_samping.png",
+  "/assets/previews/environment/rumah_tetangga_c_belakang.png",
+  "/assets/previews/environment/rumah_tetangga_c_atas.png"
+ ]
+}

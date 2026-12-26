@@ -1,0 +1,75 @@
+{
+ "id": "pos_polisi",
+ "name": "Pos Polisi",
+ "pack": "city",
+ "category": "layanan",
+ "placement": "ground",
+ "dims": [
+  15.5,
+  9.25,
+  15.5
+ ],
+ "bbox": {
+  "min": [
+   -7.75,
+   0.0,
+   -7.75
+  ],
+  "max": [
+   7.75,
+   9.25,
+   7.75
+  ]
+ },
+ "price": 900000000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "keamanan",
+  "era:kampung",
+  "era:kota_kecil"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "rumput",
+  "cat_putih",
+  "genteng_beton",
+  "kayu_putih",
+  "plastik_biru",
+  "cat_arang",
+  "baja_hitam",
+  "kaca_bening",
+  "plastik_merah",
+  "aluminium",
+  "lampu_putih",
+  "kain_putih",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/pos_polisi.glb",
+ "thumb": "/assets/thumbnails/city/pos_polisi.png",
+ "blend": "/assets/source-blender/city/pos_polisi.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1262
+  },
+  {
+   "level": 1,
+   "tris": 605
+  },
+  {
+   "level": 2,
+   "tris": 429
+  }
+ ],
+ "version": 1
+}

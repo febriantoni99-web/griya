@@ -1,0 +1,50 @@
+{
+ "id": "mikrofon",
+ "name": "Mikrofon",
+ "pack": "wearable",
+ "category": "tangan",
+ "placement": "ground",
+ "dims": [
+  0.058,
+  0.1268,
+  0.1749
+ ],
+ "bbox": {
+  "min": [
+   -0.029,
+   -0.034,
+   -0.0445
+  ],
+  "max": [
+   0.029,
+   0.0928,
+   0.1304
+  ]
+ },
+ "price": 850000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "stainless",
+  "plastik_merah",
+  "plastik_putih",
+  "krom"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/mikrofon.glb",
+ "thumb": "/assets/thumbnails/wearable/mikrofon.png",
+ "blend": "/assets/source-blender/wearable/mikrofon.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 280
+  }
+ ],
+ "version": 1
+}

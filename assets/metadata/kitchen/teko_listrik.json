@@ -1,0 +1,81 @@
+{
+ "id": "teko_listrik",
+ "name": "Teko Listrik",
+ "pack": "kitchen",
+ "category": "alat_masak",
+ "placement": "surface",
+ "dims": [
+  0.2395,
+  0.222,
+  0.2422
+ ],
+ "bbox": {
+  "min": [
+   -0.118,
+   0.0,
+   -0.1412
+  ],
+  "max": [
+   0.1215,
+   0.222,
+   0.101
+  ]
+ },
+ "price": 275000,
+ "styles": [
+  "minimalis",
+  "scandinavian"
+ ],
+ "tags": [
+  "dapur",
+  "elektronik",
+  "minum"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "stainless",
+  "plastik_merah"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0017,
+    0.111,
+    -0.0201
+   ],
+   "size": [
+    0.2395,
+    0.222,
+    0.2422
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "utilities": {
+  "watts": 600
+ },
+ "effects": {
+  "comfort": 1,
+  "beauty": 1
+ },
+ "glb": "/assets/game-glb/kitchen/teko_listrik.glb",
+ "thumb": "/assets/thumbnails/kitchen/teko_listrik.png",
+ "blend": "/assets/source-blender/kitchen/teko_listrik.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1504
+  },
+  {
+   "level": 1,
+   "tris": 668
+  },
+  {
+   "level": 2,
+   "tris": 258
+  }
+ ],
+ "version": 1
+}

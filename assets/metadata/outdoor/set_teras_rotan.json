@@ -1,0 +1,161 @@
+{
+ "id": "set_teras_rotan",
+ "name": "Set Meja Kursi Teras Rotan",
+ "pack": "outdoor",
+ "category": "kursi_taman",
+ "placement": "floor",
+ "dims": [
+  1.9787,
+  0.8462,
+  0.7096
+ ],
+ "bbox": {
+  "min": [
+   -0.9893,
+   -0.001,
+   -0.3796
+  ],
+  "max": [
+   0.9894,
+   0.8452,
+   0.33
+  ]
+ },
+ "price": 2750000,
+ "styles": [
+  "tropis",
+  "klasik"
+ ],
+ "tags": [
+  "duduk",
+  "taman",
+  "teras"
+ ],
+ "materials": [
+  "kayu_jati",
+  "rotan",
+  "kain_krem",
+  "kaca_bening",
+  "cat_terakota",
+  "keramik_putih"
+ ],
+ "colliders": [
+  {
+   "center": [
+    -0.68,
+    0.4,
+    -0.06
+   ],
+   "size": [
+    0.62,
+    0.8,
+    0.62
+   ]
+  },
+  {
+   "center": [
+    0.68,
+    0.4,
+    -0.06
+   ],
+   "size": [
+    0.62,
+    0.8,
+    0.62
+   ]
+  },
+  {
+   "center": [
+    0,
+    0.25,
+    0.04
+   ],
+   "size": [
+    0.42,
+    0.5,
+    0.42
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "duduk1",
+   "actions": [
+    "sit",
+    "relax",
+    "drink",
+    "read"
+   ],
+   "pos": [
+    -0.6719,
+    0.45,
+    -0.0417
+   ],
+   "facing": 0.4189,
+   "pose": "sit",
+   "approach": [
+    -0.4034,
+    0,
+    0.5612
+   ]
+  },
+  {
+   "id": "duduk2",
+   "actions": [
+    "sit",
+    "relax",
+    "drink",
+    "read"
+   ],
+   "pos": [
+    0.6719,
+    0.45,
+    -0.0417
+   ],
+   "facing": -0.4189,
+   "pose": "sit",
+   "approach": [
+    0.4034,
+    0,
+    0.5612
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "kenyamanan": 9,
+  "comfort": 6,
+  "beauty": 5
+ },
+ "clearance": {
+  "front": 0.6
+ },
+ "glb": "/assets/game-glb/outdoor/set_teras_rotan.glb",
+ "thumb": "/assets/thumbnails/outdoor/set_teras_rotan.png",
+ "blend": "/assets/source-blender/outdoor/set_teras_rotan.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 5438
+  },
+  {
+   "level": 1,
+   "tris": 2410
+  },
+  {
+   "level": 2,
+   "tris": 914
+  }
+ ],
+ "version": 1,
+ "surfaces": [
+  [
+   -0.17,
+   -0.13,
+   0.17,
+   0.24,
+   0.49
+  ]
+ ]
+}

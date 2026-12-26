@@ -1,0 +1,70 @@
+{
+ "id": "gunungan_dinding",
+ "name": "Hiasan Gunungan Ukir",
+ "pack": "living",
+ "category": "hiasan_dinding",
+ "placement": "wall",
+ "dims": [
+  0.5346,
+  0.9484,
+  0.043
+ ],
+ "bbox": {
+  "min": [
+   -0.2673,
+   0.0,
+   0.0005
+  ],
+  "max": [
+   0.2673,
+   0.9484,
+   0.0435
+  ]
+ },
+ "price": 690000,
+ "styles": [
+  "klasik",
+  "tropis",
+  "kampung"
+ ],
+ "tags": [
+  "gunungan",
+  "wayang",
+  "dinding",
+  "pasang:1.2"
+ ],
+ "materials": [
+  "kulit_coklat",
+  "kuningan",
+  "kain_terakota",
+  "daun_hijau",
+  "kayu_mahoni",
+  "bambu",
+  "kayu_jati"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 13
+ },
+ "glb": "/assets/game-glb/living/gunungan_dinding.glb",
+ "thumb": "/assets/thumbnails/living/gunungan_dinding.png",
+ "blend": "/assets/source-blender/living/gunungan_dinding.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 9402
+  },
+  {
+   "level": 1,
+   "tris": 4084
+  },
+  {
+   "level": 2,
+   "tris": 1870
+  }
+ ],
+ "version": 1
+}

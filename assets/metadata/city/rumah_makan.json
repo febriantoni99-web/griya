@@ -1,0 +1,76 @@
+{
+ "id": "rumah_makan",
+ "name": "Rumah Makan Selera",
+ "pack": "city",
+ "category": "niaga",
+ "placement": "ground",
+ "dims": [
+  15.6,
+  10.45,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -7.8,
+   0.0,
+   -7.8
+  ],
+  "max": [
+   7.8,
+   10.45,
+   7.8
+  ]
+ },
+ "price": 1600000000,
+ "styles": [
+  "klasik",
+  "kampung"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "makan",
+  "restoran"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "batu_kali",
+  "cat_krem",
+  "kayu_mahoni",
+  "plastik_hitam",
+  "kaca_bening",
+  "kayu_jati",
+  "kain_batik",
+  "atap_sirap",
+  "kuningan",
+  "bunga_kuning",
+  "aspal",
+  "cat_putih",
+  "rumput",
+  "kulit_pohon",
+  "daun_hijau",
+  "bunga_merah"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/rumah_makan.glb",
+ "thumb": "/assets/thumbnails/city/rumah_makan.png",
+ "blend": "/assets/source-blender/city/rumah_makan.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1361
+  },
+  {
+   "level": 1,
+   "tris": 811
+  },
+  {
+   "level": 2,
+   "tris": 516
+  }
+ ],
+ "version": 1
+}

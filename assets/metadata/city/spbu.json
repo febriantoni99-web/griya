@@ -1,0 +1,85 @@
+{
+ "id": "spbu",
+ "name": "Stasiun Bahan Bakar",
+ "pack": "city",
+ "category": "niaga",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  8.2,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   0.0,
+   -7.8
+  ],
+  "max": [
+   15.8,
+   8.2,
+   7.8
+  ]
+ },
+ "price": 12000000000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:2x1",
+  "spbu",
+  "transportasi"
+ ],
+ "materials": [
+  "beton_halus",
+  "beton_ekspos",
+  "aspal",
+  "cat_putih",
+  "plastik_hijau",
+  "bunga_kuning",
+  "plafon_gypsum",
+  "lampu_putih",
+  "plastik_merah",
+  "layar",
+  "plastik_biru",
+  "plastik_hitam",
+  "kain_krem",
+  "kaca_bening",
+  "aluminium",
+  "stainless",
+  "baja_putih",
+  "cat_hijau_sage",
+  "genteng_beton",
+  "kayu_putih",
+  "kayu_jati",
+  "cat_abu",
+  "cat_arang",
+  "lampu_hangat",
+  "rumput",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_muda"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/spbu.glb",
+ "thumb": "/assets/thumbnails/city/spbu.png",
+ "blend": "/assets/source-blender/city/spbu.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1511
+  },
+  {
+   "level": 1,
+   "tris": 1043
+  },
+  {
+   "level": 2,
+   "tris": 704
+  }
+ ],
+ "version": 1
+}

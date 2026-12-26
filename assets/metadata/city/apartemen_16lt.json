@@ -1,0 +1,81 @@
+{
+ "id": "apartemen_16lt",
+ "name": "Apartemen Enam Belas Lantai",
+ "pack": "city",
+ "category": "hunian",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  59.0501,
+  31.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   -0.0501,
+   -15.8
+  ],
+  "max": [
+   15.8,
+   59.0,
+   15.8
+  ]
+ },
+ "price": 165000000000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "apartemen",
+  "hunian",
+  "menara"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "cat_abu",
+  "plastik_hitam",
+  "kaca_bening",
+  "cat_putih",
+  "genteng_tanah",
+  "daun_muda",
+  "daun_hijau",
+  "cat_terakota",
+  "cat_arang",
+  "stainless",
+  "rumput",
+  "kayu_putih",
+  "baja_hitam",
+  "baja_putih",
+  "kayu_jati",
+  "lampu_hangat",
+  "ubin_putih_60",
+  "air",
+  "aspal",
+  "kulit_pohon",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/apartemen_16lt.glb",
+ "thumb": "/assets/thumbnails/city/apartemen_16lt.png",
+ "blend": "/assets/source-blender/city/apartemen_16lt.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3283
+  },
+  {
+   "level": 1,
+   "tris": 1856
+  },
+  {
+   "level": 2,
+   "tris": 888
+  }
+ ],
+ "version": 1
+}

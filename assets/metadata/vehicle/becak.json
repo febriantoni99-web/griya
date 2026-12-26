@@ -1,0 +1,70 @@
+{
+ "id": "becak",
+ "name": "Becak",
+ "pack": "vehicle",
+ "category": "umum",
+ "placement": "ground",
+ "dims": [
+  1.22,
+  1.599,
+  2.6966
+ ],
+ "bbox": {
+  "min": [
+   -0.61,
+   0.0,
+   -1.3866
+  ],
+  "max": [
+   0.61,
+   1.599,
+   1.31
+  ]
+ },
+ "price": 6500000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "jalan",
+  "umum",
+  "tradisional"
+ ],
+ "materials": [
+  "karet_hitam",
+  "aluminium",
+  "stainless",
+  "bunga_kuning",
+  "baja_hitam",
+  "kayu_jati",
+  "plastik_merah",
+  "kulit_coklat",
+  "plastik_putih",
+  "plastik_hijau",
+  "plastik_biru",
+  "krom",
+  "kulit_hitam",
+  "lampu_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/becak.glb",
+ "thumb": "/assets/thumbnails/vehicle/becak.png",
+ "blend": "/assets/source-blender/vehicle/becak.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2264
+  },
+  {
+   "level": 1,
+   "tris": 906
+  },
+  {
+   "level": 2,
+   "tris": 188
+  }
+ ],
+ "version": 1
+}

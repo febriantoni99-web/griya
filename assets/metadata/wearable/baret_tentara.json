@@ -1,0 +1,49 @@
+{
+ "id": "baret_tentara",
+ "name": "Baret Tentara",
+ "pack": "wearable",
+ "category": "kepala",
+ "placement": "ground",
+ "dims": [
+  0.2794,
+  0.1462,
+  0.2758
+ ],
+ "bbox": {
+  "min": [
+   -0.1586,
+   -0.1162,
+   -0.1379
+  ],
+  "max": [
+   0.1208,
+   0.03,
+   0.1379
+  ]
+ },
+ "price": 145000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "kulit_hitam",
+  "kain_hijau",
+  "kuningan",
+  "plastik_merah"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/baret_tentara.glb",
+ "thumb": "/assets/thumbnails/wearable/baret_tentara.png",
+ "blend": "/assets/source-blender/wearable/baret_tentara.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 246
+  }
+ ],
+ "version": 1
+}

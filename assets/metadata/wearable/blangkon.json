@@ -1,0 +1,47 @@
+{
+ "id": "blangkon",
+ "name": "Blangkon",
+ "pack": "wearable",
+ "category": "kepala",
+ "placement": "ground",
+ "dims": [
+  0.2106,
+  0.104,
+  0.2697
+ ],
+ "bbox": {
+  "min": [
+   -0.1053,
+   -0.09,
+   -0.1444
+  ],
+  "max": [
+   0.1053,
+   0.014,
+   0.1253
+  ]
+ },
+ "price": 135000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "kain_batik",
+  "kayu_walnut"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/blangkon.glb",
+ "thumb": "/assets/thumbnails/wearable/blangkon.png",
+ "blend": "/assets/source-blender/wearable/blangkon.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 634
+  }
+ ],
+ "version": 1
+}

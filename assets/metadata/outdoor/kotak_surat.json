@@ -1,0 +1,100 @@
+{
+ "id": "kotak_surat",
+ "name": "Kotak Surat Rumah Mungil",
+ "pack": "outdoor",
+ "category": "dekorasi_taman",
+ "placement": "ground",
+ "dims": [
+  0.6269,
+  1.378,
+  0.5359
+ ],
+ "bbox": {
+  "min": [
+   -0.3045,
+   0.0,
+   -0.2811
+  ],
+  "max": [
+   0.3224,
+   1.378,
+   0.2548
+  ]
+ },
+ "price": 275000,
+ "styles": [
+  "klasik",
+  "scandinavian"
+ ],
+ "tags": [
+  "taman",
+  "surat"
+ ],
+ "materials": [
+  "beton_ekspos",
+  "kayu_jati",
+  "kayu_putih",
+  "atap_sirap",
+  "plastik_hitam",
+  "kuningan",
+  "plastik_merah",
+  "baja_hitam",
+  "daun_muda",
+  "daun_hijau",
+  "bunga_kuning",
+  "bunga_putih",
+  "cat_terakota"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.675,
+    -0.0
+   ],
+   "size": [
+    0.3,
+    1.35,
+    0.38
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [
+  {
+   "node": "MOVE_pintu",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    1.6581
+   ]
+  }
+ ],
+ "effects": {
+  "beauty": 3
+ },
+ "glb": "/assets/game-glb/outdoor/kotak_surat.glb",
+ "thumb": "/assets/thumbnails/outdoor/kotak_surat.png",
+ "blend": "/assets/source-blender/outdoor/kotak_surat.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1900
+  },
+  {
+   "level": 1,
+   "tris": 708
+  },
+  {
+   "level": 2,
+   "tris": 422
+  }
+ ],
+ "version": 1
+}

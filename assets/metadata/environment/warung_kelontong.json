@@ -1,0 +1,170 @@
+{
+ "id": "warung_kelontong",
+ "name": "Warung Kelontong",
+ "pack": "environment",
+ "category": "bangunan_kampung",
+ "placement": "ground",
+ "dims": [
+  4.0,
+  3.3728,
+  4.3403
+ ],
+ "bbox": {
+  "min": [
+   -2.0,
+   0.0,
+   -1.6523
+  ],
+  "max": [
+   2.0,
+   3.3728,
+   2.688
+  ]
+ },
+ "price": 25000000,
+ "styles": [
+  "kampung"
+ ],
+ "tags": [
+  "jalan",
+  "warung"
+ ],
+ "materials": [
+  "beton_halus",
+  "kayu_jati",
+  "cat_biru_langit",
+  "aluminium",
+  "kaca_bening",
+  "plastik_biru",
+  "bunga_kuning",
+  "plastik_merah",
+  "cat_terakota",
+  "plastik_putih",
+  "cat_kuning",
+  "plastik_hijau",
+  "kayu_oak",
+  "kertas",
+  "kayu_mahoni",
+  "atap_spandek",
+  "plastik_hitam",
+  "daun_muda",
+  "lampu_putih"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    1.3,
+    -0.0
+   ],
+   "size": [
+    3.4,
+    2.6,
+    2.5
+   ]
+  },
+  {
+   "center": [
+    -0.55,
+    0.24,
+    2.2
+   ],
+   "size": [
+    1.3,
+    0.48,
+    0.28
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "penjual",
+   "type": "karakter",
+   "pos": [
+    -0.3,
+    0.15,
+    -0.1
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "beli",
+   "actions": [
+    "get_food",
+    "drink",
+    "chat"
+   ],
+   "pos": [
+    0.35,
+    0,
+    1.8
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0.35,
+    0,
+    1.8
+   ]
+  },
+  {
+   "id": "duduk",
+   "actions": [
+    "sit",
+    "chat",
+    "eat"
+   ],
+   "pos": [
+    -0.55,
+    0.475,
+    2.2
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    -0.55,
+    0,
+    2.75
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "sosial": 8
+ },
+ "glb": "/assets/game-glb/environment/warung_kelontong.glb",
+ "thumb": "/assets/thumbnails/environment/warung_kelontong.png",
+ "blend": "/assets/source-blender/environment/warung_kelontong.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 13838
+  },
+  {
+   "level": 1,
+   "tris": 6252
+  },
+  {
+   "level": 2,
+   "tris": 5109
+  }
+ ],
+ "version": 1,
+ "light": {
+  "type": "point",
+  "color": "#fff1d8",
+  "lumens": 900,
+  "pos": [
+   -0.45,
+   2.25,
+   1.6
+  ],
+  "range": 7
+ }
+}

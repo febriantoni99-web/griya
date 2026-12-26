@@ -1,0 +1,77 @@
+{
+ "id": "wajan_spatula",
+ "name": "Wajan dan Spatula",
+ "pack": "kitchen",
+ "category": "alat_masak",
+ "placement": "surface",
+ "dims": [
+  0.429,
+  0.1389,
+  0.3252
+ ],
+ "bbox": {
+  "min": [
+   -0.1971,
+   0.0,
+   -0.1626
+  ],
+  "max": [
+   0.2319,
+   0.1389,
+   0.1626
+  ]
+ },
+ "price": 165000,
+ "styles": [
+  "kampung",
+  "tropis"
+ ],
+ "tags": [
+  "dapur",
+  "memasak"
+ ],
+ "materials": [
+  "baja_hitam",
+  "aluminium",
+  "stainless",
+  "kayu_jati"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.045,
+    -0.0
+   ],
+   "size": [
+    0.36,
+    0.09,
+    0.33
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 1
+ },
+ "glb": "/assets/game-glb/kitchen/wajan_spatula.glb",
+ "thumb": "/assets/thumbnails/kitchen/wajan_spatula.png",
+ "blend": "/assets/source-blender/kitchen/wajan_spatula.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1876
+  },
+  {
+   "level": 1,
+   "tris": 840
+  },
+  {
+   "level": 2,
+   "tris": 292
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,55 @@
+{
+ "id": "jembatan_penyeberangan",
+ "name": "Jembatan Penyeberangan",
+ "pack": "city",
+ "category": "perlengkapan",
+ "placement": "ground",
+ "dims": [
+  21.0,
+  8.95,
+  18.2286
+ ],
+ "bbox": {
+  "min": [
+   -10.5,
+   0.0,
+   -9.1143
+  ],
+  "max": [
+   10.5,
+   8.95,
+   9.1143
+  ]
+ },
+ "price": 1250000000,
+ "styles": [
+  "minimalis",
+  "tropis"
+ ],
+ "tags": [
+  "kota",
+  "jalan"
+ ],
+ "materials": [
+  "beton_halus",
+  "plastik_hijau",
+  "baja_putih",
+  "atap_spandek",
+  "plastik_biru",
+  "cat_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/jembatan_penyeberangan.glb",
+ "thumb": "/assets/thumbnails/city/jembatan_penyeberangan.png",
+ "blend": "/assets/source-blender/city/jembatan_penyeberangan.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 809
+  }
+ ],
+ "version": 1
+}

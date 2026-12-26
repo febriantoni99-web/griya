@@ -1,0 +1,129 @@
+{
+ "id": "nakas_modern",
+ "name": "Nakas Bulat Modern",
+ "pack": "bedroom",
+ "category": "nakas",
+ "placement": "floor",
+ "dims": [
+  0.474,
+  0.524,
+  0.497
+ ],
+ "bbox": {
+  "min": [
+   -0.237,
+   0.0,
+   -0.237
+  ],
+  "max": [
+   0.237,
+   0.524,
+   0.26
+  ]
+ },
+ "price": 1150000,
+ "styles": [
+  "minimalis",
+  "scandinavian"
+ ],
+ "tags": [
+  "simpan",
+  "bulat"
+ ],
+ "materials": [
+  "baja_hitam",
+  "kayu_putih",
+  "kayu_oak",
+  "plastik_merah",
+  "kertas",
+  "kain_krem",
+  "cat_terakota",
+  "kayu_pinus",
+  "plastik_hijau",
+  "kuningan"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.26,
+    -0.0
+   ],
+   "size": [
+    0.47,
+    0.52,
+    0.47
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "buka",
+   "actions": [
+    "read"
+   ],
+   "pos": [
+    0,
+    0,
+    0.58
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.58
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_laci",
+   "type": "slide",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "range": [
+    0,
+    0.17
+   ]
+  }
+ ],
+ "effects": {
+  "comfort": 2,
+  "beauty": 5
+ },
+ "clearance": {
+  "front": 0.35
+ },
+ "glb": "/assets/game-glb/bedroom/nakas_modern.glb",
+ "thumb": "/assets/thumbnails/bedroom/nakas_modern.png",
+ "blend": "/assets/source-blender/bedroom/nakas_modern.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2444
+  },
+  {
+   "level": 1,
+   "tris": 804
+  },
+  {
+   "level": 2,
+   "tris": 514
+  }
+ ],
+ "version": 1,
+ "surfaces": [
+  [
+   -0.16,
+   -0.16,
+   0.16,
+   0.16,
+   0.524
+  ]
+ ]
+}

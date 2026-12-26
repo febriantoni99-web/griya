@@ -1,0 +1,92 @@
+# Membangun versi web, PC, dan Android dari kode yang sama.
+#   push ke main        -> tes, lalu versi web diterbitkan di GitHub Pages
+#   tag vX.Y.Z atau tombol "Run workflow" -> juga .exe dan .apk; pada tag keduanya dilampirkan ke halaman Releases
+name: Kemas Griya
+on:
+  push: { branches: [main], tags: ['v*'] }
+  workflow_dispatch:
+permissions: { contents: read }
+concurrency: { group: '${{ github.workflow }}-${{ github.ref }}', cancel-in-progress: true }
+
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run build
+      - run: npm test
+      - uses: actions/upload-artifact@v4
+        with: { name: web, path: dist, retention-days: 7 }
+      - if: github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v3
+        with: { path: dist }
+
+  terbit:
+    needs: web
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions: { pages: write, id-token: write }
+    environment: { name: github-pages, url: '${{ steps.p.outputs.page_url }}' }
+    steps:
+      - id: p
+        uses: actions/deploy-pages@v4
+
+  pc:
+    needs: web
+    if: startsWith(github.ref, 'refs/tags/') || github.event_name == 'workflow_dispatch'
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: desktop }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/download-artifact@v4
+        with: { name: web, path: dist }
+      - run: npm ci
+        working-directory: desktop
+      - run: npm run dist
+        working-directory: desktop
+      - uses: actions/upload-artifact@v4
+        with: { name: pc, path: desktop/keluaran/*.exe, compression-level: 0 }
+
+  android:
+    needs: web
+    if: startsWith(github.ref, 'refs/tags/') || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: mobile }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 21 }
+      - uses: actions/download-artifact@v4
+        with: { name: web, path: dist }
+      - run: npm ci && npx cap sync android
+        working-directory: mobile
+      # tanpa rahasia KEYSTORE, APK ditandatangani kunci uji: bisa dipasang, tetapi tidak bisa memperbarui versi berkunci tetap
+      - name: Bangun APK
+        working-directory: mobile/android
+        env:
+          KEYSTORE: ${{ secrets.GRIYA_KEYSTORE }}
+          GRIYA_SANDI: ${{ secrets.GRIYA_SANDI }}
+        run: |
+          if [ -n "$KEYSTORE" ]; then echo "$KEYSTORE" | base64 -d > "$RUNNER_TEMP/griya.jks"; export GRIYA_KEYSTORE="$RUNNER_TEMP/griya.jks"; fi
+          chmod +x gradlew && ./gradlew --no-daemon assembleRelease
+      - run: cp mobile/android/app/build/outputs/apk/release/*.apk "Griya-Android.apk"
+      - uses: actions/upload-artifact@v4
+        with: { name: android, path: Griya-Android.apk, compression-level: 0 }
+
+  rilis:
+    needs: [pc, android]
+    if: startsWith(github.ref, 'refs/tags/')
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: berkas, pattern: '{pc,android}', merge-multiple: true }
+      - run: gh release create "$GITHUB_REF_NAME" berkas/* --title "Griya $GITHUB_REF_NAME" --generate-notes || gh release upload "$GITHUB_REF_NAME" berkas/* --clobber
+        env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }

@@ -1,0 +1,65 @@
+{
+ "id": "keset_anyam",
+ "name": "Keset Anyam Oval",
+ "pack": "bathroom",
+ "category": "keset",
+ "placement": "floor",
+ "dims": [
+  0.6218,
+  0.018,
+  0.4254
+ ],
+ "bbox": {
+  "min": [
+   -0.3109,
+   0.0,
+   -0.2127
+  ],
+  "max": [
+   0.3109,
+   0.018,
+   0.2127
+  ]
+ },
+ "price": 75000,
+ "styles": [
+  "kampung",
+  "scandinavian",
+  "tropis"
+ ],
+ "tags": [
+  "alas",
+  "kain"
+ ],
+ "materials": [
+  "kain_biru",
+  "kain_krem",
+  "kain_terakota"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "comfort": 1,
+  "beauty": 2
+ },
+ "glb": "/assets/game-glb/bathroom/keset_anyam.glb",
+ "thumb": "/assets/thumbnails/bathroom/keset_anyam.png",
+ "blend": "/assets/source-blender/bathroom/keset_anyam.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3804
+  },
+  {
+   "level": 1,
+   "tris": 1704
+  },
+  {
+   "level": 2,
+   "tris": 598
+  }
+ ],
+ "version": 1
+}

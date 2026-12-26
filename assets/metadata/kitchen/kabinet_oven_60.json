@@ -1,0 +1,179 @@
+{
+ "id": "kabinet_oven_60",
+ "name": "Kabinet Oven Tanam 60 cm",
+ "pack": "kitchen",
+ "category": "oven",
+ "placement": "floor",
+ "dims": [
+  0.6,
+  0.85,
+  0.6
+ ],
+ "bbox": {
+  "min": [
+   -0.3,
+   0.0,
+   -0.3
+  ],
+  "max": [
+   0.3,
+   0.85,
+   0.3
+  ]
+ },
+ "price": 6900000,
+ "styles": [
+  "minimalis",
+  "industrial"
+ ],
+ "tags": [
+  "dapur",
+  "modular",
+  "elektronik",
+  "memasak"
+ ],
+ "materials": [
+  "baja_hitam",
+  "kayu_putih",
+  "granit_abu",
+  "kayu_oak",
+  "stainless",
+  "layar",
+  "lampu_hangat",
+  "plastik_putih",
+  "aluminium",
+  "krom",
+  "kaca_bening"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.425,
+    -0.0
+   ],
+   "size": [
+    0.6,
+    0.85,
+    0.6
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "kiri",
+   "type": "kabinet",
+   "pos": [
+    -0.3,
+    0,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "kanan",
+   "type": "kabinet",
+   "pos": [
+    0.3,
+    0,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "panggang",
+   "actions": [
+    "cook"
+   ],
+   "pos": [
+    0,
+    0,
+    0.62
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.62
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_pintu_oven",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    1.5359
+   ]
+  }
+ ],
+ "utilities": {
+  "watts": 900
+ },
+ "effects": {
+  "lapar": 14,
+  "comfort": 2,
+  "beauty": 3
+ },
+ "clearance": {
+  "front": 0.8
+ },
+ "glb": "/assets/game-glb/kitchen/kabinet_oven_60.glb",
+ "thumb": "/assets/thumbnails/kitchen/kabinet_oven_60.png",
+ "blend": "/assets/source-blender/kitchen/kabinet_oven_60.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3472
+  },
+  {
+   "level": 1,
+   "tris": 1250
+  },
+  {
+   "level": 2,
+   "tris": 672
+  }
+ ],
+ "version": 1,
+ "surfaces": [
+  [
+   -0.3,
+   -0.3,
+   0.3,
+   0.29,
+   0.85
+  ]
+ ]
+}

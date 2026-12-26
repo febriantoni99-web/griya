@@ -1,0 +1,81 @@
+{
+ "id": "apartemen_8lt",
+ "name": "Apartemen Delapan Lantai",
+ "pack": "city",
+ "category": "hunian",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  27.99,
+  16.0825
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   0.0,
+   -7.8
+  ],
+  "max": [
+   15.8,
+   27.99,
+   8.2825
+  ]
+ },
+ "price": 58000000000,
+ "styles": [
+  "minimalis",
+  "tropis"
+ ],
+ "tags": [
+  "tapak:2x1",
+  "apartemen",
+  "hunian"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "batu_alam",
+  "plastik_hitam",
+  "kaca_bening",
+  "cat_putih",
+  "genteng_tanah",
+  "daun_muda",
+  "daun_tua",
+  "daun_hijau",
+  "bata_merah",
+  "kayu_oak",
+  "cat_abu",
+  "cat_arang",
+  "baja_putih",
+  "kayu_jati",
+  "baja_hitam",
+  "lampu_hangat",
+  "beton_ekspos",
+  "stainless",
+  "kayu_putih",
+  "aspal",
+  "kulit_pohon"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/apartemen_8lt.glb",
+ "thumb": "/assets/thumbnails/city/apartemen_8lt.png",
+ "blend": "/assets/source-blender/city/apartemen_8lt.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4255
+  },
+  {
+   "level": 1,
+   "tris": 1943
+  },
+  {
+   "level": 2,
+   "tris": 740
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,170 @@
+{
+ "id": "pintu_utama_ganda",
+ "name": "Pintu Utama Jati Ganda",
+ "pack": "architecture",
+ "category": "pintu",
+ "placement": "opening",
+ "dims": [
+  1.4,
+  2.2,
+  0.2255
+ ],
+ "bbox": {
+  "min": [
+   -0.7,
+   0.0,
+   -0.1405
+  ],
+  "max": [
+   0.7,
+   2.2,
+   0.085
+  ]
+ },
+ "price": 8500000,
+ "styles": [
+  "tropis",
+  "klasik"
+ ],
+ "tags": [
+  "pintu",
+  "utama",
+  "jati",
+  "eksterior"
+ ],
+ "materials": [
+  "kayu_jati",
+  "granit_abu",
+  "kuningan",
+  "kayu_walnut",
+  "kaca_buram",
+  "stainless",
+  "baja_hitam"
+ ],
+ "colliders": [
+  {
+   "center": [
+    -0.67,
+    1.1,
+    0
+   ],
+   "size": [
+    0.06,
+    2.2,
+    0.17
+   ]
+  },
+  {
+   "center": [
+    0.67,
+    1.1,
+    0
+   ],
+   "size": [
+    0.06,
+    2.2,
+    0.17
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "lewat",
+   "actions": [
+    "open_door"
+   ],
+   "pos": [
+    0,
+    0,
+    0.6
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.6
+   ]
+  },
+  {
+   "id": "lewat_dalam",
+   "actions": [
+    "open_door"
+   ],
+   "pos": [
+    0,
+    0,
+    -0.6
+   ],
+   "facing": 0.0,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    -0.6
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_daun_kiri",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.6581
+   ]
+  },
+  {
+   "node": "MOVE_daun_kanan",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.6581
+   ]
+  }
+ ],
+ "effects": {
+  "beauty": 8
+ },
+ "glb": "/assets/game-glb/architecture/pintu_utama_ganda.glb",
+ "thumb": "/assets/thumbnails/architecture/pintu_utama_ganda.png",
+ "blend": "/assets/source-blender/architecture/pintu_utama_ganda.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 9988
+  },
+  {
+   "level": 1,
+   "tris": 890
+  },
+  {
+   "level": 2,
+   "tris": 334
+  }
+ ],
+ "version": 1,
+ "previews": [
+  "/assets/previews/architecture/pintu_utama_ganda_depan.png",
+  "/assets/previews/architecture/pintu_utama_ganda_samping.png",
+  "/assets/previews/architecture/pintu_utama_ganda_belakang.png",
+  "/assets/previews/architecture/pintu_utama_ganda_atas.png"
+ ],
+ "opening": {
+  "width": 1.4,
+  "height": 2.2,
+  "sill": 0,
+  "depth": 0.15
+ }
+}

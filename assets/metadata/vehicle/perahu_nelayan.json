@@ -1,0 +1,68 @@
+{
+ "id": "perahu_nelayan",
+ "name": "Perahu Nelayan",
+ "pack": "vehicle",
+ "category": "udara_air",
+ "placement": "ground",
+ "dims": [
+  5.0712,
+  3.86,
+  9.9323
+ ],
+ "bbox": {
+  "min": [
+   -2.5356,
+   -0.36,
+   -5.0236
+  ],
+  "max": [
+   2.5356,
+   3.5,
+   4.9087
+  ]
+ },
+ "price": 48000000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "air",
+  "niaga",
+  "tradisional"
+ ],
+ "materials": [
+  "plastik_biru",
+  "plastik_putih",
+  "kayu_jati",
+  "plastik_merah",
+  "bunga_kuning",
+  "kayu_oak",
+  "bambu",
+  "cat_terakota",
+  "kain_hijau",
+  "plastik_hijau",
+  "lampu_putih",
+  "baja_hitam"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/perahu_nelayan.glb",
+ "thumb": "/assets/thumbnails/vehicle/perahu_nelayan.png",
+ "blend": "/assets/source-blender/vehicle/perahu_nelayan.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1616
+  },
+  {
+   "level": 1,
+   "tris": 576
+  },
+  {
+   "level": 2,
+   "tris": 214
+  }
+ ],
+ "version": 1
+}

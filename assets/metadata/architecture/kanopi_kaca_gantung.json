@@ -1,0 +1,69 @@
+{
+ "id": "kanopi_kaca_gantung",
+ "name": "Kanopi Kaca Gantung",
+ "pack": "architecture",
+ "category": "kanopi",
+ "placement": "wall",
+ "dims": [
+  2.0,
+  0.8129,
+  1.0499
+ ],
+ "bbox": {
+  "min": [
+   -1.0,
+   0.0121,
+   -0.0
+  ],
+  "max": [
+   1.0,
+   0.825,
+   1.0499
+  ]
+ },
+ "price": 4700000,
+ "styles": [
+  "minimalis",
+  "scandinavian",
+  "industrial"
+ ],
+ "tags": [
+  "kanopi",
+  "kaca",
+  "pasang:2.35"
+ ],
+ "materials": [
+  "kaca_bening",
+  "stainless"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.1,
+    0.525
+   ],
+   "size": [
+    2.0,
+    0.2,
+    1.05
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 5
+ },
+ "glb": "/assets/game-glb/architecture/kanopi_kaca_gantung.glb",
+ "thumb": "/assets/thumbnails/architecture/kanopi_kaca_gantung.png",
+ "blend": "/assets/source-blender/architecture/kanopi_kaca_gantung.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1100
+  }
+ ],
+ "version": 1
+}

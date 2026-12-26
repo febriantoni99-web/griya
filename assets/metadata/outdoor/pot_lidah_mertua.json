@@ -1,0 +1,100 @@
+{
+ "id": "pot_lidah_mertua",
+ "name": "Lidah Mertua Pot Berkaki",
+ "pack": "outdoor",
+ "category": "tanaman_pot",
+ "placement": "floor",
+ "dims": [
+  0.2689,
+  0.9796,
+  0.2969
+ ],
+ "bbox": {
+  "min": [
+   -0.1379,
+   0.0,
+   -0.1654
+  ],
+  "max": [
+   0.131,
+   0.9796,
+   0.1315
+  ]
+ },
+ "price": 195000,
+ "styles": [
+  "minimalis",
+  "scandinavian"
+ ],
+ "tags": [
+  "tanaman",
+  "pot",
+  "indoor"
+ ],
+ "materials": [
+  "kayu_oak",
+  "keramik_putih",
+  "tanah",
+  "daun_hijau",
+  "bunga_kuning",
+  "daun_tua",
+  "daun_muda"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.4,
+    -0.0
+   ],
+   "size": [
+    0.32,
+    0.8,
+    0.32
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "rawat",
+   "actions": [
+    "garden"
+   ],
+   "pos": [
+    0,
+    0,
+    0.6
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.6
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "beauty": 5
+ },
+ "glb": "/assets/game-glb/outdoor/pot_lidah_mertua.glb",
+ "thumb": "/assets/thumbnails/outdoor/pot_lidah_mertua.png",
+ "blend": "/assets/source-blender/outdoor/pot_lidah_mertua.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1764
+  },
+  {
+   "level": 1,
+   "tris": 947
+  },
+  {
+   "level": 2,
+   "tris": 583
+  }
+ ],
+ "version": 1
+}

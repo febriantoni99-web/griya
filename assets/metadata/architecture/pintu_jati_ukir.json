@@ -1,0 +1,146 @@
+{
+ "id": "pintu_jati_ukir",
+ "name": "Pintu Jati Ukir Sulur",
+ "pack": "architecture",
+ "category": "pintu",
+ "placement": "opening",
+ "dims": [
+  1.0,
+  2.2,
+  0.2255
+ ],
+ "bbox": {
+  "min": [
+   -0.5,
+   0.0,
+   -0.1405
+  ],
+  "max": [
+   0.5,
+   2.2,
+   0.085
+  ]
+ },
+ "price": 12500000,
+ "styles": [
+  "klasik",
+  "tropis"
+ ],
+ "tags": [
+  "pintu",
+  "jati",
+  "ukir",
+  "utama"
+ ],
+ "materials": [
+  "kayu_jati",
+  "kuningan",
+  "stainless",
+  "baja_hitam"
+ ],
+ "colliders": [
+  {
+   "center": [
+    -0.4675,
+    1.1,
+    0
+   ],
+   "size": [
+    0.065,
+    2.2,
+    0.17
+   ]
+  },
+  {
+   "center": [
+    0.4675,
+    1.1,
+    0
+   ],
+   "size": [
+    0.065,
+    2.2,
+    0.17
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "lewat",
+   "actions": [
+    "open_door"
+   ],
+   "pos": [
+    0,
+    0,
+    0.6
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.6
+   ]
+  },
+  {
+   "id": "lewat_dalam",
+   "actions": [
+    "open_door"
+   ],
+   "pos": [
+    0,
+    0,
+    -0.6
+   ],
+   "facing": 0.0,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    -0.6
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_daun",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.6581
+   ]
+  }
+ ],
+ "effects": {
+  "beauty": 10
+ },
+ "glb": "/assets/game-glb/architecture/pintu_jati_ukir.glb",
+ "thumb": "/assets/thumbnails/architecture/pintu_jati_ukir.png",
+ "blend": "/assets/source-blender/architecture/pintu_jati_ukir.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 11200
+  }
+ ],
+ "version": 1,
+ "previews": [
+  "/assets/previews/architecture/pintu_jati_ukir_depan.png",
+  "/assets/previews/architecture/pintu_jati_ukir_samping.png",
+  "/assets/previews/architecture/pintu_jati_ukir_belakang.png",
+  "/assets/previews/architecture/pintu_jati_ukir_atas.png"
+ ],
+ "opening": {
+  "width": 1.0,
+  "height": 2.2,
+  "sill": 0,
+  "depth": 0.15
+ }
+}

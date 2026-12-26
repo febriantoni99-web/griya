@@ -1,0 +1,75 @@
+{
+ "id": "menara_griya",
+ "name": "Menara Griya",
+ "pack": "city",
+ "category": "landmark",
+ "placement": "ground",
+ "dims": [
+  47.5,
+  250.0,
+  47.5
+ ],
+ "bbox": {
+  "min": [
+   -23.75,
+   0.0,
+   -23.75
+  ],
+  "max": [
+   23.75,
+   250.0,
+   23.75
+  ]
+ },
+ "price": 4800000000000,
+ "styles": [
+  "minimalis",
+  "tropis"
+ ],
+ "tags": [
+  "tapak:3x3",
+  "pencakar_langit",
+  "era:metropolitan"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "rumput",
+  "kulit_pohon",
+  "daun_tua",
+  "daun_hijau",
+  "granit_abu",
+  "teraso",
+  "plastik_hitam",
+  "baja_hitam",
+  "kaca_bening",
+  "kayu_jati",
+  "atap_sirap",
+  "cat_putih",
+  "kayu_oak",
+  "kuningan",
+  "lampu_hangat"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/menara_griya.glb",
+ "thumb": "/assets/thumbnails/city/menara_griya.png",
+ "blend": "/assets/source-blender/city/menara_griya.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3165
+  },
+  {
+   "level": 1,
+   "tris": 1404
+  },
+  {
+   "level": 2,
+   "tris": 882
+  }
+ ],
+ "version": 1
+}

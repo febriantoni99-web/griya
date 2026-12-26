@@ -1,0 +1,154 @@
+{
+ "id": "rak_tv_oak",
+ "name": "Rak TV Oak",
+ "pack": "living",
+ "category": "rak",
+ "placement": "floor",
+ "dims": [
+  1.6,
+  0.5,
+  0.436
+ ],
+ "bbox": {
+  "min": [
+   -0.8,
+   0.0,
+   -0.21
+  ],
+  "max": [
+   0.8,
+   0.5,
+   0.226
+  ]
+ },
+ "price": 2450000,
+ "styles": [
+  "scandinavian",
+  "minimalis"
+ ],
+ "tags": [
+  "rak",
+  "tv",
+  "penyimpanan",
+  "kayu"
+ ],
+ "materials": [
+  "kayu_oak",
+  "plastik_hitam",
+  "kuningan",
+  "kayu_pinus"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.25,
+    0.008
+   ],
+   "size": [
+    1.6,
+    0.5,
+    0.436
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.21
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [],
+ "movingParts": [
+  {
+   "node": "MOVE_pintu_kiri",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.8326
+   ]
+  },
+  {
+   "node": "MOVE_pintu_kanan",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.8326
+   ]
+  },
+  {
+   "node": "MOVE_laci",
+   "type": "slide",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "range": [
+    0,
+    0.256
+   ]
+  }
+ ],
+ "effects": {
+  "comfort": 1,
+  "beauty": 5
+ },
+ "clearance": {
+  "front": 0.5
+ },
+ "glb": "/assets/game-glb/living/rak_tv_oak.glb",
+ "thumb": "/assets/thumbnails/living/rak_tv_oak.png",
+ "blend": "/assets/source-blender/living/rak_tv_oak.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4884
+  },
+  {
+   "level": 1,
+   "tris": 1146
+  },
+  {
+   "level": 2,
+   "tris": 392
+  }
+ ],
+ "version": 1,
+ "surfaces": [
+  [
+   -0.78,
+   -0.19,
+   0.78,
+   0.19,
+   0.5
+  ],
+  [
+   -0.295,
+   -0.16,
+   0.295,
+   0.18,
+   0.328
+  ]
+ ]
+}

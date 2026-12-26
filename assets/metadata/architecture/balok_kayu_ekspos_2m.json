@@ -1,0 +1,64 @@
+{
+ "id": "balok_kayu_ekspos_2m",
+ "name": "Balok Kayu Ekspos 2 m",
+ "pack": "architecture",
+ "category": "balok",
+ "placement": "ceiling",
+ "dims": [
+  2.0,
+  0.196,
+  0.17
+ ],
+ "bbox": {
+  "min": [
+   -1.0,
+   -0.196,
+   -0.085
+  ],
+  "max": [
+   1.0,
+   0.0,
+   0.085
+  ]
+ },
+ "price": 1250000,
+ "styles": [
+  "tropis",
+  "klasik",
+  "scandinavian"
+ ],
+ "tags": [
+  "balok",
+  "plafon",
+  "kayu"
+ ],
+ "materials": [
+  "kayu_jati",
+  "baja_hitam"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 3
+ },
+ "glb": "/assets/game-glb/architecture/balok_kayu_ekspos_2m.glb",
+ "thumb": "/assets/thumbnails/architecture/balok_kayu_ekspos_2m.png",
+ "blend": "/assets/source-blender/architecture/balok_kayu_ekspos_2m.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2076
+  },
+  {
+   "level": 1,
+   "tris": 910
+  },
+  {
+   "level": 2,
+   "tris": 326
+  }
+ ],
+ "version": 1
+}

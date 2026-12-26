@@ -1,0 +1,67 @@
+{
+ "id": "motor_ojek",
+ "name": "Motor Ojek",
+ "pack": "vehicle",
+ "category": "roda_dua",
+ "placement": "ground",
+ "dims": [
+  0.6917,
+  1.26,
+  2.0003
+ ],
+ "bbox": {
+  "min": [
+   -0.3367,
+   0.0,
+   -1.075
+  ],
+  "max": [
+   0.355,
+   1.26,
+   0.9253
+  ]
+ },
+ "price": 19500000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "jalan",
+  "umum"
+ ],
+ "materials": [
+  "karet_hitam",
+  "krom",
+  "stainless",
+  "plastik_hijau",
+  "plastik_hitam",
+  "aluminium",
+  "bunga_kuning",
+  "lampu_putih",
+  "kulit_hitam",
+  "plastik_putih",
+  "plastik_merah",
+  "baja_hitam"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/motor_ojek.glb",
+ "thumb": "/assets/thumbnails/vehicle/motor_ojek.png",
+ "blend": "/assets/source-blender/vehicle/motor_ojek.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2348
+  },
+  {
+   "level": 1,
+   "tris": 949
+  },
+  {
+   "level": 2,
+   "tris": 214
+  }
+ ],
+ "version": 1
+}

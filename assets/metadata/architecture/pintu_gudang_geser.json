@@ -1,0 +1,140 @@
+{
+ "id": "pintu_gudang_geser",
+ "name": "Pintu Gudang Geser Rel Luar",
+ "pack": "architecture",
+ "category": "pintu",
+ "placement": "opening",
+ "dims": [
+  1.84,
+  2.3065,
+  0.284
+ ],
+ "bbox": {
+  "min": [
+   -0.56,
+   0.0,
+   -0.085
+  ],
+  "max": [
+   1.28,
+   2.3065,
+   0.199
+  ]
+ },
+ "price": 4300000,
+ "styles": [
+  "industrial",
+  "scandinavian"
+ ],
+ "tags": [
+  "pintu",
+  "geser",
+  "rel",
+  "menjorok"
+ ],
+ "materials": [
+  "kayu_pinus",
+  "baja_hitam",
+  "karet_hitam",
+  "stainless"
+ ],
+ "colliders": [
+  {
+   "center": [
+    -0.375,
+    1.05,
+    0
+   ],
+   "size": [
+    0.05,
+    2.1,
+    0.17
+   ]
+  },
+  {
+   "center": [
+    0.375,
+    1.05,
+    0
+   ],
+   "size": [
+    0.05,
+    2.1,
+    0.17
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "lewat",
+   "actions": [
+    "open_door"
+   ],
+   "pos": [
+    0,
+    0,
+    0.6
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.6
+   ]
+  },
+  {
+   "id": "lewat_dalam",
+   "actions": [
+    "open_door"
+   ],
+   "pos": [
+    0,
+    0,
+    -0.6
+   ],
+   "facing": 0.0,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    -0.6
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_daun",
+   "type": "slide",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0,
+    0.8
+   ]
+  }
+ ],
+ "effects": {
+  "beauty": 5
+ },
+ "glb": "/assets/game-glb/architecture/pintu_gudang_geser.glb",
+ "thumb": "/assets/thumbnails/architecture/pintu_gudang_geser.png",
+ "blend": "/assets/source-blender/architecture/pintu_gudang_geser.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3392
+  }
+ ],
+ "version": 1,
+ "opening": {
+  "width": 0.8,
+  "height": 2.1,
+  "sill": 0,
+  "depth": 0.15
+ }
+}

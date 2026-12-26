@@ -1,0 +1,66 @@
+{
+ "id": "motor_sport",
+ "name": "Motor Sport",
+ "pack": "vehicle",
+ "category": "roda_dua",
+ "placement": "ground",
+ "dims": [
+  0.6492,
+  1.16,
+  2.0188
+ ],
+ "bbox": {
+  "min": [
+   -0.3246,
+   0.0,
+   -1.0
+  ],
+  "max": [
+   0.3246,
+   1.16,
+   1.0188
+  ]
+ },
+ "price": 42000000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "jalan"
+ ],
+ "materials": [
+  "karet_hitam",
+  "plastik_hitam",
+  "aluminium",
+  "cat_putih",
+  "bunga_kuning",
+  "lampu_putih",
+  "plastik_merah",
+  "kulit_hitam",
+  "baja_hitam",
+  "krom",
+  "stainless",
+  "plastik_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/motor_sport.glb",
+ "thumb": "/assets/thumbnails/vehicle/motor_sport.png",
+ "blend": "/assets/source-blender/vehicle/motor_sport.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2429
+  },
+  {
+   "level": 1,
+   "tris": 1026
+  },
+  {
+   "level": 2,
+   "tris": 202
+  }
+ ],
+ "version": 1
+}

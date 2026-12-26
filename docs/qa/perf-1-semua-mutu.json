@@ -1,0 +1,148 @@
+{
+ "template": "rumah_awal",
+ "waktu": "2026-12-25T08:33:15.754Z",
+ "resolusi": "1920x1080",
+ "bebanCpuSebelum": 0.08,
+ "ramBebasMB": 2056,
+ "hasil": [
+  {
+   "mutu": "medium",
+   "tampilan": "potongan",
+   "fps": 59.5,
+   "p95Ms": 16.8,
+   "cpuMs": 9.2,
+   "gpuMs": 11.3,
+   "drawCall": 316,
+   "segitiga": 1033714,
+   "tekstur": 322,
+   "skalaResolusi": 1,
+   "bebanCpuMesin": 0.47,
+   "gpu": {
+    "suhu": 94,
+    "mhz": 1632
+   }
+  },
+  {
+   "mutu": "medium",
+   "tampilan": "utuh",
+   "fps": 60,
+   "p95Ms": 16.8,
+   "cpuMs": 10.7,
+   "gpuMs": 12.7,
+   "drawCall": 382,
+   "segitiga": 1511194,
+   "tekstur": 324,
+   "skalaResolusi": 1,
+   "bebanCpuMesin": 0.5,
+   "gpu": {
+    "suhu": 93,
+    "mhz": 1430
+   }
+  },
+  {
+   "mutu": "low",
+   "tampilan": "potongan",
+   "fps": 26.2,
+   "p95Ms": 33.4,
+   "cpuMs": 24.3,
+   "gpuMs": 11.4,
+   "drawCall": 293,
+   "segitiga": 904474,
+   "tekstur": 324,
+   "skalaResolusi": 1,
+   "bebanCpuMesin": 0.46,
+   "gpu": {
+    "suhu": 93,
+    "mhz": 1632
+   }
+  },
+  {
+   "mutu": "low",
+   "tampilan": "utuh",
+   "fps": 56.7,
+   "p95Ms": 33.2,
+   "cpuMs": 14.3,
+   "gpuMs": 9.3,
+   "drawCall": 293,
+   "segitiga": 956830,
+   "tekstur": 324,
+   "skalaResolusi": 1,
+   "bebanCpuMesin": 0.61,
+   "gpu": {
+    "suhu": 93,
+    "mhz": 1531
+   }
+  },
+  {
+   "mutu": "high",
+   "tampilan": "potongan",
+   "fps": 12.7,
+   "p95Ms": 33.7,
+   "cpuMs": 28.7,
+   "gpuMs": 20.8,
+   "drawCall": 325,
+   "segitiga": 1090631,
+   "tekstur": 327,
+   "skalaResolusi": 1,
+   "bebanCpuMesin": 0.79,
+   "gpu": {
+    "suhu": 93,
+    "mhz": 1354
+   }
+  },
+  {
+   "mutu": "high",
+   "tampilan": "utuh",
+   "fps": 32.9,
+   "p95Ms": 49.7,
+   "cpuMs": 18.5,
+   "gpuMs": 21.7,
+   "drawCall": 385,
+   "segitiga": 1623061,
+   "tekstur": 327,
+   "skalaResolusi": 1,
+   "bebanCpuMesin": 0.99,
+   "gpu": {
+    "suhu": 93,
+    "mhz": 1063
+   }
+  },
+  {
+   "mutu": "ultra",
+   "tampilan": "potongan",
+   "fps": 26.2,
+   "p95Ms": 50.1,
+   "cpuMs": 37.1,
+   "gpuMs": 34.5,
+   "drawCall": 388,
+   "segitiga": 1626966,
+   "tekstur": 332,
+   "skalaResolusi": 1,
+   "bebanCpuMesin": 0.57,
+   "gpu": {
+    "suhu": 93,
+    "mhz": 1139
+   }
+  },
+  {
+   "mutu": "ultra",
+   "tampilan": "utuh",
+   "fps": 23.4,
+   "p95Ms": 50.3,
+   "cpuMs": 38.4,
+   "gpuMs": 35,
+   "drawCall": 403,
+   "segitiga": 1722240,
+   "tekstur": 332,
+   "skalaResolusi": 1,
+   "bebanCpuMesin": 1,
+   "gpu": {
+    "suhu": 93,
+    "mhz": 987
+   }
+  }
+ ],
+ "gpu": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1050 (0x00001C8D) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+ "heapMB": 314,
+ "error": []
+}

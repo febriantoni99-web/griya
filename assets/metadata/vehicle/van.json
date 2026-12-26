@@ -1,0 +1,63 @@
+{
+ "id": "van",
+ "name": "Van Keluarga",
+ "pack": "vehicle",
+ "category": "mobil",
+ "placement": "ground",
+ "dims": [
+  2.192,
+  1.87,
+  4.967
+ ],
+ "bbox": {
+  "min": [
+   -1.096,
+   0.0,
+   -2.467
+  ],
+  "max": [
+   1.096,
+   1.87,
+   2.5
+  ]
+ },
+ "price": 345000000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "jalan"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "cat_putih",
+  "karet_hitam",
+  "aluminium",
+  "krom",
+  "lampu_putih",
+  "plastik_merah",
+  "cermin",
+  "plastik_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/van.glb",
+ "thumb": "/assets/thumbnails/vehicle/van.png",
+ "blend": "/assets/source-blender/vehicle/van.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2686
+  },
+  {
+   "level": 1,
+   "tris": 1196
+  },
+  {
+   "level": 2,
+   "tris": 250
+  }
+ ],
+ "version": 1
+}

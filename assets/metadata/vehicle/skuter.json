@@ -1,0 +1,65 @@
+{
+ "id": "skuter",
+ "name": "Skuter Matik",
+ "pack": "vehicle",
+ "category": "roda_dua",
+ "placement": "ground",
+ "dims": [
+  0.6724,
+  1.29,
+  1.8439
+ ],
+ "bbox": {
+  "min": [
+   -0.3362,
+   0.0,
+   -0.935
+  ],
+  "max": [
+   0.3362,
+   1.29,
+   0.9089
+  ]
+ },
+ "price": 21000000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "jalan"
+ ],
+ "materials": [
+  "karet_hitam",
+  "plastik_hitam",
+  "aluminium",
+  "cat_putih",
+  "cat_abu",
+  "lampu_putih",
+  "kulit_hitam",
+  "krom",
+  "plastik_merah",
+  "baja_hitam",
+  "plastik_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/skuter.glb",
+ "thumb": "/assets/thumbnails/vehicle/skuter.png",
+ "blend": "/assets/source-blender/vehicle/skuter.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2409
+  },
+  {
+   "level": 1,
+   "tris": 970
+  },
+  {
+   "level": 2,
+   "tris": 234
+  }
+ ],
+ "version": 1
+}

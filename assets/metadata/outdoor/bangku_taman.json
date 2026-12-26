@@ -1,0 +1,120 @@
+{
+ "id": "bangku_taman",
+ "name": "Bangku Taman Jati & Besi",
+ "pack": "outdoor",
+ "category": "bangku",
+ "placement": "ground",
+ "dims": [
+  1.5,
+  0.8636,
+  0.644
+ ],
+ "bbox": {
+  "min": [
+   -0.75,
+   0.0,
+   -0.337
+  ],
+  "max": [
+   0.75,
+   0.8636,
+   0.307
+  ]
+ },
+ "price": 1450000,
+ "styles": [
+  "klasik",
+  "tropis"
+ ],
+ "tags": [
+  "duduk",
+  "taman"
+ ],
+ "materials": [
+  "baja_hitam",
+  "kayu_jati",
+  "stainless"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.225,
+    -0.02
+   ],
+   "size": [
+    1.5,
+    0.45,
+    0.5
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "duduk1",
+   "actions": [
+    "sit",
+    "relax"
+   ],
+   "pos": [
+    -0.38,
+    0.436,
+    0.03
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    -0.38,
+    0,
+    0.62
+   ]
+  },
+  {
+   "id": "duduk2",
+   "actions": [
+    "sit",
+    "relax"
+   ],
+   "pos": [
+    0.38,
+    0.436,
+    0.03
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    0.38,
+    0,
+    0.62
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "kenyamanan": 8,
+  "comfort": 4,
+  "beauty": 4
+ },
+ "clearance": {
+  "front": 0.6
+ },
+ "glb": "/assets/game-glb/outdoor/bangku_taman.glb",
+ "thumb": "/assets/thumbnails/outdoor/bangku_taman.png",
+ "blend": "/assets/source-blender/outdoor/bangku_taman.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4936
+  },
+  {
+   "level": 1,
+   "tris": 2220
+  },
+  {
+   "level": 2,
+   "tris": 780
+  }
+ ],
+ "version": 1
+}

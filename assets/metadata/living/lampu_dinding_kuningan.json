@@ -1,0 +1,81 @@
+{
+ "id": "lampu_dinding_kuningan",
+ "name": "Lampu Dinding Leher Angsa",
+ "pack": "living",
+ "category": "lampu",
+ "placement": "wall",
+ "dims": [
+  0.2006,
+  0.2607,
+  0.3053
+ ],
+ "bbox": {
+  "min": [
+   -0.1003,
+   -0.0021,
+   -0.0
+  ],
+  "max": [
+   0.1003,
+   0.2586,
+   0.3053
+  ]
+ },
+ "price": 320000,
+ "styles": [
+  "klasik",
+  "industrial"
+ ],
+ "tags": [
+  "lampu",
+  "penerangan",
+  "dinding",
+  "pasang:1.7"
+ ],
+ "materials": [
+  "kuningan",
+  "kaca_buram",
+  "lampu_hangat",
+  "kayu_jati"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "utilities": {
+  "watts": 6
+ },
+ "effects": {
+  "comfort": 1,
+  "beauty": 5
+ },
+ "glb": "/assets/game-glb/living/lampu_dinding_kuningan.glb",
+ "thumb": "/assets/thumbnails/living/lampu_dinding_kuningan.png",
+ "blend": "/assets/source-blender/living/lampu_dinding_kuningan.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2152
+  },
+  {
+   "level": 1,
+   "tris": 1030
+  },
+  {
+   "level": 2,
+   "tris": 470
+  }
+ ],
+ "version": 1,
+ "light": {
+  "type": "point",
+  "color": "#ffd59a",
+  "lumens": 470,
+  "pos": [
+   0,
+   0.086,
+   0.205
+  ],
+  "range": 4
+ }
+}

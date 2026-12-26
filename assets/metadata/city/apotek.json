@@ -1,0 +1,72 @@
+{
+ "id": "apotek",
+ "name": "Apotek",
+ "pack": "city",
+ "category": "niaga",
+ "placement": "ground",
+ "dims": [
+  15.6,
+  9.8676,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -7.8,
+   -0.0876,
+   -7.8
+  ],
+  "max": [
+   7.8,
+   9.78,
+   7.8
+  ]
+ },
+ "price": 1500000000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "apotek",
+  "kesehatan",
+  "toko"
+ ],
+ "materials": [
+  "beton_halus",
+  "ubin_putih_60",
+  "cat_putih",
+  "plastik_hitam",
+  "kaca_bening",
+  "plastik_hijau",
+  "aluminium",
+  "lampu_putih",
+  "baja_putih",
+  "kayu_putih",
+  "baja_hitam",
+  "daun_hijau",
+  "aspal",
+  "rumput"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/apotek.glb",
+ "thumb": "/assets/thumbnails/city/apotek.png",
+ "blend": "/assets/source-blender/city/apotek.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1512
+  },
+  {
+   "level": 1,
+   "tris": 676
+  },
+  {
+   "level": 2,
+   "tris": 379
+  }
+ ],
+ "version": 1
+}

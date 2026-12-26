@@ -1,0 +1,190 @@
+{
+ "id": "jendela_nako",
+ "name": "Jendela Nako",
+ "pack": "architecture",
+ "category": "jendela",
+ "placement": "opening",
+ "dims": [
+  0.6,
+  1.1,
+  0.205
+ ],
+ "bbox": {
+  "min": [
+   -0.3,
+   0.0,
+   -0.085
+  ],
+  "max": [
+   0.3,
+   1.1,
+   0.12
+  ]
+ },
+ "price": 620000,
+ "styles": [
+  "kampung",
+  "tropis"
+ ],
+ "tags": [
+  "jendela",
+  "nako",
+  "ventilasi"
+ ],
+ "materials": [
+  "kayu_jati",
+  "aluminium",
+  "baja_hitam",
+  "kaca_bening"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.55,
+    0.0175
+   ],
+   "size": [
+    0.6,
+    1.1,
+    0.205
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [
+  {
+   "node": "MOVE_bilah_1",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.1868
+   ]
+  },
+  {
+   "node": "MOVE_bilah_2",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.1868
+   ]
+  },
+  {
+   "node": "MOVE_bilah_3",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.1868
+   ]
+  },
+  {
+   "node": "MOVE_bilah_4",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.1868
+   ]
+  },
+  {
+   "node": "MOVE_bilah_5",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.1868
+   ]
+  },
+  {
+   "node": "MOVE_bilah_6",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.1868
+   ]
+  },
+  {
+   "node": "MOVE_bilah_7",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.1868
+   ]
+  },
+  {
+   "node": "MOVE_bilah_8",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.1868
+   ]
+  }
+ ],
+ "effects": {
+  "comfort": 2,
+  "beauty": 1
+ },
+ "glb": "/assets/game-glb/architecture/jendela_nako.glb",
+ "thumb": "/assets/thumbnails/architecture/jendela_nako.png",
+ "blend": "/assets/source-blender/architecture/jendela_nako.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3356
+  },
+  {
+   "level": 1,
+   "tris": 990
+  },
+  {
+   "level": 2,
+   "tris": 354
+  }
+ ],
+ "version": 1,
+ "opening": {
+  "width": 0.6,
+  "height": 1.1,
+  "sill": 0.9,
+  "depth": 0.15
+ }
+}

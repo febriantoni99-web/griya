@@ -1,0 +1,162 @@
+{
+ "id": "meja_belajar_anak",
+ "name": "Meja Belajar Anak & Kursi",
+ "pack": "bedroom",
+ "category": "meja_belajar",
+ "placement": "floor",
+ "dims": [
+  0.96,
+  1.4027,
+  0.9945
+ ],
+ "bbox": {
+  "min": [
+   -0.48,
+   -0.002,
+   -0.46
+  ],
+  "max": [
+   0.48,
+   1.4007,
+   0.5345
+  ]
+ },
+ "price": 1650000,
+ "styles": [
+  "scandinavian",
+  "minimalis"
+ ],
+ "tags": [
+  "belajar",
+  "anak",
+  "kursi"
+ ],
+ "materials": [
+  "kayu_pinus",
+  "kayu_putih",
+  "kayu_walnut",
+  "bunga_kuning",
+  "plastik_merah",
+  "plastik_hijau",
+  "plastik_biru",
+  "bunga_merah",
+  "kertas",
+  "kulit_coklat",
+  "daun_muda",
+  "kuningan"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.3,
+    -0.2
+   ],
+   "size": [
+    0.96,
+    0.6,
+    0.52
+   ]
+  },
+  {
+   "center": [
+    0,
+    0.31,
+    0.36
+   ],
+   "size": [
+    0.34,
+    0.62,
+    0.32
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.46
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "belajar",
+   "actions": [
+    "read",
+    "work",
+    "play"
+   ],
+   "pos": [
+    0,
+    0.36,
+    0.34
+   ],
+   "facing": 3.1416,
+   "pose": "sit",
+   "approach": [
+    0.5,
+    0,
+    0.36
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_laci",
+   "type": "slide",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "range": [
+    0,
+    0.2
+   ]
+  }
+ ],
+ "effects": {
+  "hiburan": 6,
+  "comfort": 3,
+  "beauty": 5
+ },
+ "clearance": {
+  "front": 0.8
+ },
+ "glb": "/assets/game-glb/bedroom/meja_belajar_anak.glb",
+ "thumb": "/assets/thumbnails/bedroom/meja_belajar_anak.png",
+ "blend": "/assets/source-blender/bedroom/meja_belajar_anak.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 5464
+  },
+  {
+   "level": 1,
+   "tris": 2132
+  },
+  {
+   "level": 2,
+   "tris": 1436
+  }
+ ],
+ "version": 1,
+ "surfaces": [
+  [
+   -0.44,
+   -0.36,
+   0.44,
+   0.03,
+   0.622
+  ]
+ ]
+}

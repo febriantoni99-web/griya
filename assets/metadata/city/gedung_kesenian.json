@@ -1,0 +1,76 @@
+{
+ "id": "gedung_kesenian",
+ "name": "Gedung Kesenian",
+ "pack": "city",
+ "category": "landmark",
+ "placement": "ground",
+ "dims": [
+  47.5,
+  25.7,
+  31.5
+ ],
+ "bbox": {
+  "min": [
+   -23.75,
+   0.0,
+   -15.75
+  ],
+  "max": [
+   23.75,
+   25.7,
+   15.75
+  ]
+ },
+ "price": 120000000000,
+ "styles": [
+  "klasik",
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:3x2",
+  "budaya",
+  "era:kota",
+  "era:metropolitan"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "granit_abu",
+  "teraso",
+  "kuningan",
+  "kayu_mahoni",
+  "plastik_merah",
+  "plastik_hitam",
+  "kaca_bening",
+  "cat_krem",
+  "baja_hitam",
+  "atap_sirap",
+  "rumput",
+  "kulit_pohon",
+  "daun_tua",
+  "daun_hijau",
+  "lampu_hangat"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/gedung_kesenian.glb",
+ "thumb": "/assets/thumbnails/city/gedung_kesenian.png",
+ "blend": "/assets/source-blender/city/gedung_kesenian.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2244
+  },
+  {
+   "level": 1,
+   "tris": 1024
+  },
+  {
+   "level": 2,
+   "tris": 528
+  }
+ ],
+ "version": 1
+}

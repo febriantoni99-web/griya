@@ -1,0 +1,139 @@
+{
+ "id": "wastafel_batu",
+ "name": "Wastafel Batu Kali di Meja Jati",
+ "pack": "bathroom",
+ "category": "wastafel",
+ "placement": "floor",
+ "dims": [
+  1.0,
+  1.0424,
+  0.4945
+ ],
+ "bbox": {
+  "min": [
+   -0.5,
+   0.0,
+   -0.235
+  ],
+  "max": [
+   0.5,
+   1.0424,
+   0.2595
+  ]
+ },
+ "price": 4200000,
+ "styles": [
+  "tropis",
+  "kampung"
+ ],
+ "tags": [
+  "cuci tangan",
+  "batu",
+  "jati"
+ ],
+ "materials": [
+  "kayu_jati",
+  "batu_kali",
+  "granit_abu",
+  "krom",
+  "baja_hitam",
+  "kain_putih",
+  "kain_krem",
+  "rotan",
+  "kaca_buram",
+  "kertas",
+  "kayu_walnut",
+  "teraso",
+  "daun_muda"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.375,
+    -0.0
+   ],
+   "size": [
+    1.0,
+    0.75,
+    0.49
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.235
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "cuci",
+   "actions": [
+    "wash_hands"
+   ],
+   "pos": [
+    -0.06,
+    0,
+    0.52
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    -0.06,
+    0,
+    0.56
+   ]
+  }
+ ],
+ "movingParts": [],
+ "utilities": {
+  "water": true,
+  "drain": true
+ },
+ "effects": {
+  "kebersihan": 11,
+  "comfort": 4,
+  "beauty": 9
+ },
+ "clearance": {
+  "front": 0.6
+ },
+ "glb": "/assets/game-glb/bathroom/wastafel_batu.glb",
+ "thumb": "/assets/thumbnails/bathroom/wastafel_batu.png",
+ "blend": "/assets/source-blender/bathroom/wastafel_batu.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 5848
+  },
+  {
+   "level": 1,
+   "tris": 2736
+  },
+  {
+   "level": 2,
+   "tris": 1305
+  }
+ ],
+ "version": 1,
+ "surfaces": [
+  [
+   0.19,
+   -0.22,
+   0.48,
+   0.22,
+   0.75
+  ]
+ ]
+}

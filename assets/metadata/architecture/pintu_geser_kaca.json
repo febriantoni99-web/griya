@@ -1,0 +1,141 @@
+{
+ "id": "pintu_geser_kaca",
+ "name": "Pintu Geser Kaca",
+ "pack": "architecture",
+ "category": "pintu",
+ "placement": "opening",
+ "dims": [
+  1.8,
+  2.2,
+  0.181
+ ],
+ "bbox": {
+  "min": [
+   -0.9,
+   0.0,
+   -0.096
+  ],
+  "max": [
+   0.9,
+   2.2,
+   0.085
+  ]
+ },
+ "price": 6500000,
+ "styles": [
+  "minimalis",
+  "industrial"
+ ],
+ "tags": [
+  "pintu",
+  "geser",
+  "kaca",
+  "teras"
+ ],
+ "materials": [
+  "baja_hitam",
+  "stainless",
+  "karet_hitam",
+  "kaca_bening",
+  "plastik_hitam"
+ ],
+ "colliders": [
+  {
+   "center": [
+    -0.4185,
+    1.1,
+    0.026
+   ],
+   "size": [
+    0.897,
+    2.2,
+    0.05
+   ]
+  },
+  {
+   "center": [
+    0.8775,
+    1.1,
+    0
+   ],
+   "size": [
+    0.045,
+    2.2,
+    0.17
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "lewat",
+   "actions": [
+    "open_door"
+   ],
+   "pos": [
+    0.42,
+    0,
+    0.5
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0.42,
+    0,
+    0.5
+   ]
+  },
+  {
+   "id": "lewat_dalam",
+   "actions": [
+    "open_door"
+   ],
+   "pos": [
+    0.42,
+    0,
+    -0.5
+   ],
+   "facing": 0.0,
+   "pose": "stand",
+   "approach": [
+    0.42,
+    0,
+    -0.5
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_daun",
+   "type": "slide",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "range": [
+    0,
+    0.767
+   ]
+  }
+ ],
+ "effects": {
+  "beauty": 6
+ },
+ "glb": "/assets/game-glb/architecture/pintu_geser_kaca.glb",
+ "thumb": "/assets/thumbnails/architecture/pintu_geser_kaca.png",
+ "blend": "/assets/source-blender/architecture/pintu_geser_kaca.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2444
+  }
+ ],
+ "version": 1,
+ "opening": {
+  "width": 1.8,
+  "height": 2.2,
+  "sill": 0,
+  "depth": 0.15
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "id": "semak_bougenville",
+ "name": "Semak Bugenvil",
+ "pack": "outdoor",
+ "category": "perdu",
+ "placement": "ground",
+ "dims": [
+  1.673,
+  1.5637,
+  2.0616
+ ],
+ "bbox": {
+  "min": [
+   -0.8314,
+   -0.0208,
+   -1.006
+  ],
+  "max": [
+   0.8416,
+   1.5429,
+   1.0556
+  ]
+ },
+ "price": 145000,
+ "styles": [
+  "tropis",
+  "klasik"
+ ],
+ "tags": [
+  "tanaman",
+  "perdu",
+  "bunga"
+ ],
+ "materials": [
+  "kulit_pohon",
+  "daun_tua",
+  "daun_hijau",
+  "bunga_merah",
+  "daun_muda"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.45,
+    -0.0
+   ],
+   "size": [
+    0.7,
+    0.9,
+    0.7
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "rawat",
+   "actions": [
+    "garden"
+   ],
+   "pos": [
+    0,
+    0,
+    0.85
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.85
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "beauty": 6
+ },
+ "glb": "/assets/game-glb/outdoor/semak_bougenville.glb",
+ "thumb": "/assets/thumbnails/outdoor/semak_bougenville.png",
+ "blend": "/assets/source-blender/outdoor/semak_bougenville.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4742
+  },
+  {
+   "level": 1,
+   "tris": 2134
+  },
+  {
+   "level": 2,
+   "tris": 1044
+  }
+ ],
+ "version": 1
+}

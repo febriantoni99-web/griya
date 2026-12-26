@@ -1,0 +1,80 @@
+{
+ "id": "partisi_kaca_loteng",
+ "name": "Partisi Kaca Petak Baja",
+ "pack": "architecture",
+ "category": "partisi",
+ "placement": "floor",
+ "dims": [
+  2.4,
+  2.7,
+  0.06
+ ],
+ "bbox": {
+  "min": [
+   -1.2,
+   0.0,
+   -0.03
+  ],
+  "max": [
+   1.2,
+   2.7,
+   0.03
+  ]
+ },
+ "price": 6200000,
+ "styles": [
+  "industrial",
+  "minimalis"
+ ],
+ "tags": [
+  "partisi",
+  "penyekat",
+  "kaca",
+  "baja",
+  "loft"
+ ],
+ "materials": [
+  "baja_hitam",
+  "kaca_buram",
+  "kaca_bening",
+  "stainless"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    1.35,
+    -0.0
+   ],
+   "size": [
+    2.4,
+    2.7,
+    0.06
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 5
+ },
+ "glb": "/assets/game-glb/architecture/partisi_kaca_loteng.glb",
+ "thumb": "/assets/thumbnails/architecture/partisi_kaca_loteng.png",
+ "blend": "/assets/source-blender/architecture/partisi_kaca_loteng.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4296
+  },
+  {
+   "level": 1,
+   "tris": 1904
+  },
+  {
+   "level": 2,
+   "tris": 1512
+  }
+ ],
+ "version": 1
+}

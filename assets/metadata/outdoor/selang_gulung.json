@@ -1,0 +1,90 @@
+{
+ "id": "selang_gulung",
+ "name": "Selang Gulung Dinding",
+ "pack": "outdoor",
+ "category": "alat_kebun",
+ "placement": "wall",
+ "dims": [
+  0.4476,
+  0.7243,
+  0.305
+ ],
+ "bbox": {
+  "min": [
+   -0.2238,
+   0.001,
+   -0.0
+  ],
+  "max": [
+   0.2238,
+   0.7253,
+   0.305
+  ]
+ },
+ "price": 345000,
+ "styles": [
+  "minimalis",
+  "kampung"
+ ],
+ "tags": [
+  "kebun",
+  "alat",
+  "pasang:0.7"
+ ],
+ "materials": [
+  "baja_hitam",
+  "stainless",
+  "plastik_hitam",
+  "plastik_hijau",
+  "kuningan",
+  "plastik_merah",
+  "kayu_oak"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "siram",
+   "actions": [
+    "garden"
+   ],
+   "pos": [
+    0,
+    0,
+    0.62
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.62
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "hiburan": 2
+ },
+ "clearance": {
+  "front": 0.5
+ },
+ "glb": "/assets/game-glb/outdoor/selang_gulung.glb",
+ "thumb": "/assets/thumbnails/outdoor/selang_gulung.png",
+ "blend": "/assets/source-blender/outdoor/selang_gulung.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 5780
+  },
+  {
+   "level": 1,
+   "tris": 2568
+  },
+  {
+   "level": 2,
+   "tris": 1076
+  }
+ ],
+ "version": 1
+}

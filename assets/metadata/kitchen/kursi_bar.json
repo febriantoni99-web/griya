@@ -1,0 +1,113 @@
+{
+ "id": "kursi_bar",
+ "name": "Kursi Bar Putar",
+ "pack": "kitchen",
+ "category": "kursi_bar",
+ "placement": "floor",
+ "dims": [
+  0.428,
+  0.9149,
+  0.4458
+ ],
+ "bbox": {
+  "min": [
+   -0.214,
+   0.0,
+   -0.2318
+  ],
+  "max": [
+   0.214,
+   0.9149,
+   0.214
+  ]
+ },
+ "price": 790000,
+ "styles": [
+  "industrial",
+  "minimalis"
+ ],
+ "tags": [
+  "bar",
+  "duduk"
+ ],
+ "materials": [
+  "baja_hitam",
+  "karet_hitam",
+  "kuningan",
+  "kayu_walnut",
+  "kulit_coklat"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.375,
+    -0.0
+   ],
+   "size": [
+    0.36,
+    0.75,
+    0.36
+   ]
+  },
+  {
+   "center": [
+    0,
+    0.835,
+    -0.205
+   ],
+   "size": [
+    0.32,
+    0.17,
+    0.07
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "duduk",
+   "actions": [
+    "sit",
+    "drink",
+    "eat"
+   ],
+   "pos": [
+    0,
+    0.747,
+    0.01
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    0,
+    0,
+    -0.52
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "kenyamanan": 6,
+  "comfort": 2,
+  "beauty": 3
+ },
+ "glb": "/assets/game-glb/kitchen/kursi_bar.glb",
+ "thumb": "/assets/thumbnails/kitchen/kursi_bar.png",
+ "blend": "/assets/source-blender/kitchen/kursi_bar.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3396
+  },
+  {
+   "level": 1,
+   "tris": 1512
+  },
+  {
+   "level": 2,
+   "tris": 558
+  }
+ ],
+ "version": 1
+}

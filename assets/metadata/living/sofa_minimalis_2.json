@@ -1,0 +1,165 @@
+{
+ "id": "sofa_minimalis_2",
+ "name": "Sofa Minimalis 2 Dudukan",
+ "pack": "living",
+ "category": "sofa",
+ "placement": "floor",
+ "dims": [
+  1.62,
+  0.8655,
+  0.86
+ ],
+ "bbox": {
+  "min": [
+   -0.81,
+   0.0,
+   -0.43
+  ],
+  "max": [
+   0.81,
+   0.8655,
+   0.43
+  ]
+ },
+ "price": 4200000,
+ "styles": [
+  "minimalis",
+  "scandinavian"
+ ],
+ "tags": [
+  "duduk",
+  "sofa",
+  "kain"
+ ],
+ "materials": [
+  "kayu_oak",
+  "kuningan",
+  "kain_abu",
+  "kain_terakota",
+  "kain_krem"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.22,
+    -0.0
+   ],
+   "size": [
+    1.62,
+    0.44,
+    0.86
+   ]
+  },
+  {
+   "center": [
+    0,
+    0.65,
+    -0.31
+   ],
+   "size": [
+    1.62,
+    0.42,
+    0.24
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.43
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "duduk_1",
+   "actions": [
+    "sit",
+    "watch_tv",
+    "read",
+    "relax",
+    "nap",
+    "chat"
+   ],
+   "pos": [
+    -0.3375,
+    0.44,
+    0.06
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    -0.3375,
+    0,
+    0.78
+   ]
+  },
+  {
+   "id": "duduk_2",
+   "actions": [
+    "sit",
+    "watch_tv",
+    "read",
+    "relax",
+    "nap",
+    "chat"
+   ],
+   "pos": [
+    0.3375,
+    0.44,
+    0.06
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    0.3375,
+    0,
+    0.78
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "kenyamanan": 18,
+  "hiburan": 2,
+  "comfort": 7,
+  "beauty": 5
+ },
+ "clearance": {
+  "front": 0.6
+ },
+ "glb": "/assets/game-glb/living/sofa_minimalis_2.glb",
+ "thumb": "/assets/thumbnails/living/sofa_minimalis_2.png",
+ "blend": "/assets/source-blender/living/sofa_minimalis_2.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 11660
+  },
+  {
+   "level": 1,
+   "tris": 5214
+  },
+  {
+   "level": 2,
+   "tris": 2112
+  }
+ ],
+ "version": 1,
+ "previews": [
+  "/assets/previews/living/sofa_minimalis_2_depan.png",
+  "/assets/previews/living/sofa_minimalis_2_samping.png",
+  "/assets/previews/living/sofa_minimalis_2_belakang.png",
+  "/assets/previews/living/sofa_minimalis_2_atas.png"
+ ]
+}

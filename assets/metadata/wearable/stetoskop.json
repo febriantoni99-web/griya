@@ -1,0 +1,48 @@
+{
+ "id": "stetoskop",
+ "name": "Stetoskop",
+ "pack": "wearable",
+ "category": "dada",
+ "placement": "ground",
+ "dims": [
+  0.1597,
+  0.3834,
+  0.2442
+ ],
+ "bbox": {
+  "min": [
+   -0.0786,
+   -0.195,
+   -0.2232
+  ],
+  "max": [
+   0.0811,
+   0.1884,
+   0.021
+  ]
+ },
+ "price": 380000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "karet_hitam",
+  "stainless",
+  "plastik_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/stetoskop.glb",
+ "thumb": "/assets/thumbnails/wearable/stetoskop.png",
+ "blend": "/assets/source-blender/wearable/stetoskop.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 620
+  }
+ ],
+ "version": 1
+}

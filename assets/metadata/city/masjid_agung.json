@@ -1,0 +1,71 @@
+{
+ "id": "masjid_agung",
+ "name": "Masjid Agung",
+ "pack": "city",
+ "category": "ibadah",
+ "placement": "ground",
+ "dims": [
+  47.5,
+  49.04,
+  47.5
+ ],
+ "bbox": {
+  "min": [
+   -23.75,
+   0.0,
+   -23.75
+  ],
+  "max": [
+   23.75,
+   49.04,
+   23.75
+  ]
+ },
+ "price": 120000000000,
+ "styles": [
+  "klasik",
+  "tropis"
+ ],
+ "tags": [
+  "tapak:3x3",
+  "era:kota",
+  "landmark"
+ ],
+ "materials": [
+  "beton_halus",
+  "marmer_putih",
+  "batu_alam",
+  "ubin_mosaik_biru",
+  "baja_hitam",
+  "kaca_bening",
+  "kuningan",
+  "kayu_mahoni",
+  "rumput",
+  "kulit_pohon",
+  "daun_hijau",
+  "air",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/masjid_agung.glb",
+ "thumb": "/assets/thumbnails/city/masjid_agung.png",
+ "blend": "/assets/source-blender/city/masjid_agung.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3278
+  },
+  {
+   "level": 1,
+   "tris": 1453
+  },
+  {
+   "level": 2,
+   "tris": 878
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,51 @@
+{
+ "id": "kalung_id",
+ "name": "Kalung Tanda Pengenal",
+ "pack": "wearable",
+ "category": "dada",
+ "placement": "ground",
+ "dims": [
+  0.1518,
+  0.4136,
+  0.2363
+ ],
+ "bbox": {
+  "min": [
+   -0.0759,
+   -0.229,
+   -0.2229
+  ],
+  "max": [
+   0.0759,
+   0.1846,
+   0.0134
+  ]
+ },
+ "price": 25000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "plastik_biru",
+  "krom",
+  "plastik_putih",
+  "cat_abu",
+  "kulit_coklat",
+  "plastik_hitam"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/kalung_id.glb",
+ "thumb": "/assets/thumbnails/wearable/kalung_id.png",
+ "blend": "/assets/source-blender/wearable/kalung_id.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 268
+  }
+ ],
+ "version": 1
+}

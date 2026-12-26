@@ -1,0 +1,82 @@
+{
+ "id": "lampu_gantung_industrial",
+ "name": "Lampu Gantung Tiga Kap Besi",
+ "pack": "living",
+ "category": "lampu",
+ "placement": "ceiling",
+ "dims": [
+  1.05,
+  0.823,
+  0.256
+ ],
+ "bbox": {
+  "min": [
+   -0.525,
+   -0.823,
+   -0.128
+  ],
+  "max": [
+   0.525,
+   0.0,
+   0.128
+  ]
+ },
+ "price": 890000,
+ "styles": [
+  "industrial"
+ ],
+ "tags": [
+  "lampu",
+  "penerangan",
+  "besi",
+  "meja makan"
+ ],
+ "materials": [
+  "baja_hitam",
+  "kayu_walnut",
+  "karet_hitam",
+  "kuningan",
+  "baja_putih",
+  "lampu_hangat"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "utilities": {
+  "watts": 27
+ },
+ "effects": {
+  "comfort": 2,
+  "beauty": 8
+ },
+ "glb": "/assets/game-glb/living/lampu_gantung_industrial.glb",
+ "thumb": "/assets/thumbnails/living/lampu_gantung_industrial.png",
+ "blend": "/assets/source-blender/living/lampu_gantung_industrial.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 6836
+  },
+  {
+   "level": 1,
+   "tris": 3042
+  },
+  {
+   "level": 2,
+   "tris": 1268
+  }
+ ],
+ "version": 1,
+ "light": {
+  "type": "point",
+  "color": "#ffd9a0",
+  "lumens": 1500,
+  "pos": [
+   0,
+   -0.84,
+   0
+  ],
+  "range": 7
+ }
+}

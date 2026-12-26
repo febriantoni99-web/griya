@@ -1,0 +1,103 @@
+{
+ "id": "anglo_arang",
+ "name": "Anglo Arang dan Kipas Bambu",
+ "pack": "kitchen",
+ "category": "kompor",
+ "placement": "floor",
+ "dims": [
+  0.6155,
+  0.29,
+  0.3599
+ ],
+ "bbox": {
+  "min": [
+   -0.291,
+   0.0,
+   -0.1839
+  ],
+  "max": [
+   0.3245,
+   0.29,
+   0.176
+  ]
+ },
+ "price": 135000,
+ "styles": [
+  "kampung",
+  "tropis"
+ ],
+ "tags": [
+  "dapur",
+  "memasak",
+  "tradisional"
+ ],
+ "materials": [
+  "cat_terakota",
+  "aspal",
+  "bunga_kuning",
+  "plastik_merah",
+  "rotan",
+  "bambu"
+ ],
+ "colliders": [
+  {
+   "center": [
+    -0.115,
+    0.14,
+    0
+   ],
+   "size": [
+    0.36,
+    0.28,
+    0.36
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "masak",
+   "actions": [
+    "cook"
+   ],
+   "pos": [
+    -0.115,
+    0,
+    0.56
+   ],
+   "facing": 3.1416,
+   "pose": "squat",
+   "approach": [
+    -0.115,
+    0,
+    0.56
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "lapar": 6,
+  "beauty": 3
+ },
+ "clearance": {
+  "front": 0.6
+ },
+ "glb": "/assets/game-glb/kitchen/anglo_arang.glb",
+ "thumb": "/assets/thumbnails/kitchen/anglo_arang.png",
+ "blend": "/assets/source-blender/kitchen/anglo_arang.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2074
+  },
+  {
+   "level": 1,
+   "tris": 908
+  },
+  {
+   "level": 2,
+   "tris": 322
+  }
+ ],
+ "version": 1
+}

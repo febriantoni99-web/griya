@@ -1,0 +1,64 @@
+{
+ "id": "tangga_loteng_lipat",
+ "name": "Tangga Loteng Lipat",
+ "pack": "architecture",
+ "category": "tangga",
+ "placement": "ceiling",
+ "dims": [
+  0.7,
+  3.0161,
+  1.429
+ ],
+ "bbox": {
+  "min": [
+   -0.35,
+   -3.0161,
+   -0.6
+  ],
+  "max": [
+   0.35,
+   0.0,
+   0.829
+  ]
+ },
+ "price": 3400000,
+ "styles": [
+  "scandinavian",
+  "minimalis",
+  "kampung"
+ ],
+ "tags": [
+  "tangga",
+  "lipat",
+  "loteng"
+ ],
+ "materials": [
+  "kayu_pinus",
+  "karet_hitam",
+  "baja_hitam",
+  "stainless",
+  "kayu_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/architecture/tangga_loteng_lipat.glb",
+ "thumb": "/assets/thumbnails/architecture/tangga_loteng_lipat.png",
+ "blend": "/assets/source-blender/architecture/tangga_loteng_lipat.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1960
+  },
+  {
+   "level": 1,
+   "tris": 832
+  },
+  {
+   "level": 2,
+   "tris": 608
+  }
+ ],
+ "version": 1
+}

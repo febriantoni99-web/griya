@@ -1,0 +1,65 @@
+{
+ "id": "sepeda_listrik",
+ "name": "Sepeda Listrik",
+ "pack": "vehicle",
+ "category": "roda_dua",
+ "placement": "ground",
+ "dims": [
+  0.5926,
+  1.23,
+  1.5644
+ ],
+ "bbox": {
+  "min": [
+   -0.2963,
+   0.0,
+   -0.7731
+  ],
+  "max": [
+   0.2963,
+   1.23,
+   0.7913
+  ]
+ },
+ "price": 5200000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "jalan",
+  "listrik"
+ ],
+ "materials": [
+  "karet_hitam",
+  "plastik_hitam",
+  "aluminium",
+  "cat_biru_langit",
+  "kulit_hitam",
+  "krom",
+  "cat_abu",
+  "lampu_putih",
+  "plastik_merah",
+  "plastik_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/sepeda_listrik.glb",
+ "thumb": "/assets/thumbnails/vehicle/sepeda_listrik.png",
+ "blend": "/assets/source-blender/vehicle/sepeda_listrik.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2173
+  },
+  {
+   "level": 1,
+   "tris": 898
+  },
+  {
+   "level": 2,
+   "tris": 246
+  }
+ ],
+ "version": 1
+}

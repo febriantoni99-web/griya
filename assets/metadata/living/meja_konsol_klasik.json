@@ -1,0 +1,132 @@
+{
+ "id": "meja_konsol_klasik",
+ "name": "Meja Konsol Mahoni",
+ "pack": "living",
+ "category": "meja",
+ "placement": "floor",
+ "dims": [
+  1.15,
+  0.8073,
+  0.3796
+ ],
+ "bbox": {
+  "min": [
+   -0.575,
+   -0.0073,
+   -0.19
+  ],
+  "max": [
+   0.575,
+   0.8,
+   0.1896
+  ]
+ },
+ "price": 2650000,
+ "styles": [
+  "klasik"
+ ],
+ "tags": [
+  "meja",
+  "konsol",
+  "mahoni",
+  "ukir"
+ ],
+ "materials": [
+  "kayu_mahoni",
+  "kayu_pinus",
+  "kuningan"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.4,
+    -0.0
+   ],
+   "size": [
+    1.15,
+    0.8,
+    0.38
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.19
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [],
+ "movingParts": [
+  {
+   "node": "MOVE_laci_kiri",
+   "type": "slide",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "range": [
+    0,
+    0.189
+   ]
+  },
+  {
+   "node": "MOVE_laci_kanan",
+   "type": "slide",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "range": [
+    0,
+    0.189
+   ]
+  }
+ ],
+ "effects": {
+  "comfort": 1,
+  "beauty": 10
+ },
+ "clearance": {
+  "front": 0.4
+ },
+ "glb": "/assets/game-glb/living/meja_konsol_klasik.glb",
+ "thumb": "/assets/thumbnails/living/meja_konsol_klasik.png",
+ "blend": "/assets/source-blender/living/meja_konsol_klasik.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 6556
+  },
+  {
+   "level": 1,
+   "tris": 2550
+  },
+  {
+   "level": 2,
+   "tris": 1362
+  }
+ ],
+ "version": 1,
+ "surfaces": [
+  [
+   -0.545,
+   -0.17,
+   0.545,
+   0.15,
+   0.8
+  ]
+ ]
+}

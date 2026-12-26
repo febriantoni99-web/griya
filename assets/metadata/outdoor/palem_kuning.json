@@ -1,0 +1,96 @@
+{
+ "id": "palem_kuning",
+ "name": "Palem Kuning",
+ "pack": "outdoor",
+ "category": "pohon",
+ "placement": "ground",
+ "dims": [
+  3.1729,
+  2.4459,
+  2.9645
+ ],
+ "bbox": {
+  "min": [
+   -1.6274,
+   0.0,
+   -1.413
+  ],
+  "max": [
+   1.5455,
+   2.4459,
+   1.5515
+  ]
+ },
+ "price": 475000,
+ "styles": [
+  "tropis",
+  "minimalis"
+ ],
+ "tags": [
+  "tanaman",
+  "palem"
+ ],
+ "materials": [
+  "bambu",
+  "daun_muda",
+  "daun_hijau",
+  "daun_tua"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.7,
+    -0.0
+   ],
+   "size": [
+    0.55,
+    1.4,
+    0.5
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "rawat",
+   "actions": [
+    "garden"
+   ],
+   "pos": [
+    0,
+    0,
+    0.8
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.8
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "beauty": 7
+ },
+ "glb": "/assets/game-glb/outdoor/palem_kuning.glb",
+ "thumb": "/assets/thumbnails/outdoor/palem_kuning.png",
+ "blend": "/assets/source-blender/outdoor/palem_kuning.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 8532
+  },
+  {
+   "level": 1,
+   "tris": 3840
+  },
+  {
+   "level": 2,
+   "tris": 1449
+  }
+ ],
+ "version": 1
+}

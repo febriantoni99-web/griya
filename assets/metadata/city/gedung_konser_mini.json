@@ -1,0 +1,80 @@
+{
+ "id": "gedung_konser_mini",
+ "name": "Gedung Konser Mini",
+ "pack": "city",
+ "category": "niaga",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  14.6,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   0.0,
+   -7.8
+  ],
+  "max": [
+   15.8,
+   14.6,
+   7.8
+  ]
+ },
+ "price": 24000000000,
+ "styles": [
+  "klasik",
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:2x1",
+  "musik",
+  "hiburan"
+ ],
+ "materials": [
+  "beton_halus",
+  "ubin_abu_60",
+  "cat_terakota",
+  "kayu_jati",
+  "kuningan",
+  "atap_spandek",
+  "kayu_oak",
+  "kaca_bening",
+  "cat_putih",
+  "cat_arang",
+  "lampu_putih",
+  "plastik_merah",
+  "lampu_hangat",
+  "cat_krem",
+  "plastik_hitam",
+  "baja_putih",
+  "baja_hitam",
+  "plastik_biru",
+  "bunga_kuning",
+  "granit_abu",
+  "kulit_pohon",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/gedung_konser_mini.glb",
+ "thumb": "/assets/thumbnails/city/gedung_konser_mini.png",
+ "blend": "/assets/source-blender/city/gedung_konser_mini.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1376
+  },
+  {
+   "level": 1,
+   "tris": 628
+  },
+  {
+   "level": 2,
+   "tris": 507
+  }
+ ],
+ "version": 1
+}

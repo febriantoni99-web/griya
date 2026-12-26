@@ -1,0 +1,84 @@
+{
+ "id": "pelabuhan",
+ "name": "Pelabuhan",
+ "pack": "city",
+ "category": "transportasi",
+ "placement": "ground",
+ "dims": [
+  63.6,
+  24.0,
+  31.6
+ ],
+ "bbox": {
+  "min": [
+   -31.8,
+   0.0,
+   -15.8
+  ],
+  "max": [
+   31.8,
+   24.0,
+   15.8
+  ]
+ },
+ "price": 950000000000,
+ "styles": [
+  "industrial"
+ ],
+ "tags": [
+  "tapak:4x2",
+  "kapal",
+  "pelabuhan",
+  "logistik"
+ ],
+ "materials": [
+  "beton_halus",
+  "beton_ekspos",
+  "air",
+  "karet_hitam",
+  "bunga_kuning",
+  "plastik_merah",
+  "cat_arang",
+  "cat_hijau_sage",
+  "cat_putih",
+  "plastik_hitam",
+  "kaca_bening",
+  "plastik_biru",
+  "baja_putih",
+  "plastik_hijau",
+  "cat_terakota",
+  "baja_hitam",
+  "cat_biru_langit",
+  "batu_kali",
+  "lampu_hangat",
+  "atap_spandek",
+  "kayu_putih",
+  "aluminium",
+  "aspal",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_muda"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/pelabuhan.glb",
+ "thumb": "/assets/thumbnails/city/pelabuhan.png",
+ "blend": "/assets/source-blender/city/pelabuhan.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3895
+  },
+  {
+   "level": 1,
+   "tris": 2960
+  },
+  {
+   "level": 2,
+   "tris": 1519
+  }
+ ],
+ "version": 1
+}

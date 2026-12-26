@@ -1,0 +1,157 @@
+{
+ "id": "gerbang_geser_3m",
+ "name": "Gerbang Geser Besi 3 m",
+ "pack": "outdoor",
+ "category": "gerbang",
+ "placement": "ground",
+ "dims": [
+  3.0,
+  1.64,
+  0.2425
+ ],
+ "bbox": {
+  "min": [
+   -1.5,
+   0.0,
+   -0.18
+  ],
+  "max": [
+   1.5,
+   1.64,
+   0.0625
+  ]
+ },
+ "price": 4850000,
+ "styles": [
+  "minimalis",
+  "kampung"
+ ],
+ "tags": [
+  "pagar",
+  "gerbang",
+  "pintu"
+ ],
+ "materials": [
+  "baja_hitam",
+  "beton_ekspos",
+  "stainless",
+  "plastik_putih",
+  "kuningan"
+ ],
+ "colliders": [
+  {
+   "center": [
+    -1.45,
+    0.81,
+    0
+   ],
+   "size": [
+    0.1,
+    1.62,
+    0.1
+   ]
+  },
+  {
+   "center": [
+    1.45,
+    0.81,
+    0
+   ],
+   "size": [
+    0.1,
+    1.62,
+    0.1
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "kiri",
+   "type": "pagar",
+   "pos": [
+    -1.5,
+    0,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "kanan",
+   "type": "pagar",
+   "pos": [
+    1.5,
+    0,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "buka",
+   "actions": [
+    "open_door"
+   ],
+   "pos": [
+    -1.1,
+    0,
+    0.55
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    -1.1,
+    0,
+    0.55
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_daun",
+   "type": "slide",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0,
+    2.6
+   ]
+  }
+ ],
+ "effects": {
+  "beauty": 3
+ },
+ "clearance": {
+  "front": 0.6,
+  "back": 0.4
+ },
+ "glb": "/assets/game-glb/outdoor/gerbang_geser_3m.glb",
+ "thumb": "/assets/thumbnails/outdoor/gerbang_geser_3m.png",
+ "blend": "/assets/source-blender/outdoor/gerbang_geser_3m.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 7704
+  },
+  {
+   "level": 1,
+   "tris": 562
+  },
+  {
+   "level": 2,
+   "tris": 250
+  }
+ ],
+ "version": 1
+}

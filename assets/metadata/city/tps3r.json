@@ -1,0 +1,78 @@
+{
+ "id": "tps3r",
+ "name": "TPS 3R",
+ "pack": "city",
+ "category": "utilitas",
+ "placement": "ground",
+ "dims": [
+  15.6,
+  5.6767,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -7.8,
+   -0.7448,
+   -7.8
+  ],
+  "max": [
+   7.8,
+   4.9319,
+   7.8
+  ]
+ },
+ "price": 750000000,
+ "styles": [
+  "kampung",
+  "industrial"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "sampah",
+  "daur ulang"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "bata_putih",
+  "beton_ekspos",
+  "plastik_hijau",
+  "atap_spandek",
+  "cat_putih",
+  "plastik_biru",
+  "kertas",
+  "bunga_kuning",
+  "plastik_merah",
+  "cat_arang",
+  "baja_hitam",
+  "plastik_hitam",
+  "batu_kali",
+  "rumput",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_muda",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/tps3r.glb",
+ "thumb": "/assets/thumbnails/city/tps3r.png",
+ "blend": "/assets/source-blender/city/tps3r.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2521
+  },
+  {
+   "level": 1,
+   "tris": 1138
+  },
+  {
+   "level": 2,
+   "tris": 460
+  }
+ ],
+ "version": 1
+}

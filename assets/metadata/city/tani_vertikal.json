@@ -1,0 +1,72 @@
+{
+ "id": "tani_vertikal",
+ "name": "Menara Tani Vertikal",
+ "pack": "city",
+ "category": "tani",
+ "placement": "ground",
+ "dims": [
+  15.5,
+  20.2,
+  15.5
+ ],
+ "bbox": {
+  "min": [
+   -7.75,
+   0.0,
+   -7.75
+  ],
+  "max": [
+   7.75,
+   20.2,
+   7.75
+  ]
+ },
+ "price": 6800000000,
+ "styles": [
+  "minimalis",
+  "tropis"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "era:metropolitan"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "rumput",
+  "cat_putih",
+  "baja_hitam",
+  "kaca_bening",
+  "daun_muda",
+  "daun_hijau",
+  "daun_tua",
+  "plastik_hitam",
+  "baja_putih",
+  "plastik_biru",
+  "aluminium",
+  "plastik_hijau",
+  "kulit_pohon"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/tani_vertikal.glb",
+ "thumb": "/assets/thumbnails/city/tani_vertikal.png",
+ "blend": "/assets/source-blender/city/tani_vertikal.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1504
+  },
+  {
+   "level": 1,
+   "tris": 820
+  },
+  {
+   "level": 2,
+   "tris": 492
+  }
+ ],
+ "version": 1
+}

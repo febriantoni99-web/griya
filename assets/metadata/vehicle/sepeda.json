@@ -1,0 +1,67 @@
+{
+ "id": "sepeda",
+ "name": "Sepeda Kota",
+ "pack": "vehicle",
+ "category": "roda_dua",
+ "placement": "ground",
+ "dims": [
+  0.583,
+  1.0611,
+  1.7811
+ ],
+ "bbox": {
+  "min": [
+   -0.2915,
+   0.0,
+   -0.8816
+  ],
+  "max": [
+   0.2915,
+   1.0611,
+   0.8995
+  ]
+ },
+ "price": 2400000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "jalan",
+  "olahraga"
+ ],
+ "materials": [
+  "karet_hitam",
+  "aluminium",
+  "stainless",
+  "cat_hijau_sage",
+  "krom",
+  "kulit_coklat",
+  "rotan",
+  "kayu_walnut",
+  "baja_hitam",
+  "plastik_hitam",
+  "lampu_putih",
+  "plastik_merah"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/sepeda.glb",
+ "thumb": "/assets/thumbnails/vehicle/sepeda.png",
+ "blend": "/assets/source-blender/vehicle/sepeda.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1662
+  },
+  {
+   "level": 1,
+   "tris": 802
+  },
+  {
+   "level": 2,
+   "tris": 154
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,75 @@
+{
+ "id": "roster_kawung",
+ "name": "Roster Kawung",
+ "pack": "architecture",
+ "category": "roster",
+ "placement": "opening",
+ "dims": [
+  0.2,
+  0.2,
+  0.11
+ ],
+ "bbox": {
+  "min": [
+   -0.1,
+   0.0,
+   -0.055
+  ],
+  "max": [
+   0.1,
+   0.2,
+   0.055
+  ]
+ },
+ "price": 28000,
+ "styles": [
+  "tropis",
+  "industrial",
+  "minimalis"
+ ],
+ "tags": [
+  "roster",
+  "ventilasi",
+  "modul"
+ ],
+ "materials": [
+  "beton_halus"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.1,
+    -0.0
+   ],
+   "size": [
+    0.2,
+    0.2,
+    0.11
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "comfort": 1,
+  "beauty": 1
+ },
+ "glb": "/assets/game-glb/architecture/roster_kawung.glb",
+ "thumb": "/assets/thumbnails/architecture/roster_kawung.png",
+ "blend": "/assets/source-blender/architecture/roster_kawung.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1138
+  }
+ ],
+ "version": 1,
+ "opening": {
+  "width": 0.2,
+  "height": 0.2,
+  "sill": 1.2,
+  "depth": 0.1
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "id": "angklung_gantung",
+ "name": "Angklung Satu Oktaf",
+ "pack": "living",
+ "category": "musik",
+ "placement": "floor",
+ "dims": [
+  1.68,
+  1.3362,
+  0.4934
+ ],
+ "bbox": {
+  "min": [
+   -0.84,
+   -0.0029,
+   -0.2467
+  ],
+  "max": [
+   0.84,
+   1.3333,
+   0.2467
+  ]
+ },
+ "price": 950000,
+ "styles": [
+  "tropis",
+  "kampung",
+  "klasik"
+ ],
+ "tags": [
+  "angklung",
+  "musik",
+  "bambu",
+  "hiburan"
+ ],
+ "materials": [
+  "bambu",
+  "rotan",
+  "kain_terakota",
+  "bunga_kuning",
+  "kain_hijau"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.635,
+    -0.0
+   ],
+   "size": [
+    1.6,
+    1.27,
+    0.46
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "main",
+   "actions": [
+    "play"
+   ],
+   "pos": [
+    0,
+    0,
+    0.62
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.62
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "hiburan": 17,
+  "beauty": 9
+ },
+ "clearance": {
+  "front": 0.5
+ },
+ "glb": "/assets/game-glb/living/angklung_gantung.glb",
+ "thumb": "/assets/thumbnails/living/angklung_gantung.png",
+ "blend": "/assets/source-blender/living/angklung_gantung.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 6064
+  },
+  {
+   "level": 1,
+   "tris": 2818
+  },
+  {
+   "level": 2,
+   "tris": 1733
+  }
+ ],
+ "version": 1
+}

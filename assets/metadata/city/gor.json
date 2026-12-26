@@ -1,0 +1,72 @@
+{
+ "id": "gor",
+ "name": "Gelanggang Olahraga",
+ "pack": "city",
+ "category": "taman",
+ "placement": "ground",
+ "dims": [
+  31.5,
+  13.6748,
+  31.5
+ ],
+ "bbox": {
+  "min": [
+   -15.75,
+   -0.0748,
+   -15.75
+  ],
+  "max": [
+   15.75,
+   13.6,
+   15.75
+  ]
+ },
+ "price": 28000000000,
+ "styles": [
+  "minimalis",
+  "tropis"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "olahraga",
+  "era:kota"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "rumput",
+  "cat_putih",
+  "baja_hitam",
+  "kaca_bening",
+  "cat_terakota",
+  "atap_sirap",
+  "kayu_putih",
+  "plastik_biru",
+  "bunga_kuning",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/gor.glb",
+ "thumb": "/assets/thumbnails/city/gor.png",
+ "blend": "/assets/source-blender/city/gor.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2596
+  },
+  {
+   "level": 1,
+   "tris": 1165
+  },
+  {
+   "level": 2,
+   "tris": 432
+  }
+ ],
+ "version": 1
+}

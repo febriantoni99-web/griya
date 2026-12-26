@@ -1,0 +1,71 @@
+{
+ "id": "tugu_perjuangan",
+ "name": "Tugu Perjuangan",
+ "pack": "city",
+ "category": "landmark",
+ "placement": "ground",
+ "dims": [
+  31.5,
+  44.8,
+  31.5
+ ],
+ "bbox": {
+  "min": [
+   -15.75,
+   0.0,
+   -15.75
+  ],
+  "max": [
+   15.75,
+   44.8,
+   15.75
+  ]
+ },
+ "price": 28000000000,
+ "styles": [
+  "klasik",
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "monumen",
+  "era:kota_kecil",
+  "era:kota"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "rumput",
+  "kulit_pohon",
+  "daun_tua",
+  "daun_hijau",
+  "granit_abu",
+  "marmer_putih",
+  "cat_putih",
+  "plastik_merah",
+  "kuningan",
+  "lampu_hangat"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/tugu_perjuangan.glb",
+ "thumb": "/assets/thumbnails/city/tugu_perjuangan.png",
+ "blend": "/assets/source-blender/city/tugu_perjuangan.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3109
+  },
+  {
+   "level": 1,
+   "tris": 1387
+  },
+  {
+   "level": 2,
+   "tris": 513
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,106 @@
+{
+ "id": "ayunan_rotan_gantung",
+ "name": "Ayunan Rotan Telur",
+ "pack": "outdoor",
+ "category": "kursi_taman",
+ "placement": "floor",
+ "dims": [
+  1.0842,
+  2.0952,
+  1.1161
+ ],
+ "bbox": {
+  "min": [
+   -0.5421,
+   -0.0001,
+   -0.654
+  ],
+  "max": [
+   0.5421,
+   2.0951,
+   0.4621
+  ]
+ },
+ "price": 1950000,
+ "styles": [
+  "tropis",
+  "scandinavian"
+ ],
+ "tags": [
+  "duduk",
+  "taman",
+  "ayunan"
+ ],
+ "materials": [
+  "rotan",
+  "kayu_oak",
+  "kain_krem",
+  "kain_hijau",
+  "baja_hitam",
+  "stainless"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.95,
+    -0.13
+   ],
+   "size": [
+    0.98,
+    1.9,
+    1.0
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "duduk",
+   "actions": [
+    "sit",
+    "relax",
+    "read"
+   ],
+   "pos": [
+    0,
+    0.575,
+    0.06
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    0,
+    0,
+    0.72
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "kenyamanan": 14,
+  "comfort": 6,
+  "beauty": 6
+ },
+ "clearance": {
+  "front": 0.6
+ },
+ "glb": "/assets/game-glb/outdoor/ayunan_rotan_gantung.glb",
+ "thumb": "/assets/thumbnails/outdoor/ayunan_rotan_gantung.png",
+ "blend": "/assets/source-blender/outdoor/ayunan_rotan_gantung.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 5952
+  },
+  {
+   "level": 1,
+   "tris": 2854
+  },
+  {
+   "level": 2,
+   "tris": 1226
+  }
+ ],
+ "version": 1
+}

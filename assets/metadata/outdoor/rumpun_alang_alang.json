@@ -1,0 +1,83 @@
+{
+ "id": "rumpun_alang_alang",
+ "name": "Rumpun Alang-alang",
+ "pack": "outdoor",
+ "category": "perdu",
+ "placement": "ground",
+ "dims": [
+  1.1726,
+  1.1928,
+  1.1278
+ ],
+ "bbox": {
+  "min": [
+   -0.5898,
+   -0.0006,
+   -0.5463
+  ],
+  "max": [
+   0.5828,
+   1.1922,
+   0.5815
+  ]
+ },
+ "price": 45000,
+ "styles": [
+  "tropis",
+  "minimalis"
+ ],
+ "tags": [
+  "tanaman",
+  "rumput"
+ ],
+ "materials": [
+  "daun_hijau",
+  "daun_muda",
+  "daun_tua",
+  "bunga_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "rawat",
+   "actions": [
+    "garden"
+   ],
+   "pos": [
+    0,
+    0,
+    0.65
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.65
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "beauty": 3
+ },
+ "glb": "/assets/game-glb/outdoor/rumpun_alang_alang.glb",
+ "thumb": "/assets/thumbnails/outdoor/rumpun_alang_alang.png",
+ "blend": "/assets/source-blender/outdoor/rumpun_alang_alang.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1418
+  },
+  {
+   "level": 1,
+   "tris": 598
+  },
+  {
+   "level": 2,
+   "tris": 450
+  }
+ ],
+ "version": 1
+}

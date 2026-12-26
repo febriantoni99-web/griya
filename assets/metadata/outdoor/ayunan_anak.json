@@ -1,0 +1,158 @@
+{
+ "id": "ayunan_anak",
+ "name": "Ayunan Anak Ganda",
+ "pack": "outdoor",
+ "category": "permainan",
+ "placement": "ground",
+ "dims": [
+  2.5278,
+  2.0077,
+  1.33
+ ],
+ "bbox": {
+  "min": [
+   -1.2639,
+   -0.0077,
+   -0.665
+  ],
+  "max": [
+   1.2639,
+   2.0,
+   0.665
+  ]
+ },
+ "price": 1650000,
+ "styles": [
+  "kampung",
+  "minimalis"
+ ],
+ "tags": [
+  "bermain",
+  "anak",
+  "taman"
+ ],
+ "materials": [
+  "plastik_merah",
+  "karet_hitam",
+  "plastik_hitam",
+  "plastik_biru",
+  "stainless",
+  "plastik_hijau"
+ ],
+ "colliders": [
+  {
+   "center": [
+    -0.52,
+    0.25,
+    0
+   ],
+   "size": [
+    0.46,
+    0.5,
+    0.24
+   ]
+  },
+  {
+   "center": [
+    0.52,
+    0.25,
+    0
+   ],
+   "size": [
+    0.46,
+    0.5,
+    0.24
+   ]
+  },
+  {
+   "center": [
+    -1.17,
+    0.95,
+    0
+   ],
+   "size": [
+    0.12,
+    1.9,
+    1.3
+   ]
+  },
+  {
+   "center": [
+    1.17,
+    0.95,
+    0
+   ],
+   "size": [
+    0.12,
+    1.9,
+    1.3
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "ayun1",
+   "actions": [
+    "play"
+   ],
+   "pos": [
+    -0.52,
+    0.445,
+    0
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    -0.52,
+    0,
+    0.72
+   ]
+  },
+  {
+   "id": "ayun2",
+   "actions": [
+    "play"
+   ],
+   "pos": [
+    0.52,
+    0.445,
+    0
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    0.52,
+    0,
+    0.72
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "hiburan": 12,
+  "beauty": 2
+ },
+ "clearance": {
+  "front": 0.9,
+  "back": 0.6
+ },
+ "glb": "/assets/game-glb/outdoor/ayunan_anak.glb",
+ "thumb": "/assets/thumbnails/outdoor/ayunan_anak.png",
+ "blend": "/assets/source-blender/outdoor/ayunan_anak.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4324
+  },
+  {
+   "level": 1,
+   "tris": 2006
+  },
+  {
+   "level": 2,
+   "tris": 1172
+  }
+ ],
+ "version": 1
+}

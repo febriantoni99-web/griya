@@ -1,0 +1,72 @@
+{
+ "id": "kincir_angin",
+ "name": "Kincir Angin",
+ "pack": "city",
+ "category": "utilitas",
+ "placement": "ground",
+ "dims": [
+  15.6,
+  54.7826,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -7.8,
+   -0.2284,
+   -7.8
+  ],
+  "max": [
+   7.8,
+   54.5542,
+   7.8
+  ]
+ },
+ "price": 6800000000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "listrik",
+  "angin",
+  "hijau"
+ ],
+ "materials": [
+  "beton_halus",
+  "rumput",
+  "beton_ekspos",
+  "cat_putih",
+  "plastik_hijau",
+  "aluminium",
+  "baja_hitam",
+  "plastik_merah",
+  "cat_hijau_sage",
+  "kayu_putih",
+  "koral",
+  "daun_hijau",
+  "daun_muda",
+  "bunga_kuning"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/kincir_angin.glb",
+ "thumb": "/assets/thumbnails/city/kincir_angin.png",
+ "blend": "/assets/source-blender/city/kincir_angin.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1720
+  },
+  {
+   "level": 1,
+   "tris": 766
+  },
+  {
+   "level": 2,
+   "tris": 261
+  }
+ ],
+ "version": 1
+}

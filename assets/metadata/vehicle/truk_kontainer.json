@@ -1,0 +1,67 @@
+{
+ "id": "truk_kontainer",
+ "name": "Truk Kontainer",
+ "pack": "vehicle",
+ "category": "niaga",
+ "placement": "ground",
+ "dims": [
+  2.965,
+  3.96,
+  14.984
+ ],
+ "bbox": {
+  "min": [
+   -1.4825,
+   0.0,
+   -7.507
+  ],
+  "max": [
+   1.4825,
+   3.96,
+   7.477
+  ]
+ },
+ "price": 1650000000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "jalan",
+  "niaga",
+  "pelabuhan"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "cat_putih",
+  "lampu_putih",
+  "krom",
+  "cermin",
+  "plastik_putih",
+  "karet_hitam",
+  "aluminium",
+  "baja_hitam",
+  "cat_terakota",
+  "plastik_merah"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/truk_kontainer.glb",
+ "thumb": "/assets/thumbnails/vehicle/truk_kontainer.png",
+ "blend": "/assets/source-blender/vehicle/truk_kontainer.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4726
+  },
+  {
+   "level": 1,
+   "tris": 2268
+  },
+  {
+   "level": 2,
+   "tris": 322
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,143 @@
+{
+ "id": "nakas_jati",
+ "name": "Nakas Jati Laci",
+ "pack": "bedroom",
+ "category": "nakas",
+ "placement": "floor",
+ "dims": [
+  0.49,
+  0.5239,
+  0.442
+ ],
+ "bbox": {
+  "min": [
+   -0.245,
+   -0.0019,
+   -0.215
+  ],
+  "max": [
+   0.245,
+   0.522,
+   0.227
+  ]
+ },
+ "price": 950000,
+ "styles": [
+  "tropis",
+  "klasik"
+ ],
+ "tags": [
+  "jati",
+  "simpan"
+ ],
+ "materials": [
+  "kayu_jati",
+  "kuningan",
+  "plastik_biru",
+  "kertas",
+  "kulit_coklat",
+  "teraso",
+  "kayu_pinus",
+  "plastik_merah",
+  "kayu_walnut"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.26,
+    0.006
+   ],
+   "size": [
+    0.49,
+    0.5239,
+    0.442
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.215
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "buka",
+   "actions": [
+    "read"
+   ],
+   "pos": [
+    0,
+    0,
+    0.55
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.55
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_laci",
+   "type": "slide",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "range": [
+    0,
+    0.24
+   ]
+  }
+ ],
+ "effects": {
+  "comfort": 1,
+  "beauty": 3
+ },
+ "clearance": {
+  "front": 0.4
+ },
+ "glb": "/assets/game-glb/bedroom/nakas_jati.glb",
+ "thumb": "/assets/thumbnails/bedroom/nakas_jati.png",
+ "blend": "/assets/source-blender/bedroom/nakas_jati.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3586
+  },
+  {
+   "level": 1,
+   "tris": 782
+  },
+  {
+   "level": 2,
+   "tris": 319
+  }
+ ],
+ "version": 1,
+ "surfaces": [
+  [
+   -0.23,
+   -0.2,
+   0.23,
+   0.2,
+   0.522
+  ]
+ ]
+}

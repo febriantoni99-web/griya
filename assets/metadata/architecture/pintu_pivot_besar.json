@@ -1,0 +1,139 @@
+{
+ "id": "pintu_pivot_besar",
+ "name": "Pintu Pivot Bilah Walnut",
+ "pack": "architecture",
+ "category": "pintu",
+ "placement": "opening",
+ "dims": [
+  1.2,
+  2.4,
+  0.188
+ ],
+ "bbox": {
+  "min": [
+   -0.6,
+   0.0,
+   -0.09
+  ],
+  "max": [
+   0.6,
+   2.4,
+   0.098
+  ]
+ },
+ "price": 14500000,
+ "styles": [
+  "minimalis",
+  "tropis"
+ ],
+ "tags": [
+  "pintu",
+  "pivot",
+  "utama",
+  "walnut"
+ ],
+ "materials": [
+  "baja_hitam",
+  "kayu_walnut",
+  "stainless"
+ ],
+ "colliders": [
+  {
+   "center": [
+    -0.58,
+    1.2,
+    0
+   ],
+   "size": [
+    0.04,
+    2.4,
+    0.17
+   ]
+  },
+  {
+   "center": [
+    0.58,
+    1.2,
+    0
+   ],
+   "size": [
+    0.04,
+    2.4,
+    0.17
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "lewat",
+   "actions": [
+    "open_door"
+   ],
+   "pos": [
+    0,
+    0,
+    0.6
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.6
+   ]
+  },
+  {
+   "id": "lewat_dalam",
+   "actions": [
+    "open_door"
+   ],
+   "pos": [
+    0,
+    0,
+    -0.6
+   ],
+   "facing": 0.0,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    -0.6
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_daun",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.5359
+   ]
+  }
+ ],
+ "effects": {
+  "beauty": 9
+ },
+ "glb": "/assets/game-glb/architecture/pintu_pivot_besar.glb",
+ "thumb": "/assets/thumbnails/architecture/pintu_pivot_besar.png",
+ "blend": "/assets/source-blender/architecture/pintu_pivot_besar.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3704
+  }
+ ],
+ "version": 1,
+ "opening": {
+  "width": 1.2,
+  "height": 2.4,
+  "sill": 0,
+  "depth": 0.15
+ }
+}

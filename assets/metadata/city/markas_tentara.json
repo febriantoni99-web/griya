@@ -1,0 +1,76 @@
+{
+ "id": "markas_tentara",
+ "name": "Markas Tentara",
+ "pack": "city",
+ "category": "layanan",
+ "placement": "ground",
+ "dims": [
+  47.5,
+  12.45,
+  31.5
+ ],
+ "bbox": {
+  "min": [
+   -23.75,
+   0.0,
+   -15.75
+  ],
+  "max": [
+   23.75,
+   12.45,
+   15.75
+  ]
+ },
+ "price": 45000000000,
+ "styles": [
+  "industrial"
+ ],
+ "tags": [
+  "tapak:3x2",
+  "keamanan",
+  "era:kota"
+ ],
+ "materials": [
+  "beton_halus",
+  "rumput",
+  "aspal",
+  "cat_putih",
+  "cat_hijau_sage",
+  "genteng_beton",
+  "kayu_putih",
+  "daun_tua",
+  "baja_hitam",
+  "kaca_bening",
+  "kuningan",
+  "kayu_jati",
+  "kayu_walnut",
+  "kain_hijau",
+  "kayu_mahoni",
+  "plastik_merah",
+  "aluminium",
+  "kain_putih",
+  "kulit_pohon"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/markas_tentara.glb",
+ "thumb": "/assets/thumbnails/city/markas_tentara.png",
+ "blend": "/assets/source-blender/city/markas_tentara.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1878
+  },
+  {
+   "level": 1,
+   "tris": 954
+  },
+  {
+   "level": 2,
+   "tris": 784
+  }
+ ],
+ "version": 1
+}

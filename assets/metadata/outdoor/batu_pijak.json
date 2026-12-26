@@ -1,0 +1,65 @@
+{
+ "id": "batu_pijak",
+ "name": "Batu Pijak Andesit",
+ "pack": "outdoor",
+ "category": "jalan_taman",
+ "placement": "ground",
+ "dims": [
+  0.85,
+  0.0682,
+  2.4267
+ ],
+ "bbox": {
+  "min": [
+   -0.4439,
+   -0.0072,
+   -1.218
+  ],
+  "max": [
+   0.4061,
+   0.061,
+   1.2087
+  ]
+ },
+ "price": 240000,
+ "styles": [
+  "tropis",
+  "minimalis"
+ ],
+ "tags": [
+  "taman",
+  "jalan"
+ ],
+ "materials": [
+  "batu_kali",
+  "koral",
+  "batu_alam",
+  "daun_muda",
+  "daun_hijau"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 2
+ },
+ "glb": "/assets/game-glb/outdoor/batu_pijak.glb",
+ "thumb": "/assets/thumbnails/outdoor/batu_pijak.png",
+ "blend": "/assets/source-blender/outdoor/batu_pijak.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1400
+  },
+  {
+   "level": 1,
+   "tris": 610
+  },
+  {
+   "level": 2,
+   "tris": 316
+  }
+ ],
+ "version": 1
+}

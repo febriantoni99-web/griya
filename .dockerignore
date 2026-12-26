@@ -1,0 +1,17 @@
+.git
+.claude
+.env*
+node_modules
+dist
+dist-server
+server/data
+docs
+dev
+tests
+scripts/blender
+scripts/qa
+assets/previews
+assets/source-blender
+**/*.blend
+**/*.blend1
+**/*.log

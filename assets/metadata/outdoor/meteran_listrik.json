@@ -1,0 +1,96 @@
+{
+ "id": "meteran_listrik",
+ "name": "Meteran Listrik Prabayar 2200 VA",
+ "pack": "outdoor",
+ "category": "utilitas_listrik",
+ "placement": "wall",
+ "dims": [
+  0.25,
+  0.68,
+  0.102
+ ],
+ "bbox": {
+  "min": [
+   -0.125,
+   0.0,
+   -0.0
+  ],
+  "max": [
+   0.125,
+   0.68,
+   0.102
+  ]
+ },
+ "price": 1650000,
+ "styles": [
+  "minimalis",
+  "kampung"
+ ],
+ "tags": [
+  "sumber:listrik",
+  "watt:2200",
+  "pasang:1.5"
+ ],
+ "materials": [
+  "kayu_jati",
+  "stainless",
+  "plastik_putih",
+  "plastik_hitam",
+  "layar",
+  "lampu_putih",
+  "plastik_biru",
+  "plastik_merah",
+  "plastik_hijau",
+  "kuningan"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.34,
+    0.051
+   ],
+   "size": [
+    0.25,
+    0.68,
+    0.102
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "listrik",
+   "type": "listrik",
+   "pos": [
+    0,
+    0,
+    0.03
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ]
+  }
+ ],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/outdoor/meteran_listrik.glb",
+ "thumb": "/assets/thumbnails/outdoor/meteran_listrik.png",
+ "blend": "/assets/source-blender/outdoor/meteran_listrik.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3516
+  },
+  {
+   "level": 1,
+   "tris": 1574
+  },
+  {
+   "level": 2,
+   "tris": 528
+  }
+ ],
+ "version": 1
+}

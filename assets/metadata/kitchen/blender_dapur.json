@@ -1,0 +1,84 @@
+{
+ "id": "blender_dapur",
+ "name": "Blender Bumbu",
+ "pack": "kitchen",
+ "category": "alat_masak",
+ "placement": "surface",
+ "dims": [
+  0.2092,
+  0.386,
+  0.1845
+ ],
+ "bbox": {
+  "min": [
+   -0.088,
+   0.0,
+   -0.088
+  ],
+  "max": [
+   0.1212,
+   0.386,
+   0.0965
+  ]
+ },
+ "price": 425000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "dapur",
+  "elektronik",
+  "memasak"
+ ],
+ "materials": [
+  "plastik_merah",
+  "karet_hitam",
+  "krom",
+  "plastik_hitam",
+  "kaca_bening",
+  "bunga_merah",
+  "kaca_buram",
+  "plastik_putih"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0166,
+    0.193,
+    0.0042
+   ],
+   "size": [
+    0.2092,
+    0.386,
+    0.1845
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "utilities": {
+  "watts": 300
+ },
+ "effects": {
+  "lapar": 2
+ },
+ "glb": "/assets/game-glb/kitchen/blender_dapur.glb",
+ "thumb": "/assets/thumbnails/kitchen/blender_dapur.png",
+ "blend": "/assets/source-blender/kitchen/blender_dapur.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1720
+  },
+  {
+   "level": 1,
+   "tris": 762
+  },
+  {
+   "level": 2,
+   "tris": 317
+  }
+ ],
+ "version": 1
+}

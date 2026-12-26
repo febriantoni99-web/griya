@@ -1,0 +1,79 @@
+{
+ "id": "museum_nusantara",
+ "name": "Museum Nusantara",
+ "pack": "city",
+ "category": "landmark",
+ "placement": "ground",
+ "dims": [
+  31.5,
+  17.8,
+  31.5
+ ],
+ "bbox": {
+  "min": [
+   -15.75,
+   0.0,
+   -15.75
+  ],
+  "max": [
+   15.75,
+   17.8,
+   15.75
+  ]
+ },
+ "price": 46000000000,
+ "styles": [
+  "tropis",
+  "klasik"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "budaya",
+  "era:kota"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "batu_alam",
+  "teraso",
+  "plastik_hitam",
+  "baja_hitam",
+  "kaca_bening",
+  "kayu_jati",
+  "atap_sirap",
+  "kuningan",
+  "kayu_mahoni",
+  "kayu_walnut",
+  "rumput",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua",
+  "batu_candi",
+  "bambu",
+  "plastik_merah",
+  "bunga_kuning",
+  "plastik_hijau"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/museum_nusantara.glb",
+ "thumb": "/assets/thumbnails/city/museum_nusantara.png",
+ "blend": "/assets/source-blender/city/museum_nusantara.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1828
+  },
+  {
+   "level": 1,
+   "tris": 1034
+  },
+  {
+   "level": 2,
+   "tris": 777
+  }
+ ],
+ "version": 1
+}

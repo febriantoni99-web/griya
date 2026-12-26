@@ -1,0 +1,55 @@
+{
+ "id": "umbul_umbul",
+ "name": "Umbul-umbul",
+ "pack": "city",
+ "category": "perlengkapan",
+ "placement": "ground",
+ "dims": [
+  3.79,
+  6.5594,
+  0.3
+ ],
+ "bbox": {
+  "min": [
+   -1.45,
+   0.0,
+   -0.15
+  ],
+  "max": [
+   2.34,
+   6.5594,
+   0.15
+  ]
+ },
+ "price": 350000,
+ "styles": [
+  "kampung",
+  "tropis"
+ ],
+ "tags": [
+  "kota",
+  "hiasan"
+ ],
+ "materials": [
+  "bambu",
+  "plastik_merah",
+  "cat_putih",
+  "beton_halus",
+  "bunga_kuning",
+  "plastik_hijau"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/umbul_umbul.glb",
+ "thumb": "/assets/thumbnails/city/umbul_umbul.png",
+ "blend": "/assets/source-blender/city/umbul_umbul.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 276
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,140 @@
+{
+ "id": "dispenser_galon",
+ "name": "Dispenser Galon",
+ "pack": "kitchen",
+ "category": "dispenser",
+ "placement": "floor",
+ "dims": [
+  0.31,
+  1.3,
+  0.354
+ ],
+ "bbox": {
+  "min": [
+   -0.155,
+   0.0,
+   -0.165
+  ],
+  "max": [
+   0.155,
+   1.3,
+   0.189
+  ]
+ },
+ "price": 895000,
+ "styles": [
+  "kampung",
+  "minimalis"
+ ],
+ "tags": [
+  "dapur",
+  "elektronik",
+  "minum"
+ ],
+ "materials": [
+  "plastik_putih",
+  "plastik_hitam",
+  "karet_hitam",
+  "plastik_merah",
+  "lampu_hangat",
+  "plastik_biru",
+  "plastik_hijau",
+  "aluminium",
+  "kaca_buram",
+  "air"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.65,
+    -0.0
+   ],
+   "size": [
+    0.31,
+    1.3,
+    0.33
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.165
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "minum",
+   "actions": [
+    "drink"
+   ],
+   "pos": [
+    0,
+    0,
+    0.56
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.56
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_pintu",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.8326
+   ]
+  }
+ ],
+ "utilities": {
+  "watts": 350
+ },
+ "effects": {
+  "lapar": 2,
+  "kenyamanan": 2,
+  "comfort": 1
+ },
+ "clearance": {
+  "front": 0.6
+ },
+ "glb": "/assets/game-glb/kitchen/dispenser_galon.glb",
+ "thumb": "/assets/thumbnails/kitchen/dispenser_galon.png",
+ "blend": "/assets/source-blender/kitchen/dispenser_galon.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4844
+  },
+  {
+   "level": 1,
+   "tris": 2042
+  },
+  {
+   "level": 2,
+   "tris": 742
+  }
+ ],
+ "version": 1
+}

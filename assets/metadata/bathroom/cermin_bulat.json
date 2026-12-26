@@ -1,0 +1,102 @@
+{
+ "id": "cermin_bulat",
+ "name": "Cermin Bulat Rotan Tali Gantung",
+ "pack": "bathroom",
+ "category": "cermin",
+ "placement": "wall",
+ "dims": [
+  0.6922,
+  0.8297,
+  0.047
+ ],
+ "bbox": {
+  "min": [
+   -0.3461,
+   -0.0011,
+   -0.0
+  ],
+  "max": [
+   0.3461,
+   0.8286,
+   0.047
+  ]
+ },
+ "price": 480000,
+ "styles": [
+  "tropis",
+  "scandinavian"
+ ],
+ "tags": [
+  "rias",
+  "rotan",
+  "pasang:1.1"
+ ],
+ "materials": [
+  "kayu_walnut",
+  "cermin",
+  "rotan",
+  "kain_krem",
+  "kayu_jati"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.4,
+    0.025
+   ],
+   "size": [
+    0.7,
+    0.8,
+    0.05
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "bercermin",
+   "actions": [
+    "mirror"
+   ],
+   "pos": [
+    0.0,
+    -1.1,
+    0.65
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0.0,
+    -1.1,
+    0.65
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "comfort": 1,
+  "beauty": 7
+ },
+ "clearance": {
+  "front": 0.5
+ },
+ "glb": "/assets/game-glb/bathroom/cermin_bulat.glb",
+ "thumb": "/assets/thumbnails/bathroom/cermin_bulat.png",
+ "blend": "/assets/source-blender/bathroom/cermin_bulat.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4222
+  },
+  {
+   "level": 1,
+   "tris": 1863
+  },
+  {
+   "level": 2,
+   "tris": 630
+  }
+ ],
+ "version": 1
+}

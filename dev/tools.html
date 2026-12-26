@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="id">
+<meta charset="utf-8">
+<title>Uji alat bangun</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#222;font:13px system-ui}
+#w{position:relative;height:100%}canvas{display:block;width:100%;height:100%}
+#s{position:fixed;left:8px;bottom:8px;padding:6px 10px;background:#000b;color:#fff;border-radius:6px;white-space:pre}
+#b{position:fixed;left:8px;top:8px;right:8px;display:flex;flex-wrap:wrap;gap:4px;pointer-events:none}#b>*{pointer-events:auto;font:12px system-ui}
+</style>
+<div id="w"><canvas id="c"></canvas></div>
+<div id="b"></div><div id="s"></div>
+<script type="module" src="./tools.ts"></script>
+</html>

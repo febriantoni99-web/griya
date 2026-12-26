@@ -1,0 +1,102 @@
+{
+ "id": "pagar_besi_2m",
+ "name": "Pagar Besi Minimalis 2 m",
+ "pack": "outdoor",
+ "category": "pagar",
+ "placement": "ground",
+ "dims": [
+  2.0,
+  1.556,
+  0.11
+ ],
+ "bbox": {
+  "min": [
+   -1.0,
+   0.0,
+   -0.055
+  ],
+  "max": [
+   1.0,
+   1.556,
+   0.055
+  ]
+ },
+ "price": 1350000,
+ "styles": [
+  "minimalis",
+  "kampung"
+ ],
+ "tags": [
+  "pagar"
+ ],
+ "materials": [
+  "baja_hitam"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.75,
+    -0.0
+   ],
+   "size": [
+    2.0,
+    1.5,
+    0.08
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "kiri",
+   "type": "pagar",
+   "pos": [
+    -1.0,
+    0,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "kanan",
+   "type": "pagar",
+   "pos": [
+    1.0,
+    0,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ]
+  }
+ ],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 2
+ },
+ "glb": "/assets/game-glb/outdoor/pagar_besi_2m.glb",
+ "thumb": "/assets/thumbnails/outdoor/pagar_besi_2m.png",
+ "blend": "/assets/source-blender/outdoor/pagar_besi_2m.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3048
+  },
+  {
+   "level": 1,
+   "tris": 1370
+  },
+  {
+   "level": 2,
+   "tris": 448
+  }
+ ],
+ "version": 1
+}

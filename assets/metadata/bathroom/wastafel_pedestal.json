@@ -1,0 +1,120 @@
+{
+ "id": "wastafel_pedestal",
+ "name": "Wastafel Pedestal Klasik",
+ "pack": "bathroom",
+ "category": "wastafel",
+ "placement": "floor",
+ "dims": [
+  0.5792,
+  0.9662,
+  0.4891
+ ],
+ "bbox": {
+  "min": [
+   -0.2896,
+   0.0,
+   -0.24
+  ],
+  "max": [
+   0.2896,
+   0.9662,
+   0.2491
+  ]
+ },
+ "price": 1850000,
+ "styles": [
+  "klasik"
+ ],
+ "tags": [
+  "cuci tangan",
+  "sanitasi"
+ ],
+ "materials": [
+  "keramik_putih",
+  "krom",
+  "plastik_merah",
+  "plastik_biru",
+  "bunga_putih"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.425,
+    0.005
+   ],
+   "size": [
+    0.58,
+    0.85,
+    0.49
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.24
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "cuci",
+   "actions": [
+    "wash_hands"
+   ],
+   "pos": [
+    0,
+    0,
+    0.52
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.55
+   ]
+  }
+ ],
+ "movingParts": [],
+ "utilities": {
+  "water": true,
+  "drain": true
+ },
+ "effects": {
+  "kebersihan": 11,
+  "comfort": 3,
+  "beauty": 5
+ },
+ "clearance": {
+  "front": 0.55
+ },
+ "glb": "/assets/game-glb/bathroom/wastafel_pedestal.glb",
+ "thumb": "/assets/thumbnails/bathroom/wastafel_pedestal.png",
+ "blend": "/assets/source-blender/bathroom/wastafel_pedestal.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4060
+  },
+  {
+   "level": 1,
+   "tris": 1811
+  },
+  {
+   "level": 2,
+   "tris": 633
+  }
+ ],
+ "version": 1
+}

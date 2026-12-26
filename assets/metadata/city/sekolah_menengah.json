@@ -1,0 +1,79 @@
+{
+ "id": "sekolah_menengah",
+ "name": "Sekolah Menengah",
+ "pack": "city",
+ "category": "layanan",
+ "placement": "ground",
+ "dims": [
+  31.5,
+  14.2203,
+  31.5
+ ],
+ "bbox": {
+  "min": [
+   -15.75,
+   0.0,
+   -15.75
+  ],
+  "max": [
+   15.75,
+   14.2203,
+   15.75
+  ]
+ },
+ "price": 14500000000,
+ "styles": [
+  "minimalis",
+  "tropis"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "pendidikan",
+  "era:kota_kecil",
+  "era:kota"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "rumput",
+  "cat_krem",
+  "genteng_tanah",
+  "kayu_putih",
+  "cat_putih",
+  "plastik_biru",
+  "baja_hitam",
+  "kaca_bening",
+  "cat_biru_langit",
+  "atap_spandek",
+  "baja_putih",
+  "plastik_hijau",
+  "plastik_merah",
+  "aluminium",
+  "kain_putih",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/sekolah_menengah.glb",
+ "thumb": "/assets/thumbnails/city/sekolah_menengah.png",
+ "blend": "/assets/source-blender/city/sekolah_menengah.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2568
+  },
+  {
+   "level": 1,
+   "tris": 1161
+  },
+  {
+   "level": 2,
+   "tris": 840
+  }
+ ],
+ "version": 1
+}

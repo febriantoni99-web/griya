@@ -1,0 +1,69 @@
+{
+ "id": "truk_pasir",
+ "name": "Truk Pasir",
+ "pack": "vehicle",
+ "category": "niaga",
+ "placement": "ground",
+ "dims": [
+  2.555,
+  2.34,
+  6.322
+ ],
+ "bbox": {
+  "min": [
+   -1.2775,
+   0.0,
+   -3.095
+  ],
+  "max": [
+   1.2775,
+   2.34,
+   3.227
+  ]
+ },
+ "price": 460000000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "jalan",
+  "niaga",
+  "proyek"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "cat_putih",
+  "lampu_putih",
+  "krom",
+  "cermin",
+  "plastik_putih",
+  "karet_hitam",
+  "aluminium",
+  "baja_hitam",
+  "cat_terakota",
+  "bunga_kuning",
+  "pasir",
+  "plastik_merah"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/truk_pasir.glb",
+ "thumb": "/assets/thumbnails/vehicle/truk_pasir.png",
+ "blend": "/assets/source-blender/vehicle/truk_pasir.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3420
+  },
+  {
+   "level": 1,
+   "tris": 1254
+  },
+  {
+   "level": 2,
+   "tris": 298
+  }
+ ],
+ "version": 1
+}

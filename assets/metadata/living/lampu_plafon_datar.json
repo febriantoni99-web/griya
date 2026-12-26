@@ -1,0 +1,80 @@
+{
+ "id": "lampu_plafon_datar",
+ "name": "Lampu Plafon Bundar Oak",
+ "pack": "living",
+ "category": "lampu",
+ "placement": "ceiling",
+ "dims": [
+  0.45,
+  0.104,
+  0.45
+ ],
+ "bbox": {
+  "min": [
+   -0.225,
+   -0.104,
+   -0.225
+  ],
+  "max": [
+   0.225,
+   0.0,
+   0.225
+  ]
+ },
+ "price": 375000,
+ "styles": [
+  "minimalis",
+  "scandinavian"
+ ],
+ "tags": [
+  "lampu",
+  "penerangan",
+  "plafon"
+ ],
+ "materials": [
+  "baja_putih",
+  "kayu_oak",
+  "lampu_putih",
+  "kuningan"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "utilities": {
+  "watts": 24
+ },
+ "effects": {
+  "comfort": 3,
+  "beauty": 3
+ },
+ "glb": "/assets/game-glb/living/lampu_plafon_datar.glb",
+ "thumb": "/assets/thumbnails/living/lampu_plafon_datar.png",
+ "blend": "/assets/source-blender/living/lampu_plafon_datar.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1884
+  },
+  {
+   "level": 1,
+   "tris": 840
+  },
+  {
+   "level": 2,
+   "tris": 290
+  }
+ ],
+ "version": 1,
+ "light": {
+  "type": "point",
+  "color": "#fff1dc",
+  "lumens": 2000,
+  "pos": [
+   0,
+   -0.16,
+   0
+  ],
+  "range": 8
+ }
+}

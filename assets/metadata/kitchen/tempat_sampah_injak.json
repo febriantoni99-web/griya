@@ -1,0 +1,92 @@
+{
+ "id": "tempat_sampah_injak",
+ "name": "Tempat Sampah Injak",
+ "pack": "kitchen",
+ "category": "tempat_sampah",
+ "placement": "floor",
+ "dims": [
+  0.302,
+  0.56,
+  0.393
+ ],
+ "bbox": {
+  "min": [
+   -0.151,
+   0.0,
+   -0.176
+  ],
+  "max": [
+   0.151,
+   0.56,
+   0.217
+  ]
+ },
+ "price": 285000,
+ "styles": [
+  "minimalis",
+  "industrial"
+ ],
+ "tags": [
+  "dapur",
+  "kebersihan"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "stainless",
+  "kertas",
+  "plastik_putih",
+  "daun_muda"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.28,
+    -0.0
+   ],
+   "size": [
+    0.3,
+    0.56,
+    0.3
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [
+  {
+   "node": "MOVE_tutup",
+   "type": "hinge",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    1.3614
+   ]
+  }
+ ],
+ "effects": {
+  "kebersihan": 3
+ },
+ "glb": "/assets/game-glb/kitchen/tempat_sampah_injak.glb",
+ "thumb": "/assets/thumbnails/kitchen/tempat_sampah_injak.png",
+ "blend": "/assets/source-blender/kitchen/tempat_sampah_injak.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2176
+  },
+  {
+   "level": 1,
+   "tris": 734
+  },
+  {
+   "level": 2,
+   "tris": 254
+  }
+ ],
+ "version": 1
+}

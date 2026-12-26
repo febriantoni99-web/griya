@@ -1,0 +1,61 @@
+{
+ "id": "pohon_trembesi",
+ "name": "Pohon Trembesi",
+ "pack": "city",
+ "category": "perlengkapan",
+ "placement": "ground",
+ "dims": [
+  10.7985,
+  8.766,
+  9.9881
+ ],
+ "bbox": {
+  "min": [
+   -5.6511,
+   -0.074,
+   -5.2418
+  ],
+  "max": [
+   5.1474,
+   8.692,
+   4.7463
+  ]
+ },
+ "price": 4800000,
+ "styles": [
+  "tropis"
+ ],
+ "tags": [
+  "kota",
+  "tanaman",
+  "peneduh"
+ ],
+ "materials": [
+  "kulit_pohon",
+  "daun_tua",
+  "daun_hijau",
+  "daun_muda"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/pohon_trembesi.glb",
+ "thumb": "/assets/thumbnails/city/pohon_trembesi.png",
+ "blend": "/assets/source-blender/city/pohon_trembesi.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1472
+  },
+  {
+   "level": 1,
+   "tris": 700
+  },
+  {
+   "level": 2,
+   "tris": 450
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,55 @@
+{
+ "id": "pagar_proyek",
+ "name": "Pagar Proyek",
+ "pack": "city",
+ "category": "perlengkapan",
+ "placement": "ground",
+ "dims": [
+  4.28,
+  2.5,
+  1.65
+ ],
+ "bbox": {
+  "min": [
+   -2.14,
+   0.0,
+   -1.2
+  ],
+  "max": [
+   2.14,
+   2.5,
+   0.45
+  ]
+ },
+ "price": 1400000,
+ "styles": [
+  "industrial"
+ ],
+ "tags": [
+  "kota",
+  "proyek"
+ ],
+ "materials": [
+  "atap_spandek",
+  "plastik_biru",
+  "baja_putih",
+  "bunga_kuning",
+  "baja_hitam",
+  "beton_halus",
+  "cat_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/pagar_proyek.glb",
+ "thumb": "/assets/thumbnails/city/pagar_proyek.png",
+ "blend": "/assets/source-blender/city/pagar_proyek.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 388
+  }
+ ],
+ "version": 1
+}

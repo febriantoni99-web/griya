@@ -1,0 +1,76 @@
+{
+ "id": "hotel_bintang3",
+ "name": "Hotel Bintang Tiga",
+ "pack": "city",
+ "category": "niaga",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  34.6,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   0.0,
+   -7.8
+  ],
+  "max": [
+   15.8,
+   34.6,
+   7.8
+  ]
+ },
+ "price": 85000000000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:2x1",
+  "hotel",
+  "wisata"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "batu_alam",
+  "plastik_hitam",
+  "kaca_bening",
+  "cat_putih",
+  "cat_terakota",
+  "cat_kuning",
+  "kaca_buram",
+  "cat_arang",
+  "lampu_hangat",
+  "bunga_kuning",
+  "baja_putih",
+  "beton_ekspos",
+  "daun_hijau",
+  "aspal",
+  "kulit_pohon",
+  "daun_muda",
+  "rumput"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/hotel_bintang3.glb",
+ "thumb": "/assets/thumbnails/city/hotel_bintang3.png",
+ "blend": "/assets/source-blender/city/hotel_bintang3.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1317
+  },
+  {
+   "level": 1,
+   "tris": 922
+  },
+  {
+   "level": 2,
+   "tris": 766
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,70 @@
+{
+ "id": "gerobak_sayur",
+ "name": "Gerobak Sayur",
+ "pack": "vehicle",
+ "category": "roda_dua",
+ "placement": "ground",
+ "dims": [
+  1.24,
+  1.96,
+  2.292
+ ],
+ "bbox": {
+  "min": [
+   -0.62,
+   0.0,
+   -1.242
+  ],
+  "max": [
+   0.62,
+   1.96,
+   1.05
+  ]
+ },
+ "price": 4800000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "jalan",
+  "makanan",
+  "tradisional"
+ ],
+ "materials": [
+  "karet_hitam",
+  "aluminium",
+  "stainless",
+  "baja_hitam",
+  "plastik_biru",
+  "bunga_kuning",
+  "plastik_merah",
+  "kayu_jati",
+  "daun_muda",
+  "daun_hijau",
+  "cat_terakota",
+  "plastik_putih",
+  "kertas",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/gerobak_sayur.glb",
+ "thumb": "/assets/thumbnails/vehicle/gerobak_sayur.png",
+ "blend": "/assets/source-blender/vehicle/gerobak_sayur.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3558
+  },
+  {
+   "level": 1,
+   "tris": 932
+  },
+  {
+   "level": 2,
+   "tris": 188
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,80 @@
+{
+ "id": "saringan_lantai",
+ "name": "Saringan Lantai Baja",
+ "pack": "bathroom",
+ "category": "saringan",
+ "placement": "floor",
+ "dims": [
+  0.15,
+  0.0095,
+  0.15
+ ],
+ "bbox": {
+  "min": [
+   -0.075,
+   0.0,
+   -0.075
+  ],
+  "max": [
+   0.075,
+   0.0095,
+   0.075
+  ]
+ },
+ "price": 85000,
+ "styles": [
+  "minimalis",
+  "industrial"
+ ],
+ "tags": [
+  "drainase",
+  "sanitasi"
+ ],
+ "materials": [
+  "stainless",
+  "karet_hitam"
+ ],
+ "colliders": [],
+ "snapPoints": [
+  {
+   "id": "buang",
+   "type": "drain",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ]
+  }
+ ],
+ "interactionPoints": [],
+ "movingParts": [],
+ "utilities": {
+  "drain": true
+ },
+ "effects": {
+  "kebersihan": 1
+ },
+ "glb": "/assets/game-glb/bathroom/saringan_lantai.glb",
+ "thumb": "/assets/thumbnails/bathroom/saringan_lantai.png",
+ "blend": "/assets/source-blender/bathroom/saringan_lantai.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1332
+  },
+  {
+   "level": 1,
+   "tris": 580
+  },
+  {
+   "level": 2,
+   "tris": 314
+  }
+ ],
+ "version": 1
+}

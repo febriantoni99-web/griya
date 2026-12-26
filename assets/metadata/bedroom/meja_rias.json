@@ -1,0 +1,219 @@
+{
+ "id": "meja_rias",
+ "name": "Meja Rias Cermin Lipat Tiga",
+ "pack": "bedroom",
+ "category": "meja_rias",
+ "placement": "floor",
+ "dims": [
+  1.1,
+  1.5735,
+  0.466
+ ],
+ "bbox": {
+  "min": [
+   -0.55,
+   -0.0034,
+   -0.225
+  ],
+  "max": [
+   0.55,
+   1.5701,
+   0.241
+  ]
+ },
+ "price": 2950000,
+ "styles": [
+  "klasik",
+  "scandinavian"
+ ],
+ "tags": [
+  "rias",
+  "cermin",
+  "laci"
+ ],
+ "materials": [
+  "kayu_putih",
+  "kuningan",
+  "cermin",
+  "kaca_buram",
+  "bunga_merah",
+  "keramik_putih",
+  "kayu_walnut",
+  "kulit_coklat",
+  "plastik_hitam",
+  "kayu_pinus",
+  "plastik_merah",
+  "kertas"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.39,
+    -0.0
+   ],
+   "size": [
+    1.1,
+    0.78,
+    0.45
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "kursi",
+   "type": "chair",
+   "pos": [
+    0,
+    0,
+    0.44
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.225
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "berias",
+   "actions": [
+    "mirror"
+   ],
+   "pos": [
+    0,
+    0.45,
+    0.44
+   ],
+   "facing": 3.1416,
+   "pose": "sit",
+   "approach": [
+    0,
+    0,
+    0.92
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_laci_1",
+   "type": "slide",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "range": [
+    0,
+    0.24
+   ]
+  },
+  {
+   "node": "MOVE_laci_2",
+   "type": "slide",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "range": [
+    0,
+    0.24
+   ]
+  },
+  {
+   "node": "MOVE_laci_3",
+   "type": "slide",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "range": [
+    0,
+    0.24
+   ]
+  },
+  {
+   "node": "MOVE_cermin_kiri",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    0.6632
+   ]
+  },
+  {
+   "node": "MOVE_cermin_kanan",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    -0.6632
+   ]
+  }
+ ],
+ "effects": {
+  "comfort": 3,
+  "beauty": 9
+ },
+ "clearance": {
+  "front": 0.8
+ },
+ "glb": "/assets/game-glb/bedroom/meja_rias.glb",
+ "thumb": "/assets/thumbnails/bedroom/meja_rias.png",
+ "blend": "/assets/source-blender/bedroom/meja_rias.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 6240
+  },
+  {
+   "level": 1,
+   "tris": 1572
+  },
+  {
+   "level": 2,
+   "tris": 645
+  }
+ ],
+ "version": 1,
+ "previews": [
+  "/assets/previews/bedroom/meja_rias_depan.png",
+  "/assets/previews/bedroom/meja_rias_samping.png",
+  "/assets/previews/bedroom/meja_rias_belakang.png",
+  "/assets/previews/bedroom/meja_rias_atas.png"
+ ],
+ "surfaces": [
+  [
+   -0.26,
+   -0.08,
+   0.2,
+   0.205,
+   0.782
+  ]
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "penggilingan_padi",
+ "name": "Penggilingan Padi",
+ "pack": "city",
+ "category": "industri",
+ "placement": "ground",
+ "dims": [
+  15.6,
+  7.6696,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -7.8,
+   0.0,
+   -7.8
+  ],
+  "max": [
+   7.8,
+   7.6696,
+   7.8
+  ]
+ },
+ "price": 480000000,
+ "styles": [
+  "kampung",
+  "tropis"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "padi",
+  "desa",
+  "usaha"
+ ],
+ "materials": [
+  "batu_kali",
+  "tanah",
+  "bata_merah",
+  "kayu_pinus",
+  "kayu_jati",
+  "genteng_tanah",
+  "plastik_hitam",
+  "kayu_mahoni",
+  "plastik_hijau",
+  "cat_putih",
+  "aluminium",
+  "bunga_kuning",
+  "pasir",
+  "beton_halus",
+  "bambu",
+  "kertas",
+  "kayu_oak",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_muda"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/penggilingan_padi.glb",
+ "thumb": "/assets/thumbnails/city/penggilingan_padi.png",
+ "blend": "/assets/source-blender/city/penggilingan_padi.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1929
+  },
+  {
+   "level": 1,
+   "tris": 1322
+  },
+  {
+   "level": 2,
+   "tris": 370
+  }
+ ],
+ "version": 1
+}

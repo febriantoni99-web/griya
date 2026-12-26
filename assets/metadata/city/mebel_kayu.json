@@ -1,0 +1,78 @@
+{
+ "id": "mebel_kayu",
+ "name": "Bengkel Mebel Kayu",
+ "pack": "city",
+ "category": "industri",
+ "placement": "ground",
+ "dims": [
+  15.6,
+  5.3385,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -7.8,
+   -0.0529,
+   -7.8
+  ],
+  "max": [
+   7.8,
+   5.2856,
+   7.8
+  ]
+ },
+ "price": 690000000,
+ "styles": [
+  "kampung",
+  "industrial"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "kayu",
+  "mebel",
+  "usaha"
+ ],
+ "materials": [
+  "beton_halus",
+  "beton_ekspos",
+  "cat_terakota",
+  "kayu_oak",
+  "kaca_bening",
+  "kayu_jati",
+  "bata_merah",
+  "genteng_tanah",
+  "pasir",
+  "kayu_walnut",
+  "bunga_kuning",
+  "aluminium",
+  "plastik_hijau",
+  "kayu_pinus",
+  "kulit_pohon",
+  "plastik_hitam",
+  "rumput",
+  "daun_hijau",
+  "daun_muda"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/mebel_kayu.glb",
+ "thumb": "/assets/thumbnails/city/mebel_kayu.png",
+ "blend": "/assets/source-blender/city/mebel_kayu.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1967
+  },
+  {
+   "level": 1,
+   "tris": 952
+  },
+  {
+   "level": 2,
+   "tris": 462
+  }
+ ],
+ "version": 1
+}

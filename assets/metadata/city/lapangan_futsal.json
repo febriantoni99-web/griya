@@ -1,0 +1,72 @@
+{
+ "id": "lapangan_futsal",
+ "name": "Lapangan Futsal",
+ "pack": "city",
+ "category": "taman",
+ "placement": "ground",
+ "dims": [
+  15.5,
+  7.6,
+  15.5
+ ],
+ "bbox": {
+  "min": [
+   -7.75,
+   0.0,
+   -7.75
+  ],
+  "max": [
+   7.75,
+   7.6,
+   7.75
+  ]
+ },
+ "price": 420000000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "olahraga",
+  "era:kampung",
+  "era:kota_kecil"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "plastik_hijau",
+  "plastik_biru",
+  "cat_putih",
+  "aluminium",
+  "baja_hitam",
+  "lampu_putih",
+  "cat_terakota",
+  "atap_spandek",
+  "baja_putih",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/lapangan_futsal.glb",
+ "thumb": "/assets/thumbnails/city/lapangan_futsal.png",
+ "blend": "/assets/source-blender/city/lapangan_futsal.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1262
+  },
+  {
+   "level": 1,
+   "tris": 601
+  },
+  {
+   "level": 2,
+   "tris": 406
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,71 @@
+{
+ "id": "tempat_sikat_gigi",
+ "name": "Set Sikat Gigi & Sabun",
+ "pack": "bathroom",
+ "category": "aksesori",
+ "placement": "surface",
+ "dims": [
+  0.3,
+  0.1958,
+  0.13
+ ],
+ "bbox": {
+  "min": [
+   -0.15,
+   0.0,
+   -0.065
+  ],
+  "max": [
+   0.15,
+   0.1958,
+   0.065
+  ]
+ },
+ "price": 95000,
+ "styles": [
+  "minimalis",
+  "scandinavian"
+ ],
+ "tags": [
+  "sabun",
+  "sikat gigi"
+ ],
+ "materials": [
+  "kayu_jati",
+  "keramik_putih",
+  "plastik_biru",
+  "kain_putih",
+  "plastik_merah",
+  "kaca_buram",
+  "kertas",
+  "krom",
+  "bunga_kuning",
+  "plastik_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "kebersihan": 3,
+  "beauty": 2
+ },
+ "glb": "/assets/game-glb/bathroom/tempat_sikat_gigi.glb",
+ "thumb": "/assets/thumbnails/bathroom/tempat_sikat_gigi.png",
+ "blend": "/assets/source-blender/bathroom/tempat_sikat_gigi.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1342
+  },
+  {
+   "level": 1,
+   "tris": 627
+  },
+  {
+   "level": 2,
+   "tris": 280
+  }
+ ],
+ "version": 1
+}

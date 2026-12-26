@@ -1,0 +1,154 @@
+{
+ "id": "kabinet_atas_kaca_80",
+ "name": "Kabinet Atas Pintu Kaca 80 cm",
+ "pack": "kitchen",
+ "category": "kabinet_dapur",
+ "placement": "wall",
+ "dims": [
+  0.8,
+  0.7,
+  0.349
+ ],
+ "bbox": {
+  "min": [
+   -0.4,
+   0.0,
+   -0.0
+  ],
+  "max": [
+   0.4,
+   0.7,
+   0.349
+  ]
+ },
+ "price": 1950000,
+ "styles": [
+  "minimalis",
+  "scandinavian",
+  "klasik"
+ ],
+ "tags": [
+  "dapur",
+  "modular",
+  "penyimpanan",
+  "pasang:1.45"
+ ],
+ "materials": [
+  "kayu_putih",
+  "keramik_putih",
+  "kaca_buram",
+  "cat_terakota",
+  "kayu_oak",
+  "kaca_bening",
+  "baja_hitam"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.35,
+    0.1745
+   ],
+   "size": [
+    0.8,
+    0.7,
+    0.349
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "kiri",
+   "type": "kabinet",
+   "pos": [
+    -0.4,
+    0,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "kanan",
+   "type": "kabinet",
+   "pos": [
+    0.4,
+    0,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [],
+ "movingParts": [
+  {
+   "node": "MOVE_pintu_1",
+   "type": "hinge",
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.7453
+   ]
+  },
+  {
+   "node": "MOVE_pintu_2",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.7453
+   ]
+  }
+ ],
+ "effects": {
+  "comfort": 1,
+  "beauty": 4
+ },
+ "glb": "/assets/game-glb/kitchen/kabinet_atas_kaca_80.glb",
+ "thumb": "/assets/thumbnails/kitchen/kabinet_atas_kaca_80.png",
+ "blend": "/assets/source-blender/kitchen/kabinet_atas_kaca_80.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 6060
+  },
+  {
+   "level": 1,
+   "tris": 2088
+  },
+  {
+   "level": 2,
+   "tris": 736
+  }
+ ],
+ "version": 1
+}

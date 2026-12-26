@@ -1,0 +1,214 @@
+{
+ "id": "meja_island_150",
+ "name": "Meja Island Dapur 150 cm",
+ "pack": "kitchen",
+ "category": "meja_dapur",
+ "placement": "floor",
+ "dims": [
+  1.5,
+  0.885,
+  0.92
+ ],
+ "bbox": {
+  "min": [
+   -0.75,
+   0.0,
+   -0.46
+  ],
+  "max": [
+   0.75,
+   0.885,
+   0.46
+  ]
+ },
+ "price": 9800000,
+ "styles": [
+  "minimalis",
+  "klasik"
+ ],
+ "tags": [
+  "dapur",
+  "island",
+  "penyimpanan"
+ ],
+ "materials": [
+  "baja_hitam",
+  "kayu_putih",
+  "cat_hijau_sage",
+  "aluminium",
+  "plastik_hitam",
+  "keramik_putih",
+  "kayu_oak",
+  "marmer_putih",
+  "kuningan"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.425,
+    0.145
+   ],
+   "size": [
+    1.46,
+    0.85,
+    0.63
+   ]
+  },
+  {
+   "center": [
+    0,
+    0.86,
+    0
+   ],
+   "size": [
+    1.5,
+    0.05,
+    0.92
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [
+  {
+   "node": "MOVE_laci_ki1",
+   "type": "slide",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "range": [
+    0,
+    0.38
+   ]
+  },
+  {
+   "node": "MOVE_laci_ki2",
+   "type": "slide",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "range": [
+    0,
+    0.38
+   ]
+  },
+  {
+   "node": "MOVE_laci_ki3",
+   "type": "slide",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "range": [
+    0,
+    0.38
+   ]
+  },
+  {
+   "node": "MOVE_laci_ka1",
+   "type": "slide",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "range": [
+    0,
+    0.38
+   ]
+  },
+  {
+   "node": "MOVE_laci_ka2",
+   "type": "slide",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "range": [
+    0,
+    0.38
+   ]
+  },
+  {
+   "node": "MOVE_laci_ka3",
+   "type": "slide",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "range": [
+    0,
+    0.38
+   ]
+  },
+  {
+   "node": "MOVE_pintu_1",
+   "type": "hinge",
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.3963
+   ]
+  },
+  {
+   "node": "MOVE_pintu_2",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.3963
+   ]
+  }
+ ],
+ "effects": {
+  "comfort": 4,
+  "beauty": 6
+ },
+ "clearance": {
+  "front": 0.7,
+  "back": 0.6
+ },
+ "glb": "/assets/game-glb/kitchen/meja_island_150.glb",
+ "thumb": "/assets/thumbnails/kitchen/meja_island_150.png",
+ "blend": "/assets/source-blender/kitchen/meja_island_150.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 8456
+  },
+  {
+   "level": 1,
+   "tris": 1452
+  },
+  {
+   "level": 2,
+   "tris": 528
+  }
+ ],
+ "version": 1,
+ "surfaces": [
+  [
+   -0.73,
+   -0.44,
+   0.73,
+   0.44,
+   0.885
+  ]
+ ]
+}

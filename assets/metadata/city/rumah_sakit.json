@@ -1,0 +1,76 @@
+{
+ "id": "rumah_sakit",
+ "name": "Rumah Sakit",
+ "pack": "city",
+ "category": "layanan",
+ "placement": "ground",
+ "dims": [
+  47.5,
+  28.8,
+  31.55
+ ],
+ "bbox": {
+  "min": [
+   -23.75,
+   0.0,
+   -15.75
+  ],
+  "max": [
+   23.75,
+   28.8,
+   15.8
+  ]
+ },
+ "price": 85000000000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:3x2",
+  "kesehatan",
+  "era:kota"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "rumput",
+  "cat_putih",
+  "baja_hitam",
+  "kaca_bening",
+  "cat_hijau_sage",
+  "plastik_hijau",
+  "kayu_putih",
+  "plastik_merah",
+  "lampu_putih",
+  "aspal",
+  "cat_abu",
+  "aluminium",
+  "plastik_hitam",
+  "plastik_biru",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/rumah_sakit.glb",
+ "thumb": "/assets/thumbnails/city/rumah_sakit.png",
+ "blend": "/assets/source-blender/city/rumah_sakit.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3198
+  },
+  {
+   "level": 1,
+   "tris": 1420
+  },
+  {
+   "level": 2,
+   "tris": 796
+  }
+ ],
+ "version": 1
+}

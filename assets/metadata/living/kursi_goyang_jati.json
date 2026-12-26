@@ -1,0 +1,120 @@
+{
+ "id": "kursi_goyang_jati",
+ "name": "Kursi Goyang Jati",
+ "pack": "living",
+ "category": "kursi",
+ "placement": "floor",
+ "dims": [
+  0.621,
+  1.044,
+  1.06
+ ],
+ "bbox": {
+  "min": [
+   -0.3105,
+   0.0004,
+   -0.56
+  ],
+  "max": [
+   0.3105,
+   1.0444,
+   0.5
+  ]
+ },
+ "price": 1950000,
+ "styles": [
+  "klasik",
+  "kampung",
+  "tropis"
+ ],
+ "tags": [
+  "duduk",
+  "kursi",
+  "jati",
+  "goyang"
+ ],
+ "materials": [
+  "kayu_jati",
+  "rotan"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.21,
+    -0.02
+   ],
+   "size": [
+    0.62,
+    0.42,
+    0.8
+   ]
+  },
+  {
+   "center": [
+    0,
+    0.72,
+    -0.35
+   ],
+   "size": [
+    0.58,
+    0.6,
+    0.2
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "duduk_1",
+   "actions": [
+    "sit",
+    "relax",
+    "read",
+    "nap",
+    "chat"
+   ],
+   "pos": [
+    0,
+    0.375,
+    0.03
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    0,
+    0,
+    0.73
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "kenyamanan": 15,
+  "hiburan": 4,
+  "comfort": 5,
+  "beauty": 7
+ },
+ "clearance": {
+  "front": 0.6,
+  "back": 0.3
+ },
+ "glb": "/assets/game-glb/living/kursi_goyang_jati.glb",
+ "thumb": "/assets/thumbnails/living/kursi_goyang_jati.png",
+ "blend": "/assets/source-blender/living/kursi_goyang_jati.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 6896
+  },
+  {
+   "level": 1,
+   "tris": 3586
+  },
+  {
+   "level": 2,
+   "tris": 2371
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,141 @@
+{
+ "id": "warga_dewasa_pria",
+ "name": "Warga Dewasa Pria",
+ "pack": "character",
+ "category": "warga",
+ "placement": "floor",
+ "dims": [
+  0.4592,
+  1.7117,
+  0.331
+ ],
+ "bbox": {
+  "min": [
+   -0.2297,
+   -0.0,
+   -0.1465
+  ],
+  "max": [
+   0.2295,
+   1.7117,
+   0.1845
+  ]
+ },
+ "price": 0,
+ "styles": [],
+ "tags": [
+  "pria",
+  "dewasa"
+ ],
+ "materials": [],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.85,
+    0
+   ],
+   "size": [
+    0.44,
+    1.7,
+    0.44
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/character/warga_dewasa_pria.glb",
+ "thumb": "/assets/thumbnails/character/warga_dewasa_pria.png",
+ "previews": [
+  "/assets/previews/character/warga_dewasa_pria_depan.png",
+  "/assets/previews/character/warga_dewasa_pria_samping.png",
+  "/assets/previews/character/warga_dewasa_pria_belakang.png",
+  "/assets/previews/character/warga_dewasa_pria_wajah.png"
+ ],
+ "blend": "/assets/source-blender/character/warga_dewasa_pria.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 13684
+  }
+ ],
+ "rig": {
+  "skeleton": "griya_humanoid_v1",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "sit",
+   "sit_idle",
+   "sleep",
+   "cook",
+   "eat",
+   "shower",
+   "open_door",
+   "work",
+   "use",
+   "talk",
+   "sweep",
+   "pray",
+   "squat"
+  ],
+  "speeds": {
+   "walk": 1.3,
+   "run": 2.8
+  },
+  "durations": {
+   "idle": 4.0,
+   "walk": 0.9333,
+   "run": 0.7,
+   "sit": 4.0,
+   "sit_idle": 6.0,
+   "sleep": 5.0,
+   "cook": 3.0,
+   "eat": 3.0,
+   "shower": 4.0,
+   "open_door": 2.0,
+   "work": 3.0,
+   "use": 2.5,
+   "talk": 4.0,
+   "sweep": 1.8,
+   "pray": 4.0,
+   "squat": 4.0
+  },
+  "seatHeight": 0.45,
+  "soleHeight": 0.012,
+  "styles": {
+   "hair": [
+    "belah_samping",
+    "pendek",
+    "peci"
+   ],
+   "top": [
+    "kaos",
+    "kemeja_batik"
+   ],
+   "bottom": [
+    "celana_panjang",
+    "celana_pendek",
+    "sarung"
+   ],
+   "shoes": [
+    "sandal_jepit",
+    "sepatu"
+   ]
+  },
+  "defaults": {
+   "hair": "belah_samping",
+   "top": "kaos",
+   "bottom": "celana_panjang",
+   "shoes": "sandal_jepit",
+   "skin": "#b5835f",
+   "hairColor": "#2b211d",
+   "topColor": "#3f7277",
+   "bottomColor": "#4c4a45",
+   "shoesColor": "#4a3426",
+   "headwear": "#19181d"
+  }
+ },
+ "version": 1
+}

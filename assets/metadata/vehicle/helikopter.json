@@ -1,0 +1,60 @@
+{
+ "id": "helikopter",
+ "name": "Helikopter",
+ "pack": "vehicle",
+ "category": "udara_air",
+ "placement": "ground",
+ "dims": [
+  7.4458,
+  3.7566,
+  10.2022
+ ],
+ "bbox": {
+  "min": [
+   -3.7229,
+   0.0027,
+   -6.4293
+  ],
+  "max": [
+   3.7229,
+   3.7593,
+   3.7729
+  ]
+ },
+ "price": 38000000000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "udara"
+ ],
+ "materials": [
+  "cat_putih",
+  "plastik_hitam",
+  "plastik_merah",
+  "baja_hitam",
+  "bunga_kuning",
+  "lampu_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/helikopter.glb",
+ "thumb": "/assets/thumbnails/vehicle/helikopter.png",
+ "blend": "/assets/source-blender/vehicle/helikopter.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1362
+  },
+  {
+   "level": 1,
+   "tris": 694
+  },
+  {
+   "level": 2,
+   "tris": 256
+  }
+ ],
+ "version": 1
+}

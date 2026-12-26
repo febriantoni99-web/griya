@@ -1,0 +1,67 @@
+{
+ "id": "mobil_perpustakaan",
+ "name": "Mobil Perpustakaan Keliling",
+ "pack": "vehicle",
+ "category": "layanan",
+ "placement": "ground",
+ "dims": [
+  3.183,
+  2.6,
+  5.989
+ ],
+ "bbox": {
+  "min": [
+   -1.2415,
+   0.0,
+   -2.957
+  ],
+  "max": [
+   1.9415,
+   2.6,
+   3.032
+  ]
+ },
+ "price": 480000000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "jalan",
+  "pendidikan"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "plastik_hijau",
+  "bunga_kuning",
+  "plastik_putih",
+  "karet_hitam",
+  "aluminium",
+  "kayu_walnut",
+  "kayu_oak",
+  "plastik_merah",
+  "plastik_biru",
+  "lampu_putih",
+  "cermin"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/mobil_perpustakaan.glb",
+ "thumb": "/assets/thumbnails/vehicle/mobil_perpustakaan.png",
+ "blend": "/assets/source-blender/vehicle/mobil_perpustakaan.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3543
+  },
+  {
+   "level": 1,
+   "tris": 1354
+  },
+  {
+   "level": 2,
+   "tris": 324
+  }
+ ],
+ "version": 1
+}

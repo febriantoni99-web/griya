@@ -1,0 +1,92 @@
+{
+ "id": "jendela_geser_alu",
+ "name": "Jendela Geser Aluminium",
+ "pack": "architecture",
+ "category": "jendela",
+ "placement": "opening",
+ "dims": [
+  1.6,
+  1.1,
+  0.2
+ ],
+ "bbox": {
+  "min": [
+   -0.8,
+   0.0,
+   -0.085
+  ],
+  "max": [
+   0.8,
+   1.1,
+   0.115
+  ]
+ },
+ "price": 1650000,
+ "styles": [
+  "minimalis",
+  "industrial",
+  "scandinavian"
+ ],
+ "tags": [
+  "jendela",
+  "geser",
+  "aluminium"
+ ],
+ "materials": [
+  "aluminium",
+  "stainless",
+  "plastik_hitam",
+  "karet_hitam",
+  "kaca_bening"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.55,
+    0.015
+   ],
+   "size": [
+    1.6,
+    1.1,
+    0.2
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [
+  {
+   "node": "MOVE_daun",
+   "type": "slide",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "range": [
+    0,
+    0.717
+   ]
+  }
+ ],
+ "effects": {
+  "beauty": 2
+ },
+ "glb": "/assets/game-glb/architecture/jendela_geser_alu.glb",
+ "thumb": "/assets/thumbnails/architecture/jendela_geser_alu.png",
+ "blend": "/assets/source-blender/architecture/jendela_geser_alu.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1180
+  }
+ ],
+ "version": 1,
+ "opening": {
+  "width": 1.6,
+  "height": 1.1,
+  "sill": 0.9,
+  "depth": 0.15
+ }
+}

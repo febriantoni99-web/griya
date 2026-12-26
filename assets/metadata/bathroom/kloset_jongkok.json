@@ -1,0 +1,135 @@
+{
+ "id": "kloset_jongkok",
+ "name": "Kloset Jongkok Undakan Ubin",
+ "pack": "bathroom",
+ "category": "kloset",
+ "placement": "floor",
+ "dims": [
+  0.802,
+  0.692,
+  0.842
+ ],
+ "bbox": {
+  "min": [
+   -0.401,
+   0.0,
+   -0.421
+  ],
+  "max": [
+   0.401,
+   0.692,
+   0.421
+  ]
+ },
+ "price": 650000,
+ "styles": [
+  "kampung",
+  "tropis"
+ ],
+ "tags": [
+  "toilet",
+  "sanitasi"
+ ],
+ "materials": [
+  "ubin_abu_60",
+  "ubin_putih_60",
+  "keramik_putih",
+  "air",
+  "krom"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.105,
+    -0.0
+   ],
+   "size": [
+    0.8,
+    0.21,
+    0.84
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.42
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "buang",
+   "type": "drain",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "jongkok",
+   "actions": [
+    "toilet"
+   ],
+   "pos": [
+    0,
+    0.224,
+    0.02
+   ],
+   "facing": 0.0,
+   "pose": "squat",
+   "approach": [
+    0,
+    0,
+    0.72
+   ]
+  }
+ ],
+ "movingParts": [],
+ "utilities": {
+  "water": true,
+  "drain": true
+ },
+ "effects": {
+  "kebersihan": 5,
+  "comfort": 1,
+  "beauty": 1
+ },
+ "clearance": {
+  "front": 0.6
+ },
+ "glb": "/assets/game-glb/bathroom/kloset_jongkok.glb",
+ "thumb": "/assets/thumbnails/bathroom/kloset_jongkok.png",
+ "blend": "/assets/source-blender/bathroom/kloset_jongkok.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3824
+  },
+  {
+   "level": 1,
+   "tris": 1671
+  },
+  {
+   "level": 2,
+   "tris": 583
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,199 @@
+{
+ "id": "saung_bambu",
+ "name": "Saung Bambu Lesehan",
+ "pack": "outdoor",
+ "category": "gazebo",
+ "placement": "ground",
+ "dims": [
+  3.32,
+  3.3882,
+  2.84
+ ],
+ "bbox": {
+  "min": [
+   -1.66,
+   0.0,
+   -1.42
+  ],
+  "max": [
+   1.66,
+   3.3882,
+   1.42
+  ]
+ },
+ "price": 8500000,
+ "styles": [
+  "tropis",
+  "kampung"
+ ],
+ "tags": [
+  "duduk",
+  "taman",
+  "peneduh"
+ ],
+ "materials": [
+  "batu_alam",
+  "bambu",
+  "kulit_pohon",
+  "rotan",
+  "atap_sirap",
+  "kayu_jati",
+  "kain_batik"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.22,
+    -0.0
+   ],
+   "size": [
+    2.5,
+    0.44,
+    2.0
+   ]
+  },
+  {
+   "center": [
+    -1.17,
+    1.05,
+    0.92
+   ],
+   "size": [
+    0.12,
+    2.1,
+    0.12
+   ]
+  },
+  {
+   "center": [
+    -1.17,
+    1.05,
+    -0.92
+   ],
+   "size": [
+    0.12,
+    2.1,
+    0.12
+   ]
+  },
+  {
+   "center": [
+    1.17,
+    1.05,
+    0.92
+   ],
+   "size": [
+    0.12,
+    2.1,
+    0.12
+   ]
+  },
+  {
+   "center": [
+    1.17,
+    1.05,
+    -0.92
+   ],
+   "size": [
+    0.12,
+    2.1,
+    0.12
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "duduk1",
+   "actions": [
+    "sit",
+    "relax",
+    "chat"
+   ],
+   "pos": [
+    -0.55,
+    0.42,
+    0.86
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    -0.55,
+    0,
+    1.42
+   ]
+  },
+  {
+   "id": "duduk2",
+   "actions": [
+    "sit",
+    "relax",
+    "chat"
+   ],
+   "pos": [
+    0.55,
+    0.42,
+    0.86
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    0.55,
+    0,
+    1.42
+   ]
+  },
+  {
+   "id": "rebah",
+   "actions": [
+    "nap"
+   ],
+   "pos": [
+    0,
+    0.43,
+    0.38
+   ],
+   "facing": 1.5708,
+   "pose": "lie",
+   "approach": [
+    0,
+    0,
+    1.42
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "kenyamanan": 12,
+  "comfort": 8,
+  "beauty": 9
+ },
+ "clearance": {
+  "front": 0.7
+ },
+ "glb": "/assets/game-glb/outdoor/saung_bambu.glb",
+ "thumb": "/assets/thumbnails/outdoor/saung_bambu.png",
+ "blend": "/assets/source-blender/outdoor/saung_bambu.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 9720
+  },
+  {
+   "level": 1,
+   "tris": 4576
+  },
+  {
+   "level": 2,
+   "tris": 2568
+  }
+ ],
+ "version": 1,
+ "previews": [
+  "/assets/previews/outdoor/saung_bambu_depan.png",
+  "/assets/previews/outdoor/saung_bambu_samping.png",
+  "/assets/previews/outdoor/saung_bambu_belakang.png",
+  "/assets/previews/outdoor/saung_bambu_atas.png"
+ ]
+}

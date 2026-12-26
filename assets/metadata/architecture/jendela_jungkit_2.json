@@ -1,0 +1,111 @@
+{
+ "id": "jendela_jungkit_2",
+ "name": "Jendela Jungkit Jati Dua Daun",
+ "pack": "architecture",
+ "category": "jendela",
+ "placement": "opening",
+ "dims": [
+  1.2,
+  1.2,
+  0.205
+ ],
+ "bbox": {
+  "min": [
+   -0.6,
+   0.0,
+   -0.085
+  ],
+  "max": [
+   0.6,
+   1.2,
+   0.12
+  ]
+ },
+ "price": 1900000,
+ "styles": [
+  "tropis",
+  "klasik",
+  "kampung"
+ ],
+ "tags": [
+  "jendela",
+  "jungkit",
+  "jati"
+ ],
+ "materials": [
+  "kayu_jati",
+  "kuningan",
+  "kaca_bening"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.6,
+    0.0175
+   ],
+   "size": [
+    1.2,
+    1.2,
+    0.205
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [
+  {
+   "node": "MOVE_daun_kiri",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    -0.733
+   ]
+  },
+  {
+   "node": "MOVE_daun_kanan",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    -0.733
+   ]
+  }
+ ],
+ "effects": {
+  "beauty": 4
+ },
+ "glb": "/assets/game-glb/architecture/jendela_jungkit_2.glb",
+ "thumb": "/assets/thumbnails/architecture/jendela_jungkit_2.png",
+ "blend": "/assets/source-blender/architecture/jendela_jungkit_2.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3140
+  },
+  {
+   "level": 1,
+   "tris": 736
+  },
+  {
+   "level": 2,
+   "tris": 308
+  }
+ ],
+ "version": 1,
+ "opening": {
+  "width": 1.2,
+  "height": 1.2,
+  "sill": 0.9,
+  "depth": 0.15
+ }
+}

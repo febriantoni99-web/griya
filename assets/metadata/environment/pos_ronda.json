@@ -1,0 +1,150 @@
+{
+ "id": "pos_ronda",
+ "name": "Pos Ronda",
+ "pack": "environment",
+ "category": "bangunan_kampung",
+ "placement": "ground",
+ "dims": [
+  3.6,
+  3.5491,
+  3.0248
+ ],
+ "bbox": {
+  "min": [
+   -1.8,
+   0.0,
+   -1.4048
+  ],
+  "max": [
+   1.8,
+   3.5491,
+   1.62
+  ]
+ },
+ "price": 8500000,
+ "styles": [
+  "kampung",
+  "tropis"
+ ],
+ "tags": [
+  "jalan",
+  "duduk"
+ ],
+ "materials": [
+  "batu_kali",
+  "kayu_jati",
+  "beton_halus",
+  "kayu_oak",
+  "rotan",
+  "bambu",
+  "genteng_tanah",
+  "kayu_putih",
+  "plastik_hijau",
+  "kertas",
+  "plastik_hitam",
+  "karet_hitam",
+  "lampu_hangat",
+  "kain_terakota",
+  "plastik_merah",
+  "keramik_putih",
+  "cat_kuning"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.26,
+    -0.0
+   ],
+   "size": [
+    2.6,
+    0.52,
+    2.1
+   ]
+  },
+  {
+   "center": [
+    0,
+    1.15,
+    -0.99
+   ],
+   "size": [
+    2.6,
+    2.3,
+    0.12
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "duduk25",
+   "actions": [
+    "sit",
+    "chat",
+    "relax"
+   ],
+   "pos": [
+    0.25,
+    0.5,
+    0.83
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    0.25,
+    0,
+    1.5
+   ]
+  },
+  {
+   "id": "duduk85",
+   "actions": [
+    "sit",
+    "chat",
+    "relax"
+   ],
+   "pos": [
+    0.85,
+    0.5,
+    0.83
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    0.85,
+    0,
+    1.5
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "sosial": 12
+ },
+ "glb": "/assets/game-glb/environment/pos_ronda.glb",
+ "thumb": "/assets/thumbnails/environment/pos_ronda.png",
+ "blend": "/assets/source-blender/environment/pos_ronda.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3948
+  },
+  {
+   "level": 1,
+   "tris": 1859
+  }
+ ],
+ "version": 1,
+ "light": {
+  "type": "point",
+  "color": "#ffd9a0",
+  "lumens": 700,
+  "pos": [
+   0.35,
+   2.0,
+   0
+  ],
+  "range": 6
+ }
+}

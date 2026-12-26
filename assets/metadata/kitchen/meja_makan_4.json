@@ -1,0 +1,137 @@
+{
+ "id": "meja_makan_4",
+ "name": "Meja Makan Jati 4 Kursi",
+ "pack": "kitchen",
+ "category": "meja_makan",
+ "placement": "floor",
+ "dims": [
+  1.3,
+  0.7508,
+  0.8
+ ],
+ "bbox": {
+  "min": [
+   -0.65,
+   0.0,
+   -0.4
+  ],
+  "max": [
+   0.65,
+   0.7508,
+   0.4
+  ]
+ },
+ "price": 3200000,
+ "styles": [
+  "tropis",
+  "klasik"
+ ],
+ "tags": [
+  "makan",
+  "jati"
+ ],
+ "materials": [
+  "kayu_jati",
+  "kayu_walnut"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.695,
+    0
+   ],
+   "size": [
+    1.3,
+    0.11,
+    0.8
+   ]
+  },
+  {
+   "center": [
+    -0.565,
+    0.32,
+    0.325
+   ],
+   "size": [
+    0.072,
+    0.64,
+    0.072
+   ]
+  },
+  {
+   "center": [
+    -0.565,
+    0.32,
+    -0.325
+   ],
+   "size": [
+    0.072,
+    0.64,
+    0.072
+   ]
+  },
+  {
+   "center": [
+    0.565,
+    0.32,
+    0.325
+   ],
+   "size": [
+    0.072,
+    0.64,
+    0.072
+   ]
+  },
+  {
+   "center": [
+    0.565,
+    0.32,
+    -0.325
+   ],
+   "size": [
+    0.072,
+    0.64,
+    0.072
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "comfort": 3,
+  "beauty": 4
+ },
+ "clearance": {
+  "front": 0.6,
+  "back": 0.6
+ },
+ "glb": "/assets/game-glb/kitchen/meja_makan_4.glb",
+ "thumb": "/assets/thumbnails/kitchen/meja_makan_4.png",
+ "blend": "/assets/source-blender/kitchen/meja_makan_4.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 6196
+  },
+  {
+   "level": 1,
+   "tris": 2744
+  },
+  {
+   "level": 2,
+   "tris": 942
+  }
+ ],
+ "version": 1,
+ "surfaces": [
+  [
+   -0.63,
+   -0.38,
+   0.63,
+   0.38,
+   0.75
+  ]
+ ]
+}

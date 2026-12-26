@@ -1,0 +1,154 @@
+{
+ "id": "pintu_geser_teleskopik",
+ "name": "Pintu Geser Tiga Daun Oak",
+ "pack": "architecture",
+ "category": "pintu",
+ "placement": "opening",
+ "dims": [
+  2.4,
+  2.2,
+  0.17
+ ],
+ "bbox": {
+  "min": [
+   -1.2,
+   0.0,
+   -0.085
+  ],
+  "max": [
+   1.2,
+   2.2,
+   0.085
+  ]
+ },
+ "price": 8800000,
+ "styles": [
+  "scandinavian",
+  "minimalis"
+ ],
+ "tags": [
+  "pintu",
+  "geser",
+  "kaca",
+  "oak"
+ ],
+ "materials": [
+  "kayu_oak",
+  "aluminium",
+  "stainless",
+  "kaca_bening",
+  "baja_hitam"
+ ],
+ "colliders": [
+  {
+   "center": [
+    -1.1775,
+    1.1,
+    0
+   ],
+   "size": [
+    0.045,
+    2.2,
+    0.17
+   ]
+  },
+  {
+   "center": [
+    1.1775,
+    1.1,
+    0
+   ],
+   "size": [
+    0.045,
+    2.2,
+    0.17
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "lewat",
+   "actions": [
+    "open_door"
+   ],
+   "pos": [
+    0,
+    0,
+    0.6
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.6
+   ]
+  },
+  {
+   "id": "lewat_dalam",
+   "actions": [
+    "open_door"
+   ],
+   "pos": [
+    0,
+    0,
+    -0.6
+   ],
+   "facing": 0.0,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    -0.6
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_daun_1",
+   "type": "slide",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "range": [
+    0,
+    0.738
+   ]
+  },
+  {
+   "node": "MOVE_daun_2",
+   "type": "slide",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "range": [
+    0,
+    1.446
+   ]
+  }
+ ],
+ "effects": {
+  "beauty": 6
+ },
+ "glb": "/assets/game-glb/architecture/pintu_geser_teleskopik.glb",
+ "thumb": "/assets/thumbnails/architecture/pintu_geser_teleskopik.png",
+ "blend": "/assets/source-blender/architecture/pintu_geser_teleskopik.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1808
+  }
+ ],
+ "version": 1,
+ "opening": {
+  "width": 2.4,
+  "height": 2.2,
+  "sill": 0,
+  "depth": 0.15
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": "topi_koki",
+ "name": "Topi Koki",
+ "pack": "wearable",
+ "category": "kepala",
+ "placement": "ground",
+ "dims": [
+  0.2906,
+  0.232,
+  0.3132
+ ],
+ "bbox": {
+  "min": [
+   -0.1453,
+   -0.086,
+   -0.1566
+  ],
+  "max": [
+   0.1453,
+   0.146,
+   0.1566
+  ]
+ },
+ "price": 65000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "kain_putih",
+  "kain_abu"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/topi_koki.glb",
+ "thumb": "/assets/thumbnails/wearable/topi_koki.png",
+ "blend": "/assets/source-blender/wearable/topi_koki.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 300
+  }
+ ],
+ "version": 1
+}

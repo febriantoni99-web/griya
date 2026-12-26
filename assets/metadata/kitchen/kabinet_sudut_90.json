@@ -1,0 +1,187 @@
+{
+ "id": "kabinet_sudut_90",
+ "name": "Kabinet Sudut L 90 cm",
+ "pack": "kitchen",
+ "category": "kabinet_dapur",
+ "placement": "floor",
+ "dims": [
+  0.9,
+  0.85,
+  0.9
+ ],
+ "bbox": {
+  "min": [
+   -0.45,
+   0.0,
+   -0.45
+  ],
+  "max": [
+   0.45,
+   0.85,
+   0.45
+  ]
+ },
+ "price": 3650000,
+ "styles": [
+  "minimalis",
+  "scandinavian"
+ ],
+ "tags": [
+  "dapur",
+  "modular",
+  "sudut",
+  "penyimpanan"
+ ],
+ "materials": [
+  "granit_abu",
+  "baja_hitam",
+  "kayu_putih",
+  "kayu_oak",
+  "aluminium",
+  "plastik_hitam",
+  "keramik_putih",
+  "kaca_buram",
+  "plastik_biru"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.425,
+    -0.15
+   ],
+   "size": [
+    0.9,
+    0.85,
+    0.6
+   ]
+  },
+  {
+   "center": [
+    -0.15,
+    0.425,
+    0.3
+   ],
+   "size": [
+    0.6,
+    0.85,
+    0.3
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "kanan",
+   "type": "kabinet",
+   "pos": [
+    0.45,
+    0,
+    -0.15
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "kiri",
+   "type": "kabinet",
+   "pos": [
+    -0.15,
+    0,
+    0.45
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.45
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "samping",
+   "type": "wall-back",
+   "pos": [
+    -0.45,
+    0,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ]
+  }
+ ],
+ "interactionPoints": [],
+ "movingParts": [
+  {
+   "node": "MOVE_pintu",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.6581
+   ]
+  }
+ ],
+ "effects": {
+  "comfort": 1,
+  "beauty": 3
+ },
+ "clearance": {
+  "front": 0.5
+ },
+ "glb": "/assets/game-glb/kitchen/kabinet_sudut_90.glb",
+ "thumb": "/assets/thumbnails/kitchen/kabinet_sudut_90.png",
+ "blend": "/assets/source-blender/kitchen/kabinet_sudut_90.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3820
+  },
+  {
+   "level": 1,
+   "tris": 1186
+  },
+  {
+   "level": 2,
+   "tris": 454
+  }
+ ],
+ "version": 1,
+ "surfaces": [
+  [
+   -0.45,
+   -0.45,
+   0.45,
+   0.14,
+   0.85
+  ],
+  [
+   -0.45,
+   0.15,
+   0.14,
+   0.45,
+   0.85
+  ]
+ ]
+}

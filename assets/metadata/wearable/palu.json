@@ -1,0 +1,49 @@
+{
+ "id": "palu",
+ "name": "Palu",
+ "pack": "wearable",
+ "category": "tangan",
+ "placement": "ground",
+ "dims": [
+  0.034,
+  0.138,
+  0.3153
+ ],
+ "bbox": {
+  "min": [
+   -0.017,
+   -0.06,
+   -0.1123
+  ],
+  "max": [
+   0.017,
+   0.078,
+   0.203
+  ]
+ },
+ "price": 65000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "kayu_oak",
+  "plastik_merah",
+  "baja_hitam",
+  "stainless"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/palu.glb",
+ "thumb": "/assets/thumbnails/wearable/palu.png",
+ "blend": "/assets/source-blender/wearable/palu.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 348
+  }
+ ],
+ "version": 1
+}

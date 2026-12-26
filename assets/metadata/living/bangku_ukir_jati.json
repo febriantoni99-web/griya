@@ -1,0 +1,146 @@
+{
+ "id": "bangku_ukir_jati",
+ "name": "Bangku Panjang Ukir Jati",
+ "pack": "living",
+ "category": "bangku",
+ "placement": "floor",
+ "dims": [
+  1.6,
+  0.5941,
+  0.4644
+ ],
+ "bbox": {
+  "min": [
+   -0.8,
+   0.0,
+   -0.2322
+  ],
+  "max": [
+   0.8,
+   0.5941,
+   0.2322
+  ]
+ },
+ "price": 3200000,
+ "styles": [
+  "klasik",
+  "tropis",
+  "kampung"
+ ],
+ "tags": [
+  "duduk",
+  "bangku",
+  "jati",
+  "ukir"
+ ],
+ "materials": [
+  "kayu_jati"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.2225,
+    -0.0
+   ],
+   "size": [
+    1.6,
+    0.445,
+    0.44
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "duduk_1",
+   "actions": [
+    "sit",
+    "relax",
+    "chat",
+    "read"
+   ],
+   "pos": [
+    -0.48,
+    0.447,
+    0.02
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    -0.48,
+    0,
+    0.57
+   ]
+  },
+  {
+   "id": "duduk_2",
+   "actions": [
+    "sit",
+    "relax",
+    "chat",
+    "read"
+   ],
+   "pos": [
+    0,
+    0.447,
+    0.02
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    0,
+    0,
+    0.57
+   ]
+  },
+  {
+   "id": "duduk_3",
+   "actions": [
+    "sit",
+    "relax",
+    "chat",
+    "read"
+   ],
+   "pos": [
+    0.48,
+    0.447,
+    0.02
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    0.48,
+    0,
+    0.57
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "kenyamanan": 8,
+  "comfort": 3,
+  "beauty": 11
+ },
+ "clearance": {
+  "front": 0.5
+ },
+ "glb": "/assets/game-glb/living/bangku_ukir_jati.glb",
+ "thumb": "/assets/thumbnails/living/bangku_ukir_jati.png",
+ "blend": "/assets/source-blender/living/bangku_ukir_jati.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 9208
+  },
+  {
+   "level": 1,
+   "tris": 4086
+  },
+  {
+   "level": 2,
+   "tris": 1446
+  }
+ ],
+ "version": 1
+}

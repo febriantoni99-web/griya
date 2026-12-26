@@ -1,0 +1,50 @@
+{
+ "id": "helm_damkar",
+ "name": "Helm Pemadam",
+ "pack": "wearable",
+ "category": "kepala",
+ "placement": "ground",
+ "dims": [
+  0.2676,
+  0.3128,
+  0.405
+ ],
+ "bbox": {
+  "min": [
+   -0.1338,
+   -0.2508,
+   -0.225
+  ],
+  "max": [
+   0.1338,
+   0.062,
+   0.18
+  ]
+ },
+ "price": 420000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "plastik_merah",
+  "bunga_kuning",
+  "kuningan",
+  "kaca_buram",
+  "kulit_hitam"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/helm_damkar.glb",
+ "thumb": "/assets/thumbnails/wearable/helm_damkar.png",
+ "blend": "/assets/source-blender/wearable/helm_damkar.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 595
+  }
+ ],
+ "version": 1
+}

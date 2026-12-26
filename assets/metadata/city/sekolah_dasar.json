@@ -1,0 +1,76 @@
+{
+ "id": "sekolah_dasar",
+ "name": "Sekolah Dasar",
+ "pack": "city",
+ "category": "layanan",
+ "placement": "ground",
+ "dims": [
+  31.5,
+  8.45,
+  15.5
+ ],
+ "bbox": {
+  "min": [
+   -15.75,
+   0.0,
+   -7.75
+  ],
+  "max": [
+   15.75,
+   8.45,
+   7.75
+  ]
+ },
+ "price": 3800000000,
+ "styles": [
+  "tropis",
+  "kampung"
+ ],
+ "tags": [
+  "tapak:2x1",
+  "pendidikan",
+  "era:kampung"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "rumput",
+  "tanah",
+  "cat_putih",
+  "cat_krem",
+  "plastik_merah",
+  "ubin_tegel_merah",
+  "genteng_tanah",
+  "kayu_putih",
+  "baja_hitam",
+  "kaca_bening",
+  "kayu_jati",
+  "aluminium",
+  "kain_putih",
+  "kulit_pohon",
+  "daun_tua",
+  "daun_hijau"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/sekolah_dasar.glb",
+ "thumb": "/assets/thumbnails/city/sekolah_dasar.png",
+ "blend": "/assets/source-blender/city/sekolah_dasar.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1958
+  },
+  {
+   "level": 1,
+   "tris": 871
+  },
+  {
+   "level": 2,
+   "tris": 490
+  }
+ ],
+ "version": 1
+}

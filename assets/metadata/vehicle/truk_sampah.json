@@ -1,0 +1,67 @@
+{
+ "id": "truk_sampah",
+ "name": "Truk Sampah",
+ "pack": "vehicle",
+ "category": "layanan",
+ "placement": "ground",
+ "dims": [
+  2.555,
+  2.97,
+  7.287
+ ],
+ "bbox": {
+  "min": [
+   -1.2775,
+   0.0,
+   -3.91
+  ],
+  "max": [
+   1.2775,
+   2.97,
+   3.377
+  ]
+ },
+ "price": 720000000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "jalan",
+  "kebersihan"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "plastik_putih",
+  "lampu_putih",
+  "krom",
+  "cermin",
+  "karet_hitam",
+  "aluminium",
+  "baja_hitam",
+  "plastik_hijau",
+  "bunga_kuning",
+  "plastik_biru",
+  "plastik_merah"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/truk_sampah.glb",
+ "thumb": "/assets/thumbnails/vehicle/truk_sampah.png",
+ "blend": "/assets/source-blender/vehicle/truk_sampah.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3305
+  },
+  {
+   "level": 1,
+   "tris": 1326
+  },
+  {
+   "level": 2,
+   "tris": 308
+  }
+ ],
+ "version": 1
+}

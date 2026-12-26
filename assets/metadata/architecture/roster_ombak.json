@@ -1,0 +1,82 @@
+{
+ "id": "roster_ombak",
+ "name": "Roster Ombak",
+ "pack": "architecture",
+ "category": "roster",
+ "placement": "opening",
+ "dims": [
+  0.2,
+  0.2,
+  0.1
+ ],
+ "bbox": {
+  "min": [
+   -0.1,
+   0.0,
+   -0.05
+  ],
+  "max": [
+   0.1,
+   0.2,
+   0.05
+  ]
+ },
+ "price": 30000,
+ "styles": [
+  "tropis",
+  "scandinavian"
+ ],
+ "tags": [
+  "roster",
+  "ventilasi",
+  "modul"
+ ],
+ "materials": [
+  "cat_krem"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.1,
+    -0.0
+   ],
+   "size": [
+    0.2,
+    0.2,
+    0.1
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "comfort": 1,
+  "beauty": 1
+ },
+ "glb": "/assets/game-glb/architecture/roster_ombak.glb",
+ "thumb": "/assets/thumbnails/architecture/roster_ombak.png",
+ "blend": "/assets/source-blender/architecture/roster_ombak.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1472
+  },
+  {
+   "level": 1,
+   "tris": 658
+  },
+  {
+   "level": 2,
+   "tris": 396
+  }
+ ],
+ "version": 1,
+ "opening": {
+  "width": 0.2,
+  "height": 0.2,
+  "sill": 1.2,
+  "depth": 0.1
+ }
+}

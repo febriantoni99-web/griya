@@ -1,0 +1,53 @@
+{
+ "id": "tas_belanja",
+ "name": "Tas Belanja",
+ "pack": "wearable",
+ "category": "tangan",
+ "placement": "ground",
+ "dims": [
+  0.206,
+  0.4429,
+  0.4051
+ ],
+ "bbox": {
+  "min": [
+   -0.103,
+   -0.43,
+   -0.2232
+  ],
+  "max": [
+   0.103,
+   0.0129,
+   0.1819
+  ]
+ },
+ "price": 25000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "rotan",
+  "plastik_merah",
+  "plastik_hijau",
+  "daun_hijau",
+  "kulit_coklat",
+  "daun_muda",
+  "cat_terakota",
+  "cat_kuning"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/tas_belanja.glb",
+ "thumb": "/assets/thumbnails/wearable/tas_belanja.png",
+ "blend": "/assets/source-blender/wearable/tas_belanja.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 774
+  }
+ ],
+ "version": 1
+}

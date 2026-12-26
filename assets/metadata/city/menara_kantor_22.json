@@ -1,0 +1,73 @@
+{
+ "id": "menara_kantor_22",
+ "name": "Menara Kantor Dua Puluh Dua",
+ "pack": "city",
+ "category": "kantor",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  92.3711,
+  31.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   0.0,
+   -15.8
+  ],
+  "max": [
+   15.8,
+   92.3711,
+   15.8
+  ]
+ },
+ "price": 420000000000,
+ "styles": [
+  "klasik",
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "kantor",
+  "menara"
+ ],
+ "materials": [
+  "beton_halus",
+  "granit_abu",
+  "plastik_hitam",
+  "kaca_bening",
+  "paving",
+  "kain_biru",
+  "cat_krem",
+  "atap_sirap",
+  "kuningan",
+  "lampu_hangat",
+  "rumput",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua",
+  "marmer_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/menara_kantor_22.glb",
+ "thumb": "/assets/thumbnails/city/menara_kantor_22.png",
+ "blend": "/assets/source-blender/city/menara_kantor_22.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2559
+  },
+  {
+   "level": 1,
+   "tris": 1969
+  },
+  {
+   "level": 2,
+   "tris": 870
+  }
+ ],
+ "version": 1
+}

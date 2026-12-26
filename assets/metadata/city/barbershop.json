@@ -1,0 +1,82 @@
+{
+ "id": "barbershop",
+ "name": "Barbershop",
+ "pack": "city",
+ "category": "niaga",
+ "placement": "ground",
+ "dims": [
+  15.6,
+  7.36,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -7.8,
+   0.0,
+   -7.8
+  ],
+  "max": [
+   7.8,
+   7.36,
+   7.8
+  ]
+ },
+ "price": 850000000,
+ "styles": [
+  "industrial",
+  "klasik"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "barbershop",
+  "jasa"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "bata_merah",
+  "cat_arang",
+  "cat_krem",
+  "plastik_hitam",
+  "kulit_coklat",
+  "kaca_bening",
+  "kayu_mahoni",
+  "stainless",
+  "kain_biru",
+  "kain_putih",
+  "bunga_kuning",
+  "plastik_merah",
+  "cat_putih",
+  "plastik_biru",
+  "baja_hitam",
+  "baja_putih",
+  "kayu_jati",
+  "aspal",
+  "rumput",
+  "kulit_pohon",
+  "daun_tua",
+  "daun_hijau"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/barbershop.glb",
+ "thumb": "/assets/thumbnails/city/barbershop.png",
+ "blend": "/assets/source-blender/city/barbershop.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2741
+  },
+  {
+   "level": 1,
+   "tris": 2023
+  },
+  {
+   "level": 2,
+   "tris": 435
+  }
+ ],
+ "version": 1
+}

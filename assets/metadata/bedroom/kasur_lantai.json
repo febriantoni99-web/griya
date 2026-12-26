@@ -1,0 +1,106 @@
+{
+ "id": "kasur_lantai",
+ "name": "Kasur Kapuk Lantai & Tikar",
+ "pack": "bedroom",
+ "category": "ranjang",
+ "placement": "floor",
+ "dims": [
+  1.385,
+  0.3133,
+  2.17
+ ],
+ "bbox": {
+  "min": [
+   -0.6925,
+   0.0,
+   -1.085
+  ],
+  "max": [
+   0.6925,
+   0.3133,
+   1.085
+  ]
+ },
+ "price": 650000,
+ "styles": [
+  "kampung",
+  "tropis"
+ ],
+ "tags": [
+  "tidur",
+  "lesehan",
+  "kapuk"
+ ],
+ "materials": [
+  "rotan",
+  "kain_terakota",
+  "kain_krem",
+  "kain_biru",
+  "kain_batik"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.07,
+    -0.0
+   ],
+   "size": [
+    0.96,
+    0.14,
+    1.96
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "tidur",
+   "actions": [
+    "sleep",
+    "nap",
+    "relax"
+   ],
+   "pos": [
+    -0.06,
+    0.15,
+    -0.03
+   ],
+   "facing": 0.0,
+   "pose": "lie",
+   "approach": [
+    -0.8,
+    0,
+    0
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "energi": 42,
+  "kenyamanan": 12,
+  "comfort": 3,
+  "beauty": 3
+ },
+ "clearance": {
+  "front": 0.4
+ },
+ "glb": "/assets/game-glb/bedroom/kasur_lantai.glb",
+ "thumb": "/assets/thumbnails/bedroom/kasur_lantai.png",
+ "blend": "/assets/source-blender/bedroom/kasur_lantai.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3760
+  },
+  {
+   "level": 1,
+   "tris": 1668
+  },
+  {
+   "level": 2,
+   "tris": 642
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,65 @@
+{
+ "id": "sawah",
+ "name": "Sawah",
+ "pack": "city",
+ "category": "tani",
+ "placement": "ground",
+ "dims": [
+  15.5051,
+  6.8046,
+  15.5
+ ],
+ "bbox": {
+  "min": [
+   -7.7551,
+   0.0,
+   -7.75
+  ],
+  "max": [
+   7.75,
+   6.8046,
+   7.75
+  ]
+ },
+ "price": 180000000,
+ "styles": [
+  "kampung"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "era:kampung"
+ ],
+ "materials": [
+  "tanah",
+  "rumput",
+  "air",
+  "daun_muda",
+  "bambu",
+  "daun_hijau",
+  "atap_sirap",
+  "plastik_merah",
+  "kulit_pohon"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/sawah.glb",
+ "thumb": "/assets/thumbnails/city/sawah.png",
+ "blend": "/assets/source-blender/city/sawah.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1463
+  },
+  {
+   "level": 1,
+   "tris": 932
+  },
+  {
+   "level": 2,
+   "tris": 452
+  }
+ ],
+ "version": 1
+}

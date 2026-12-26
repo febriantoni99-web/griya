@@ -1,0 +1,73 @@
+{
+ "id": "pura",
+ "name": "Pura",
+ "pack": "city",
+ "category": "ibadah",
+ "placement": "ground",
+ "dims": [
+  31.5,
+  15.9108,
+  31.5
+ ],
+ "bbox": {
+  "min": [
+   -15.75,
+   -0.123,
+   -15.75
+  ],
+  "max": [
+   15.75,
+   15.7878,
+   15.75
+  ]
+ },
+ "price": 6500000000,
+ "styles": [
+  "tropis",
+  "klasik"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "era:kota_kecil",
+  "era:kota"
+ ],
+ "materials": [
+  "beton_halus",
+  "batu_alam",
+  "rumput",
+  "bata_merah",
+  "batu_candi",
+  "kayu_jati",
+  "bunga_kuning",
+  "kuningan",
+  "kayu_walnut",
+  "kayu_mahoni",
+  "atap_sirap",
+  "kulit_pohon",
+  "daun_tua",
+  "daun_hijau",
+  "bunga_merah"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/pura.glb",
+ "thumb": "/assets/thumbnails/city/pura.png",
+ "blend": "/assets/source-blender/city/pura.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2697
+  },
+  {
+   "level": 1,
+   "tris": 1211
+  },
+  {
+   "level": 2,
+   "tris": 897
+  }
+ ],
+ "version": 1
+}

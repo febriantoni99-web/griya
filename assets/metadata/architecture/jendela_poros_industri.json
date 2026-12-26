@@ -1,0 +1,90 @@
+{
+ "id": "jendela_poros_industri",
+ "name": "Jendela Poros Petak Baja",
+ "pack": "architecture",
+ "category": "jendela",
+ "placement": "opening",
+ "dims": [
+  1.5,
+  1.5,
+  0.17
+ ],
+ "bbox": {
+  "min": [
+   -0.75,
+   0.0,
+   -0.085
+  ],
+  "max": [
+   0.75,
+   1.5,
+   0.085
+  ]
+ },
+ "price": 3900000,
+ "styles": [
+  "industrial",
+  "minimalis"
+ ],
+ "tags": [
+  "jendela",
+  "poros",
+  "petak",
+  "baja"
+ ],
+ "materials": [
+  "baja_hitam",
+  "kaca_bening",
+  "stainless"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.75,
+    -0.0
+   ],
+   "size": [
+    1.5,
+    1.5,
+    0.17
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [
+  {
+   "node": "MOVE_panel",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    -0.9599
+   ]
+  }
+ ],
+ "effects": {
+  "beauty": 6
+ },
+ "glb": "/assets/game-glb/architecture/jendela_poros_industri.glb",
+ "thumb": "/assets/thumbnails/architecture/jendela_poros_industri.png",
+ "blend": "/assets/source-blender/architecture/jendela_poros_industri.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 988
+  }
+ ],
+ "version": 1,
+ "opening": {
+  "width": 1.5,
+  "height": 1.5,
+  "sill": 0.8,
+  "depth": 0.15
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "id": "karpet_bundar",
+ "name": "Karpet Bundar Kepang Rami",
+ "pack": "living",
+ "category": "karpet",
+ "placement": "floor",
+ "dims": [
+  1.821,
+  0.0134,
+  1.821
+ ],
+ "bbox": {
+  "min": [
+   -0.9105,
+   0.0,
+   -0.9105
+  ],
+  "max": [
+   0.9105,
+   0.0134,
+   0.9105
+  ]
+ },
+ "price": 720000,
+ "styles": [
+  "scandinavian",
+  "tropis"
+ ],
+ "tags": [
+  "karpet",
+  "bundar",
+  "rami"
+ ],
+ "materials": [
+  "kain_krem",
+  "kain_terakota",
+  "kain_biru",
+  "kain_hijau"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "comfort": 3,
+  "beauty": 6
+ },
+ "glb": "/assets/game-glb/living/karpet_bundar.glb",
+ "thumb": "/assets/thumbnails/living/karpet_bundar.png",
+ "blend": "/assets/source-blender/living/karpet_bundar.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 5480
+  },
+  {
+   "level": 1,
+   "tris": 2391
+  },
+  {
+   "level": 2,
+   "tris": 994
+  }
+ ],
+ "version": 1
+}

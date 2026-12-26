@@ -1,0 +1,50 @@
+{
+ "id": "payung_lipat",
+ "name": "Payung",
+ "pack": "wearable",
+ "category": "tangan",
+ "placement": "ground",
+ "dims": [
+  0.0867,
+  0.7048,
+  0.1014
+ ],
+ "bbox": {
+  "min": [
+   -0.0415,
+   -0.635,
+   -0.0599
+  ],
+  "max": [
+   0.0452,
+   0.0698,
+   0.0415
+  ]
+ },
+ "price": 75000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "kayu_jati",
+  "stainless",
+  "plastik_biru",
+  "plastik_merah",
+  "kuningan"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/payung_lipat.glb",
+ "thumb": "/assets/thumbnails/wearable/payung_lipat.png",
+ "blend": "/assets/source-blender/wearable/payung_lipat.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 400
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,80 @@
+{
+ "id": "ruko_2lt",
+ "name": "Ruko Dua Lantai",
+ "pack": "city",
+ "category": "niaga",
+ "placement": "ground",
+ "dims": [
+  15.6,
+  9.28,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -7.8,
+   0.0,
+   -7.8
+  ],
+  "max": [
+   7.8,
+   9.28,
+   7.8
+  ]
+ },
+ "price": 2000000000,
+ "styles": [
+  "kampung",
+  "tropis"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "ruko",
+  "toko"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "cat_kuning",
+  "cat_putih",
+  "plastik_hitam",
+  "aluminium",
+  "plastik_merah",
+  "kayu_putih",
+  "kaca_bening",
+  "cat_biru_langit",
+  "plastik_biru",
+  "cat_krem",
+  "plastik_hijau",
+  "genteng_tanah",
+  "kain_putih",
+  "daun_muda",
+  "kayu_pinus",
+  "bunga_kuning",
+  "aspal",
+  "cat_terakota",
+  "kulit_pohon",
+  "daun_hijau"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/ruko_2lt.glb",
+ "thumb": "/assets/thumbnails/city/ruko_2lt.png",
+ "blend": "/assets/source-blender/city/ruko_2lt.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1352
+  },
+  {
+   "level": 1,
+   "tris": 624
+  },
+  {
+   "level": 2,
+   "tris": 458
+  }
+ ],
+ "version": 1
+}

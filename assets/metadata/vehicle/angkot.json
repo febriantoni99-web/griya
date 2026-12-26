@@ -1,0 +1,66 @@
+{
+ "id": "angkot",
+ "name": "Angkot",
+ "pack": "vehicle",
+ "category": "umum",
+ "placement": "ground",
+ "dims": [
+  1.921,
+  2.02,
+  4.029
+ ],
+ "bbox": {
+  "min": [
+   -0.9605,
+   0.0,
+   -2.032
+  ],
+  "max": [
+   0.9605,
+   2.02,
+   1.997
+  ]
+ },
+ "price": 165000000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "jalan",
+  "umum"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "plastik_hijau",
+  "bunga_kuning",
+  "plastik_putih",
+  "karet_hitam",
+  "aluminium",
+  "kulit_coklat",
+  "krom",
+  "lampu_putih",
+  "plastik_merah",
+  "cermin"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/angkot.glb",
+ "thumb": "/assets/thumbnails/vehicle/angkot.png",
+ "blend": "/assets/source-blender/vehicle/angkot.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3165
+  },
+  {
+   "level": 1,
+   "tris": 1196
+  },
+  {
+   "level": 2,
+   "tris": 284
+  }
+ ],
+ "version": 1
+}

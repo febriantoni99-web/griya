@@ -1,0 +1,81 @@
+{
+ "id": "kantor_pusat_megah",
+ "name": "Kantor Pusat Megah",
+ "pack": "city",
+ "category": "kantor",
+ "placement": "ground",
+ "dims": [
+  47.6,
+  111.0389,
+  47.6
+ ],
+ "bbox": {
+  "min": [
+   -23.8,
+   -0.2941,
+   -23.8
+  ],
+  "max": [
+   23.8,
+   110.7448,
+   23.8
+  ]
+ },
+ "price": 1250000000000,
+ "styles": [
+  "minimalis",
+  "tropis"
+ ],
+ "tags": [
+  "tapak:3x3",
+  "kantor",
+  "menara",
+  "gerbang",
+  "ikon"
+ ],
+ "materials": [
+  "beton_halus",
+  "granit_abu",
+  "kain_biru",
+  "kaca_bening",
+  "cat_putih",
+  "marmer_putih",
+  "kuningan",
+  "lampu_hangat",
+  "rumput",
+  "bunga_kuning",
+  "cat_arang",
+  "plastik_hitam",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua",
+  "daun_muda",
+  "batu_alam",
+  "kayu_jati",
+  "genteng_beton",
+  "air",
+  "marmer_hitam"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/kantor_pusat_megah.glb",
+ "thumb": "/assets/thumbnails/city/kantor_pusat_megah.png",
+ "blend": "/assets/source-blender/city/kantor_pusat_megah.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 5124
+  },
+  {
+   "level": 1,
+   "tris": 4178
+  },
+  {
+   "level": 2,
+   "tris": 914
+  }
+ ],
+ "version": 1
+}

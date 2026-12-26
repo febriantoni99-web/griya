@@ -1,0 +1,47 @@
+{
+ "id": "helm_proyek",
+ "name": "Helm Proyek",
+ "pack": "wearable",
+ "category": "kepala",
+ "placement": "ground",
+ "dims": [
+  0.2442,
+  0.144,
+  0.3258
+ ],
+ "bbox": {
+  "min": [
+   -0.1221,
+   -0.094,
+   -0.1398
+  ],
+  "max": [
+   0.1221,
+   0.05,
+   0.186
+  ]
+ },
+ "price": 95000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "bunga_kuning",
+  "plastik_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/helm_proyek.glb",
+ "thumb": "/assets/thumbnails/wearable/helm_proyek.png",
+ "blend": "/assets/source-blender/wearable/helm_proyek.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 514
+  }
+ ],
+ "version": 1
+}

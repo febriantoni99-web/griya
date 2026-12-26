@@ -1,0 +1,63 @@
+{
+ "id": "talang_tegak_3m",
+ "name": "Pipa Talang Tegak Berbak",
+ "pack": "architecture",
+ "category": "talang",
+ "placement": "wall",
+ "dims": [
+  0.34,
+  2.925,
+  0.305
+ ],
+ "bbox": {
+  "min": [
+   -0.17,
+   0.0,
+   -0.0
+  ],
+  "max": [
+   0.17,
+   2.925,
+   0.305
+  ]
+ },
+ "price": 320000,
+ "styles": [
+  "minimalis",
+  "kampung",
+  "klasik"
+ ],
+ "tags": [
+  "talang",
+  "pipa",
+  "pasang:0"
+ ],
+ "materials": [
+  "baja_putih",
+  "baja_hitam",
+  "stainless",
+  "beton_ekspos"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/architecture/talang_tegak_3m.glb",
+ "thumb": "/assets/thumbnails/architecture/talang_tegak_3m.png",
+ "blend": "/assets/source-blender/architecture/talang_tegak_3m.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1252
+  },
+  {
+   "level": 1,
+   "tris": 551
+  },
+  {
+   "level": 2,
+   "tris": 248
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,77 @@
+{
+ "id": "set_gelas",
+ "name": "Set Gelas dan Teko Kaca",
+ "pack": "kitchen",
+ "category": "perlengkapan_makan",
+ "placement": "surface",
+ "dims": [
+  0.4232,
+  0.205,
+  0.2832
+ ],
+ "bbox": {
+  "min": [
+   -0.2116,
+   0.0,
+   -0.1416
+  ],
+  "max": [
+   0.2116,
+   0.205,
+   0.1416
+  ]
+ },
+ "price": 165000,
+ "styles": [
+  "minimalis",
+  "kampung"
+ ],
+ "tags": [
+  "minum"
+ ],
+ "materials": [
+  "kayu_jati",
+  "kaca_bening",
+  "kayu_mahoni",
+  "kaca_buram"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.1025,
+    -0.0
+   ],
+   "size": [
+    0.4231,
+    0.205,
+    0.2831
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 2,
+  "comfort": 1
+ },
+ "glb": "/assets/game-glb/kitchen/set_gelas.glb",
+ "thumb": "/assets/thumbnails/kitchen/set_gelas.png",
+ "blend": "/assets/source-blender/kitchen/set_gelas.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2028
+  },
+  {
+   "level": 1,
+   "tris": 906
+  },
+  {
+   "level": 2,
+   "tris": 386
+  }
+ ],
+ "version": 1
+}

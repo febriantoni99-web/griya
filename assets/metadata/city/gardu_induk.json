@@ -1,0 +1,66 @@
+{
+ "id": "gardu_induk",
+ "name": "Gardu Induk",
+ "pack": "city",
+ "category": "utilitas",
+ "placement": "ground",
+ "dims": [
+  15.6,
+  12.132,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -7.8,
+   -0.066,
+   -7.8
+  ],
+  "max": [
+   7.8,
+   12.066,
+   7.8
+  ]
+ },
+ "price": 9500000000,
+ "styles": [
+  "industrial"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "listrik",
+  "gardu"
+ ],
+ "materials": [
+  "beton_halus",
+  "koral",
+  "cat_putih",
+  "kayu_putih",
+  "plastik_biru",
+  "plastik_hitam",
+  "kaca_bening",
+  "bunga_kuning",
+  "cat_arang",
+  "cat_hijau_sage",
+  "genteng_tanah",
+  "aluminium",
+  "baja_hitam"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/gardu_induk.glb",
+ "thumb": "/assets/thumbnails/city/gardu_induk.png",
+ "blend": "/assets/source-blender/city/gardu_induk.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4541
+  },
+  {
+   "level": 1,
+   "tris": 592
+  }
+ ],
+ "version": 1
+}

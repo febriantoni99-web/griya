@@ -1,0 +1,98 @@
+{
+ "id": "meja_tamu_jati",
+ "name": "Meja Tamu Jati",
+ "pack": "living",
+ "category": "meja",
+ "placement": "floor",
+ "dims": [
+  1.1,
+  0.4225,
+  0.6
+ ],
+ "bbox": {
+  "min": [
+   -0.55,
+   0.0,
+   -0.3
+  ],
+  "max": [
+   0.55,
+   0.4225,
+   0.3
+  ]
+ },
+ "price": 1850000,
+ "styles": [
+  "klasik",
+  "tropis",
+  "minimalis"
+ ],
+ "tags": [
+  "meja",
+  "jati",
+  "kayu"
+ ],
+ "materials": [
+  "kayu_jati",
+  "kayu_walnut"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.2112,
+    -0.0
+   ],
+   "size": [
+    1.1,
+    0.4225,
+    0.6
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "comfort": 2,
+  "beauty": 4
+ },
+ "clearance": {
+  "front": 0.35,
+  "back": 0.35
+ },
+ "glb": "/assets/game-glb/living/meja_tamu_jati.glb",
+ "thumb": "/assets/thumbnails/living/meja_tamu_jati.png",
+ "blend": "/assets/source-blender/living/meja_tamu_jati.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3256
+  },
+  {
+   "level": 1,
+   "tris": 1440
+  },
+  {
+   "level": 2,
+   "tris": 480
+  }
+ ],
+ "version": 1,
+ "surfaces": [
+  [
+   -0.53,
+   -0.28,
+   0.53,
+   0.28,
+   0.422
+  ],
+  [
+   -0.435,
+   -0.2,
+   0.435,
+   0.2,
+   0.153
+  ]
+ ]
+}

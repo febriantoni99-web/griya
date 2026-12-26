@@ -1,0 +1,81 @@
+{
+ "id": "taman_hiburan",
+ "name": "Taman Hiburan",
+ "pack": "city",
+ "category": "taman",
+ "placement": "ground",
+ "dims": [
+  63.5,
+  30.9577,
+  47.5
+ ],
+ "bbox": {
+  "min": [
+   -31.75,
+   -0.1506,
+   -23.75
+  ],
+  "max": [
+   31.75,
+   30.8071,
+   23.75
+  ]
+ },
+ "price": 145000000000,
+ "styles": [
+  "minimalis",
+  "tropis"
+ ],
+ "tags": [
+  "tapak:4x3",
+  "hiburan",
+  "landmark",
+  "era:kota",
+  "era:metropolitan"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "rumput",
+  "cat_putih",
+  "plastik_merah",
+  "bunga_kuning",
+  "plastik_biru",
+  "plastik_hijau",
+  "kuningan",
+  "cat_kuning",
+  "baja_hitam",
+  "kayu_mahoni",
+  "cat_terakota",
+  "cat_krem",
+  "baja_putih",
+  "kayu_pinus",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua",
+  "bunga_merah",
+  "batu_alam"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/taman_hiburan.glb",
+ "thumb": "/assets/thumbnails/city/taman_hiburan.png",
+ "blend": "/assets/source-blender/city/taman_hiburan.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3205
+  },
+  {
+   "level": 1,
+   "tris": 1531
+  },
+  {
+   "level": 2,
+   "tris": 924
+  }
+ ],
+ "version": 1
+}

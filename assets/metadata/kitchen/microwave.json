@@ -1,0 +1,120 @@
+{
+ "id": "microwave",
+ "name": "Microwave",
+ "pack": "kitchen",
+ "category": "alat_masak",
+ "placement": "surface",
+ "dims": [
+  0.48,
+  0.28,
+  0.3825
+ ],
+ "bbox": {
+  "min": [
+   -0.24,
+   0.0,
+   -0.18
+  ],
+  "max": [
+   0.24,
+   0.28,
+   0.2025
+  ]
+ },
+ "price": 1350000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "dapur",
+  "elektronik",
+  "memasak"
+ ],
+ "materials": [
+  "baja_putih",
+  "keramik_putih",
+  "kaca_buram",
+  "karet_hitam",
+  "plastik_hitam",
+  "layar",
+  "lampu_putih",
+  "plastik_putih",
+  "aluminium",
+  "krom"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.14,
+    -0.0
+   ],
+   "size": [
+    0.48,
+    0.28,
+    0.36
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "panaskan",
+   "actions": [
+    "get_food"
+   ],
+   "pos": [
+    0,
+    0,
+    0.58
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.58
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_pintu",
+   "type": "hinge",
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.7453
+   ]
+  }
+ ],
+ "utilities": {
+  "watts": 600
+ },
+ "effects": {
+  "lapar": 6,
+  "comfort": 1
+ },
+ "glb": "/assets/game-glb/kitchen/microwave.glb",
+ "thumb": "/assets/thumbnails/kitchen/microwave.png",
+ "blend": "/assets/source-blender/kitchen/microwave.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2356
+  },
+  {
+   "level": 1,
+   "tris": 824
+  },
+  {
+   "level": 2,
+   "tris": 422
+  }
+ ],
+ "version": 1
+}

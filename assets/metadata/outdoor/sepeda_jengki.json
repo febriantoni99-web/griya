@@ -1,0 +1,105 @@
+{
+ "id": "sepeda_jengki",
+ "name": "Sepeda Jengki Keranjang",
+ "pack": "outdoor",
+ "category": "sepeda",
+ "placement": "ground",
+ "dims": [
+  1.7481,
+  0.9867,
+  0.575
+ ],
+ "bbox": {
+  "min": [
+   -0.893,
+   -0.0017,
+   -0.2875
+  ],
+  "max": [
+   0.8551,
+   0.985,
+   0.2875
+  ]
+ },
+ "price": 1350000,
+ "styles": [
+  "kampung",
+  "klasik"
+ ],
+ "tags": [
+  "kendaraan",
+  "olahraga"
+ ],
+ "materials": [
+  "karet_hitam",
+  "stainless",
+  "plastik_hijau",
+  "kulit_coklat",
+  "rotan",
+  "kayu_oak",
+  "baja_hitam",
+  "plastik_merah"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.475,
+    -0.0
+   ],
+   "size": [
+    1.72,
+    0.95,
+    0.42
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "gowes",
+   "actions": [
+    "exercise",
+    "play"
+   ],
+   "pos": [
+    0,
+    0,
+    0.62
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.62
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "hiburan": 8,
+  "beauty": 3
+ },
+ "clearance": {
+  "front": 0.5
+ },
+ "glb": "/assets/game-glb/outdoor/sepeda_jengki.glb",
+ "thumb": "/assets/thumbnails/outdoor/sepeda_jengki.png",
+ "blend": "/assets/source-blender/outdoor/sepeda_jengki.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 5944
+  },
+  {
+   "level": 1,
+   "tris": 2626
+  },
+  {
+   "level": 2,
+   "tris": 1064
+  }
+ ],
+ "version": 1
+}

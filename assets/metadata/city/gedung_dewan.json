@@ -1,0 +1,79 @@
+{
+ "id": "gedung_dewan",
+ "name": "Gedung Dewan Kota",
+ "pack": "city",
+ "category": "pemerintahan",
+ "placement": "ground",
+ "dims": [
+  47.5,
+  27.4,
+  31.5
+ ],
+ "bbox": {
+  "min": [
+   -23.75,
+   0.0,
+   -15.75
+  ],
+  "max": [
+   23.75,
+   27.4,
+   15.75
+  ]
+ },
+ "price": 62000000000,
+ "styles": [
+  "minimalis",
+  "tropis"
+ ],
+ "tags": [
+  "tapak:3x2",
+  "era:kota",
+  "era:metropolitan"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "rumput",
+  "cat_putih",
+  "baja_hitam",
+  "kaca_bening",
+  "kayu_jati",
+  "cat_krem",
+  "atap_sirap",
+  "kayu_oak",
+  "kuningan",
+  "batu_alam",
+  "teraso",
+  "kayu_putih",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua",
+  "aspal",
+  "aluminium",
+  "kain_putih",
+  "plastik_merah"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/gedung_dewan.glb",
+ "thumb": "/assets/thumbnails/city/gedung_dewan.png",
+ "blend": "/assets/source-blender/city/gedung_dewan.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2004
+  },
+  {
+   "level": 1,
+   "tris": 901
+  },
+  {
+   "level": 2,
+   "tris": 748
+  }
+ ],
+ "version": 1
+}

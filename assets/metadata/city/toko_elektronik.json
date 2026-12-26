@@ -1,0 +1,81 @@
+{
+ "id": "toko_elektronik",
+ "name": "Toko Elektronik",
+ "pack": "city",
+ "category": "niaga",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  13.02,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   0.0,
+   -7.8
+  ],
+  "max": [
+   15.8,
+   13.02,
+   7.8
+  ]
+ },
+ "price": 6500000000,
+ "styles": [
+  "minimalis",
+  "industrial"
+ ],
+ "tags": [
+  "tapak:2x1",
+  "toko",
+  "elektronik"
+ ],
+ "materials": [
+  "beton_halus",
+  "ubin_abu_60",
+  "cat_arang",
+  "plastik_hitam",
+  "layar",
+  "kaca_bening",
+  "aluminium",
+  "stainless",
+  "plastik_biru",
+  "cat_putih",
+  "cat_biru_langit",
+  "baja_hitam",
+  "lampu_putih",
+  "plastik_merah",
+  "kain_abu",
+  "baja_putih",
+  "cat_abu",
+  "kayu_putih",
+  "lampu_hangat",
+  "aspal",
+  "daun_hijau",
+  "kulit_pohon",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/toko_elektronik.glb",
+ "thumb": "/assets/thumbnails/city/toko_elektronik.png",
+ "blend": "/assets/source-blender/city/toko_elektronik.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1378
+  },
+  {
+   "level": 1,
+   "tris": 922
+  },
+  {
+   "level": 2,
+   "tris": 608
+  }
+ ],
+ "version": 1
+}

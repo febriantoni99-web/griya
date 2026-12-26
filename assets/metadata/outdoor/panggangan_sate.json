@@ -1,0 +1,108 @@
+{
+ "id": "panggangan_sate",
+ "name": "Panggangan Sate Arang",
+ "pack": "outdoor",
+ "category": "panggangan",
+ "placement": "ground",
+ "dims": [
+  1.0371,
+  0.8963,
+  0.4239
+ ],
+ "bbox": {
+  "min": [
+   -0.5181,
+   -0.0015,
+   -0.181
+  ],
+  "max": [
+   0.519,
+   0.8948,
+   0.2429
+  ]
+ },
+ "price": 385000,
+ "styles": [
+  "kampung",
+  "industrial"
+ ],
+ "tags": [
+  "memasak",
+  "taman"
+ ],
+ "materials": [
+  "baja_hitam",
+  "kayu_oak",
+  "plastik_hitam",
+  "kayu_jati",
+  "bunga_merah",
+  "karet_hitam",
+  "lampu_hangat",
+  "bambu",
+  "kayu_mahoni",
+  "kulit_coklat",
+  "rotan",
+  "keramik_putih"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.45,
+    -0.0
+   ],
+   "size": [
+    1.0,
+    0.9,
+    0.36
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "bakar",
+   "actions": [
+    "cook"
+   ],
+   "pos": [
+    0,
+    0,
+    0.52
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.55
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "hiburan": 5,
+  "lapar": 4
+ },
+ "clearance": {
+  "front": 0.6
+ },
+ "glb": "/assets/game-glb/outdoor/panggangan_sate.glb",
+ "thumb": "/assets/thumbnails/outdoor/panggangan_sate.png",
+ "blend": "/assets/source-blender/outdoor/panggangan_sate.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 6296
+  },
+  {
+   "level": 1,
+   "tris": 2754
+  },
+  {
+   "level": 2,
+   "tris": 1584
+  }
+ ],
+ "version": 1
+}

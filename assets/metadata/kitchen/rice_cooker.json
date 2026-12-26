@@ -1,0 +1,100 @@
+{
+ "id": "rice_cooker",
+ "name": "Rice Cooker",
+ "pack": "kitchen",
+ "category": "alat_masak",
+ "placement": "surface",
+ "dims": [
+  0.306,
+  0.2506,
+  0.291
+ ],
+ "bbox": {
+  "min": [
+   -0.153,
+   0.0,
+   -0.144
+  ],
+  "max": [
+   0.153,
+   0.2506,
+   0.147
+  ]
+ },
+ "price": 385000,
+ "styles": [
+  "kampung",
+  "minimalis"
+ ],
+ "tags": [
+  "dapur",
+  "elektronik",
+  "memasak"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "plastik_putih",
+  "krom",
+  "aluminium",
+  "bunga_putih",
+  "plastik_merah",
+  "lampu_hangat",
+  "plastik_hijau"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.12,
+    -0.0
+   ],
+   "size": [
+    0.27,
+    0.24,
+    0.27
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [
+  {
+   "node": "MOVE_tutup",
+   "type": "hinge",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    1.3963
+   ]
+  }
+ ],
+ "utilities": {
+  "watts": 350
+ },
+ "effects": {
+  "lapar": 4,
+  "comfort": 1
+ },
+ "glb": "/assets/game-glb/kitchen/rice_cooker.glb",
+ "thumb": "/assets/thumbnails/kitchen/rice_cooker.png",
+ "blend": "/assets/source-blender/kitchen/rice_cooker.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2570
+  },
+  {
+   "level": 1,
+   "tris": 790
+  },
+  {
+   "level": 2,
+   "tris": 326
+  }
+ ],
+ "version": 1
+}

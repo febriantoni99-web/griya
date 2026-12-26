@@ -1,0 +1,74 @@
+{
+ "id": "menara_pilin_48",
+ "name": "Menara Pilin Empat Puluh Delapan",
+ "pack": "city",
+ "category": "kantor",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  188.2069,
+  31.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   -0.2569,
+   -15.8
+  ],
+  "max": [
+   15.8,
+   187.95,
+   15.8
+  ]
+ },
+ "price": 1450000000000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "kantor",
+  "menara",
+  "pencakar langit",
+  "ikon"
+ ],
+ "materials": [
+  "beton_halus",
+  "ubin_putih_60",
+  "kain_biru",
+  "kaca_bening",
+  "cat_putih",
+  "daun_hijau",
+  "daun_muda",
+  "rumput",
+  "cat_abu",
+  "plastik_hitam",
+  "kuningan",
+  "lampu_hangat",
+  "granit_abu",
+  "kulit_pohon",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/menara_pilin_48.glb",
+ "thumb": "/assets/thumbnails/city/menara_pilin_48.png",
+ "blend": "/assets/source-blender/city/menara_pilin_48.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2204
+  },
+  {
+   "level": 1,
+   "tris": 1640
+  },
+  {
+   "level": 2,
+   "tris": 920
+  }
+ ],
+ "version": 1
+}

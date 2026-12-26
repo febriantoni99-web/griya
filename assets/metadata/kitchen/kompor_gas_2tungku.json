@@ -1,0 +1,115 @@
+{
+ "id": "kompor_gas_2tungku",
+ "name": "Kompor Gas 2 Tungku",
+ "pack": "kitchen",
+ "category": "kompor",
+ "placement": "surface",
+ "dims": [
+  0.72,
+  0.1415,
+  0.4124
+ ],
+ "bbox": {
+  "min": [
+   -0.36,
+   0.0,
+   -0.2115
+  ],
+  "max": [
+   0.36,
+   0.1415,
+   0.2009
+  ]
+ },
+ "price": 385000,
+ "styles": [
+  "kampung",
+  "minimalis"
+ ],
+ "tags": [
+  "dapur",
+  "memasak"
+ ],
+ "materials": [
+  "stainless",
+  "baja_hitam",
+  "karet_hitam",
+  "kuningan",
+  "aluminium",
+  "plastik_hitam",
+  "plastik_merah"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.07,
+    -0.0
+   ],
+   "size": [
+    0.72,
+    0.14,
+    0.4
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "masak",
+   "actions": [
+    "cook"
+   ],
+   "pos": [
+    0,
+    0,
+    0.57
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.57
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "lapar": 8
+ },
+ "glb": "/assets/game-glb/kitchen/kompor_gas_2tungku.glb",
+ "thumb": "/assets/thumbnails/kitchen/kompor_gas_2tungku.png",
+ "blend": "/assets/source-blender/kitchen/kompor_gas_2tungku.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3696
+  },
+  {
+   "level": 1,
+   "tris": 1622
+  },
+  {
+   "level": 2,
+   "tris": 594
+  }
+ ],
+ "version": 1,
+ "surfaces": [
+  [
+   -0.27,
+   -0.125,
+   -0.09,
+   0.055,
+   0.1415
+  ],
+  [
+   0.09,
+   -0.125,
+   0.27,
+   0.055,
+   0.1415
+  ]
+ ]
+}

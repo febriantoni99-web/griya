@@ -1,0 +1,74 @@
+{
+ "id": "bursa_efek",
+ "name": "Bursa Efek",
+ "pack": "city",
+ "category": "kantor",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  70.9,
+  31.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   0.0,
+   -15.8
+  ],
+  "max": [
+   15.8,
+   70.9,
+   15.8
+  ]
+ },
+ "price": 380000000000,
+ "styles": [
+  "klasik",
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "kantor",
+  "keuangan",
+  "investasi"
+ ],
+ "materials": [
+  "beton_halus",
+  "granit_abu",
+  "marmer_putih",
+  "cat_arang",
+  "plastik_hitam",
+  "kaca_bening",
+  "layar",
+  "plastik_hijau",
+  "lampu_putih",
+  "plastik_merah",
+  "kain_biru",
+  "cat_biru_langit",
+  "cat_putih",
+  "baja_putih",
+  "kuningan",
+  "marmer_hitam",
+  "daun_hijau",
+  "kulit_pohon",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/bursa_efek.glb",
+ "thumb": "/assets/thumbnails/city/bursa_efek.png",
+ "blend": "/assets/source-blender/city/bursa_efek.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1301
+  },
+  {
+   "level": 1,
+   "tris": 891
+  }
+ ],
+ "version": 1
+}

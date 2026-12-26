@@ -1,0 +1,117 @@
+{
+ "id": "bangku_makan_120",
+ "name": "Bangku Makan Jati 120 cm",
+ "pack": "kitchen",
+ "category": "bangku_makan",
+ "placement": "floor",
+ "dims": [
+  1.2,
+  0.4508,
+  0.34
+ ],
+ "bbox": {
+  "min": [
+   -0.6,
+   0.0,
+   -0.17
+  ],
+  "max": [
+   0.6,
+   0.4508,
+   0.17
+  ]
+ },
+ "price": 875000,
+ "styles": [
+  "kampung",
+  "tropis"
+ ],
+ "tags": [
+  "makan",
+  "duduk",
+  "jati"
+ ],
+ "materials": [
+  "kayu_jati",
+  "kayu_walnut"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.225,
+    -0.0
+   ],
+   "size": [
+    1.2,
+    0.45,
+    0.34
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "duduk_1",
+   "actions": [
+    "sit",
+    "eat"
+   ],
+   "pos": [
+    -0.3,
+    0.45,
+    -0.0
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    -0.3,
+    0,
+    -0.48
+   ]
+  },
+  {
+   "id": "duduk_2",
+   "actions": [
+    "sit",
+    "eat"
+   ],
+   "pos": [
+    0.3,
+    0.45,
+    -0.0
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    0.3,
+    0,
+    -0.48
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "kenyamanan": 5,
+  "comfort": 1,
+  "beauty": 3
+ },
+ "glb": "/assets/game-glb/kitchen/bangku_makan_120.glb",
+ "thumb": "/assets/thumbnails/kitchen/bangku_makan_120.png",
+ "blend": "/assets/source-blender/kitchen/bangku_makan_120.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1900
+  },
+  {
+   "level": 1,
+   "tris": 836
+  },
+  {
+   "level": 2,
+   "tris": 290
+  }
+ ],
+ "version": 1
+}

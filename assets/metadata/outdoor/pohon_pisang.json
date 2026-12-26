@@ -1,0 +1,116 @@
+{
+ "id": "pohon_pisang",
+ "name": "Rumpun Pohon Pisang",
+ "pack": "outdoor",
+ "category": "pohon",
+ "placement": "ground",
+ "dims": [
+  3.1268,
+  3.2926,
+  3.2633
+ ],
+ "bbox": {
+  "min": [
+   -1.388,
+   -0.0129,
+   -1.602
+  ],
+  "max": [
+   1.7388,
+   3.2797,
+   1.6613
+  ]
+ },
+ "price": 325000,
+ "styles": [
+  "tropis",
+  "kampung"
+ ],
+ "tags": [
+  "tanaman",
+  "buah"
+ ],
+ "materials": [
+  "daun_muda",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua",
+  "bunga_kuning",
+  "bunga_merah"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.95,
+    -0.0
+   ],
+   "size": [
+    0.32,
+    1.9,
+    0.32
+   ]
+  },
+  {
+   "center": [
+    0.57,
+    0.6,
+    -0.34
+   ],
+   "size": [
+    0.2,
+    1.2,
+    0.2
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "rawat",
+   "actions": [
+    "garden"
+   ],
+   "pos": [
+    0,
+    0,
+    0.75
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.75
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "beauty": 6
+ },
+ "glb": "/assets/game-glb/outdoor/pohon_pisang.glb",
+ "thumb": "/assets/thumbnails/outdoor/pohon_pisang.png",
+ "blend": "/assets/source-blender/outdoor/pohon_pisang.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 6467
+  },
+  {
+   "level": 1,
+   "tris": 2902
+  },
+  {
+   "level": 2,
+   "tris": 1534
+  }
+ ],
+ "version": 1,
+ "previews": [
+  "/assets/previews/outdoor/pohon_pisang_depan.png",
+  "/assets/previews/outdoor/pohon_pisang_samping.png",
+  "/assets/previews/outdoor/pohon_pisang_belakang.png",
+  "/assets/previews/outdoor/pohon_pisang_atas.png"
+ ]
+}

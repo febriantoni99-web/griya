@@ -1,0 +1,74 @@
+{
+ "id": "lapangan_bola",
+ "name": "Lapangan Sepak Bola",
+ "pack": "city",
+ "category": "taman",
+ "placement": "ground",
+ "dims": [
+  47.5,
+  14.05,
+  31.5
+ ],
+ "bbox": {
+  "min": [
+   -23.75,
+   0.0,
+   -15.75
+  ],
+  "max": [
+   23.75,
+   14.05,
+   15.75
+  ]
+ },
+ "price": 1800000000,
+ "styles": [
+  "kampung",
+  "tropis"
+ ],
+ "tags": [
+  "tapak:3x2",
+  "olahraga",
+  "era:kampung",
+  "era:kota_kecil"
+ ],
+ "materials": [
+  "beton_halus",
+  "rumput",
+  "daun_hijau",
+  "cat_putih",
+  "plastik_merah",
+  "baja_putih",
+  "atap_spandek",
+  "aluminium",
+  "baja_hitam",
+  "lampu_putih",
+  "plastik_hijau",
+  "kayu_jati",
+  "plastik_biru",
+  "kulit_pohon",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/lapangan_bola.glb",
+ "thumb": "/assets/thumbnails/city/lapangan_bola.png",
+ "blend": "/assets/source-blender/city/lapangan_bola.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1414
+  },
+  {
+   "level": 1,
+   "tris": 646
+  },
+  {
+   "level": 2,
+   "tris": 476
+  }
+ ],
+ "version": 1
+}

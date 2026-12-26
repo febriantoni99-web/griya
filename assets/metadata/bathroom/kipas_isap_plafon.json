@@ -1,0 +1,66 @@
+{
+ "id": "kipas_isap_plafon",
+ "name": "Kipas Isap Plafon",
+ "pack": "bathroom",
+ "category": "ventilasi",
+ "placement": "ceiling",
+ "dims": [
+  0.31,
+  0.035,
+  0.31
+ ],
+ "bbox": {
+  "min": [
+   -0.155,
+   -0.035,
+   -0.155
+  ],
+  "max": [
+   0.155,
+   0.0,
+   0.155
+  ]
+ },
+ "price": 295000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "ventilasi",
+  "listrik"
+ ],
+ "materials": [
+  "plastik_putih",
+  "karet_hitam",
+  "plastik_hitam",
+  "plastik_hijau"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "utilities": {
+  "watts": 22
+ },
+ "effects": {
+  "comfort": 2
+ },
+ "glb": "/assets/game-glb/bathroom/kipas_isap_plafon.glb",
+ "thumb": "/assets/thumbnails/bathroom/kipas_isap_plafon.png",
+ "blend": "/assets/source-blender/bathroom/kipas_isap_plafon.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1852
+  },
+  {
+   "level": 1,
+   "tris": 818
+  },
+  {
+   "level": 2,
+   "tris": 432
+  }
+ ],
+ "version": 1
+}

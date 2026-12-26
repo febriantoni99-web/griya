@@ -1,0 +1,84 @@
+{
+ "id": "jendela_teralis_tempa",
+ "name": "Jendela Teralis Tempa",
+ "pack": "architecture",
+ "category": "jendela",
+ "placement": "opening",
+ "dims": [
+  1.2,
+  1.2,
+  0.205
+ ],
+ "bbox": {
+  "min": [
+   -0.6,
+   0.0,
+   -0.085
+  ],
+  "max": [
+   0.6,
+   1.2,
+   0.12
+  ]
+ },
+ "price": 2300000,
+ "styles": [
+  "klasik",
+  "tropis",
+  "kampung"
+ ],
+ "tags": [
+  "jendela",
+  "teralis",
+  "keamanan"
+ ],
+ "materials": [
+  "kayu_jati",
+  "kaca_bening",
+  "baja_hitam"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.6,
+    0.0175
+   ],
+   "size": [
+    1.2,
+    1.2,
+    0.205
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 4
+ },
+ "glb": "/assets/game-glb/architecture/jendela_teralis_tempa.glb",
+ "thumb": "/assets/thumbnails/architecture/jendela_teralis_tempa.png",
+ "blend": "/assets/source-blender/architecture/jendela_teralis_tempa.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3694
+  },
+  {
+   "level": 1,
+   "tris": 1626
+  },
+  {
+   "level": 2,
+   "tris": 772
+  }
+ ],
+ "version": 1,
+ "opening": {
+  "width": 1.2,
+  "height": 1.2,
+  "sill": 0.9,
+  "depth": 0.15
+ }
+}

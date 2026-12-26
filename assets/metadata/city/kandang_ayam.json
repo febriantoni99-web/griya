@@ -1,0 +1,70 @@
+{
+ "id": "kandang_ayam",
+ "name": "Kandang Ayam",
+ "pack": "city",
+ "category": "tani",
+ "placement": "ground",
+ "dims": [
+  15.5068,
+  7.3016,
+  15.5
+ ],
+ "bbox": {
+  "min": [
+   -7.75,
+   0.0,
+   -7.75
+  ],
+  "max": [
+   7.7568,
+   7.3016,
+   7.75
+  ]
+ },
+ "price": 240000000,
+ "styles": [
+  "kampung",
+  "industrial"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "era:kampung"
+ ],
+ "materials": [
+  "rumput",
+  "tanah",
+  "kayu_jati",
+  "bambu",
+  "kayu_pinus",
+  "plastik_hitam",
+  "atap_spandek",
+  "baja_putih",
+  "baja_hitam",
+  "aluminium",
+  "kulit_pohon",
+  "daun_tua",
+  "daun_hijau"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/kandang_ayam.glb",
+ "thumb": "/assets/thumbnails/city/kandang_ayam.png",
+ "blend": "/assets/source-blender/city/kandang_ayam.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1732
+  },
+  {
+   "level": 1,
+   "tris": 1177
+  },
+  {
+   "level": 2,
+   "tris": 483
+  }
+ ],
+ "version": 1
+}

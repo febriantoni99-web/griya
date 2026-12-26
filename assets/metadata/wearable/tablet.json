@@ -1,0 +1,53 @@
+{
+ "id": "tablet",
+ "name": "Tablet",
+ "pack": "wearable",
+ "category": "tangan",
+ "placement": "ground",
+ "dims": [
+  0.0138,
+  0.26,
+  0.184
+ ],
+ "bbox": {
+  "min": [
+   0.0027,
+   -0.018,
+   -0.092
+  ],
+  "max": [
+   0.0165,
+   0.242,
+   0.092
+  ]
+ },
+ "price": 3900000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "layar",
+  "plastik_biru",
+  "plastik_hijau",
+  "bunga_kuning",
+  "plastik_merah",
+  "krom",
+  "karet_hitam"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/tablet.glb",
+ "thumb": "/assets/thumbnails/wearable/tablet.png",
+ "blend": "/assets/source-blender/wearable/tablet.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 240
+  }
+ ],
+ "version": 1
+}

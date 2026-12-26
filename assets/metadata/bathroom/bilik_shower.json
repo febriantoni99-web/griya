@@ -1,0 +1,158 @@
+{
+ "id": "bilik_shower",
+ "name": "Bilik Shower Kaca 90",
+ "pack": "bathroom",
+ "category": "shower",
+ "placement": "floor",
+ "dims": [
+  0.92,
+  2.02,
+  0.9561
+ ],
+ "bbox": {
+  "min": [
+   -0.46,
+   0.0,
+   -0.46
+  ],
+  "max": [
+   0.46,
+   2.02,
+   0.4961
+  ]
+ },
+ "price": 5900000,
+ "styles": [
+  "minimalis",
+  "industrial"
+ ],
+ "tags": [
+  "mandi",
+  "kaca"
+ ],
+ "materials": [
+  "keramik_putih",
+  "krom",
+  "aluminium",
+  "kaca_bening",
+  "stainless",
+  "karet_hitam",
+  "plastik_putih"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    1.01,
+    -0.0
+   ],
+   "size": [
+    0.92,
+    2.02,
+    0.92
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "buang",
+   "type": "drain",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "air",
+   "type": "water",
+   "pos": [
+    -0.08,
+    0.9,
+    -0.46
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "mandi",
+   "actions": [
+    "shower"
+   ],
+   "pos": [
+    -0.08,
+    0.05,
+    -0.12
+   ],
+   "facing": 0.0,
+   "pose": "stand",
+   "approach": [
+    -0.12,
+    0,
+    0.74
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_pintu",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.6581
+   ]
+  }
+ ],
+ "utilities": {
+  "water": true,
+  "drain": true
+ },
+ "effects": {
+  "kebersihan": 74,
+  "kenyamanan": 10,
+  "comfort": 7,
+  "beauty": 6
+ },
+ "clearance": {
+  "front": 0.7
+ },
+ "glb": "/assets/game-glb/bathroom/bilik_shower.glb",
+ "thumb": "/assets/thumbnails/bathroom/bilik_shower.png",
+ "blend": "/assets/source-blender/bathroom/bilik_shower.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 5006
+  },
+  {
+   "level": 1,
+   "tris": 1976
+  },
+  {
+   "level": 2,
+   "tris": 999
+  }
+ ],
+ "version": 1,
+ "previews": [
+  "/assets/previews/bathroom/bilik_shower_depan.png",
+  "/assets/previews/bathroom/bilik_shower_samping.png",
+  "/assets/previews/bathroom/bilik_shower_belakang.png",
+  "/assets/previews/bathroom/bilik_shower_atas.png"
+ ]
+}

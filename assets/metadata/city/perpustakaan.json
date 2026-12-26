@@ -1,0 +1,75 @@
+{
+ "id": "perpustakaan",
+ "name": "Perpustakaan",
+ "pack": "city",
+ "category": "layanan",
+ "placement": "ground",
+ "dims": [
+  31.5,
+  18.5073,
+  15.5
+ ],
+ "bbox": {
+  "min": [
+   -15.75,
+   0.0,
+   -7.75
+  ],
+  "max": [
+   15.75,
+   18.5073,
+   7.75
+  ]
+ },
+ "price": 9600000000,
+ "styles": [
+  "minimalis",
+  "tropis"
+ ],
+ "tags": [
+  "tapak:2x1",
+  "pendidikan",
+  "era:kota"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "rumput",
+  "cat_terakota",
+  "cat_putih",
+  "baja_hitam",
+  "kaca_bening",
+  "cat_krem",
+  "kuningan",
+  "cat_hijau_sage",
+  "cat_biru_langit",
+  "plastik_merah",
+  "kayu_putih",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua",
+  "kayu_jati"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/perpustakaan.glb",
+ "thumb": "/assets/thumbnails/city/perpustakaan.png",
+ "blend": "/assets/source-blender/city/perpustakaan.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2422
+  },
+  {
+   "level": 1,
+   "tris": 1083
+  },
+  {
+   "level": 2,
+   "tris": 512
+  }
+ ],
+ "version": 1
+}

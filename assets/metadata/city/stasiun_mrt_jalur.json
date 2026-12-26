@@ -1,0 +1,67 @@
+{
+ "id": "stasiun_mrt_jalur",
+ "name": "Stasiun MRT Berjalur",
+ "pack": "city",
+ "category": "transportasi",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  14.35,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   -0.15,
+   -7.8
+  ],
+  "max": [
+   15.8,
+   14.2,
+   7.8
+  ]
+ },
+ "price": 160000000000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:2x1",
+  "kereta",
+  "mrt",
+  "layang",
+  "jalur"
+ ],
+ "materials": [
+  "beton_halus",
+  "ubin_abu_60",
+  "ubin_putih_60",
+  "bunga_kuning",
+  "cat_putih",
+  "kayu_oak",
+  "plastik_biru",
+  "kain_biru",
+  "kaca_bening",
+  "cat_arang",
+  "aluminium",
+  "daun_hijau"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/stasiun_mrt_jalur.glb",
+ "thumb": "/assets/thumbnails/city/stasiun_mrt_jalur.png",
+ "blend": "/assets/source-blender/city/stasiun_mrt_jalur.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1363
+  },
+  {
+   "level": 1,
+   "tris": 582
+  }
+ ],
+ "version": 1
+}

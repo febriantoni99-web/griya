@@ -1,0 +1,162 @@
+{
+ "id": "pintu_krepyak_ganda",
+ "name": "Pintu Krepyak Ganda Kolonial",
+ "pack": "architecture",
+ "category": "pintu",
+ "placement": "opening",
+ "dims": [
+  1.2,
+  2.2,
+  0.2255
+ ],
+ "bbox": {
+  "min": [
+   -0.6,
+   0.0,
+   -0.085
+  ],
+  "max": [
+   0.6,
+   2.2,
+   0.1405
+  ]
+ },
+ "price": 4600000,
+ "styles": [
+  "klasik",
+  "tropis",
+  "kampung"
+ ],
+ "tags": [
+  "pintu",
+  "krepyak",
+  "teras"
+ ],
+ "materials": [
+  "kayu_putih",
+  "teraso",
+  "baja_hitam",
+  "stainless"
+ ],
+ "colliders": [
+  {
+   "center": [
+    -0.5725,
+    1.1,
+    0
+   ],
+   "size": [
+    0.055,
+    2.2,
+    0.17
+   ]
+  },
+  {
+   "center": [
+    0.5725,
+    1.1,
+    0
+   ],
+   "size": [
+    0.055,
+    2.2,
+    0.17
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "lewat",
+   "actions": [
+    "open_door"
+   ],
+   "pos": [
+    0,
+    0,
+    0.6
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.6
+   ]
+  },
+  {
+   "id": "lewat_dalam",
+   "actions": [
+    "open_door"
+   ],
+   "pos": [
+    0,
+    0,
+    -0.6
+   ],
+   "facing": 0.0,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    -0.6
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_daun_kiri",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.6581
+   ]
+  },
+  {
+   "node": "MOVE_daun_kanan",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.6581
+   ]
+  }
+ ],
+ "effects": {
+  "beauty": 5,
+  "comfort": 2
+ },
+ "glb": "/assets/game-glb/architecture/pintu_krepyak_ganda.glb",
+ "thumb": "/assets/thumbnails/architecture/pintu_krepyak_ganda.png",
+ "blend": "/assets/source-blender/architecture/pintu_krepyak_ganda.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 7964
+  },
+  {
+   "level": 1,
+   "tris": 890
+  },
+  {
+   "level": 2,
+   "tris": 334
+  }
+ ],
+ "version": 1,
+ "opening": {
+  "width": 1.2,
+  "height": 2.2,
+  "sill": 0,
+  "depth": 0.15
+ }
+}

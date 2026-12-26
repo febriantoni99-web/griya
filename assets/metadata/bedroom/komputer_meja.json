@@ -1,0 +1,78 @@
+{
+ "id": "komputer_meja",
+ "name": "Komputer Meja Lengkap",
+ "pack": "bedroom",
+ "category": "elektronik",
+ "placement": "surface",
+ "dims": [
+  0.7825,
+  0.46,
+  0.41
+ ],
+ "bbox": {
+  "min": [
+   -0.37,
+   0.0,
+   -0.205
+  ],
+  "max": [
+   0.4125,
+   0.46,
+   0.205
+  ]
+ },
+ "price": 6850000,
+ "styles": [
+  "minimalis",
+  "industrial"
+ ],
+ "tags": [
+  "kerja",
+  "game",
+  "listrik"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "layar",
+  "kertas",
+  "plastik_biru",
+  "daun_muda",
+  "kain_terakota",
+  "baja_hitam",
+  "aluminium",
+  "plastik_putih",
+  "bunga_merah",
+  "karet_hitam",
+  "lampu_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "utilities": {
+  "watts": 280
+ },
+ "effects": {
+  "hiburan": 22,
+  "comfort": 2,
+  "beauty": 2
+ },
+ "glb": "/assets/game-glb/bedroom/komputer_meja.glb",
+ "thumb": "/assets/thumbnails/bedroom/komputer_meja.png",
+ "blend": "/assets/source-blender/bedroom/komputer_meja.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 5192
+  },
+  {
+   "level": 1,
+   "tris": 2226
+  },
+  {
+   "level": 2,
+   "tris": 1152
+  }
+ ],
+ "version": 1
+}

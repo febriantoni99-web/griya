@@ -1,0 +1,110 @@
+{
+ "id": "cermin_dinding",
+ "name": "Cermin Dinding Bingkai Jati",
+ "pack": "bathroom",
+ "category": "cermin",
+ "placement": "wall",
+ "dims": [
+  0.65,
+  1.077,
+  0.115
+ ],
+ "bbox": {
+  "min": [
+   -0.325,
+   0.0,
+   -0.0
+  ],
+  "max": [
+   0.325,
+   1.077,
+   0.115
+  ]
+ },
+ "price": 650000,
+ "styles": [
+  "tropis",
+  "klasik"
+ ],
+ "tags": [
+  "rias",
+  "jati",
+  "pasang:1.0"
+ ],
+ "materials": [
+  "kayu_jati",
+  "kayu_walnut",
+  "cermin",
+  "kuningan"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.51,
+    0.0575
+   ],
+   "size": [
+    0.65,
+    1.02,
+    0.115
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "bercermin",
+   "actions": [
+    "mirror"
+   ],
+   "pos": [
+    0.0,
+    -1.0,
+    0.7
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0.0,
+    -1.0,
+    0.7
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "comfort": 1,
+  "beauty": 6
+ },
+ "clearance": {
+  "front": 0.5
+ },
+ "glb": "/assets/game-glb/bathroom/cermin_dinding.glb",
+ "thumb": "/assets/thumbnails/bathroom/cermin_dinding.png",
+ "blend": "/assets/source-blender/bathroom/cermin_dinding.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1417
+  },
+  {
+   "level": 1,
+   "tris": 627
+  },
+  {
+   "level": 2,
+   "tris": 239
+  }
+ ],
+ "version": 1,
+ "surfaces": [
+  [
+   -0.31,
+   0.035,
+   0.31,
+   0.11,
+   0.089
+  ]
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "id": "shower_set",
+ "name": "Set Shower Tiang Krom",
+ "pack": "bathroom",
+ "category": "shower",
+ "placement": "wall",
+ "dims": [
+  0.7195,
+  1.4008,
+  0.512
+ ],
+ "bbox": {
+  "min": [
+   -0.316,
+   0.0138,
+   -0.0
+  ],
+  "max": [
+   0.4035,
+   1.4146,
+   0.512
+  ]
+ },
+ "price": 1450000,
+ "styles": [
+  "minimalis",
+  "industrial"
+ ],
+ "tags": [
+  "mandi",
+  "pasang:0.65"
+ ],
+ "materials": [
+  "krom",
+  "plastik_merah",
+  "plastik_biru",
+  "plastik_putih",
+  "karet_hitam",
+  "stainless",
+  "kertas",
+  "plastik_hijau",
+  "plastik_hitam",
+  "bunga_kuning"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.5,
+    0.06
+   ],
+   "size": [
+    0.3,
+    1.0,
+    0.12
+   ]
+  },
+  {
+   "center": [
+    0.275,
+    0.67,
+    0.07
+   ],
+   "size": [
+    0.26,
+    0.22,
+    0.14
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "air",
+   "type": "water",
+   "pos": [
+    0,
+    0.4,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "buang",
+   "type": "drain",
+   "pos": [
+    0,
+    -0.65,
+    0.4
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "mandi",
+   "actions": [
+    "shower"
+   ],
+   "pos": [
+    0.0,
+    -0.65,
+    0.42
+   ],
+   "facing": 0.0,
+   "pose": "stand",
+   "approach": [
+    0.0,
+    -0.65,
+    0.42
+   ]
+  }
+ ],
+ "movingParts": [],
+ "utilities": {
+  "water": true,
+  "drain": true
+ },
+ "effects": {
+  "kebersihan": 70,
+  "kenyamanan": 8,
+  "comfort": 5,
+  "beauty": 4
+ },
+ "clearance": {
+  "front": 0.8
+ },
+ "glb": "/assets/game-glb/bathroom/shower_set.glb",
+ "thumb": "/assets/thumbnails/bathroom/shower_set.png",
+ "blend": "/assets/source-blender/bathroom/shower_set.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 7486
+  },
+  {
+   "level": 1,
+   "tris": 3281
+  },
+  {
+   "level": 2,
+   "tris": 1205
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,91 @@
+{
+ "id": "tempat_sampah_roda",
+ "name": "Tempat Sampah Beroda 120 L",
+ "pack": "outdoor",
+ "category": "tempat_sampah",
+ "placement": "ground",
+ "dims": [
+  0.52,
+  0.925,
+  0.615
+ ],
+ "bbox": {
+  "min": [
+   -0.26,
+   0.0,
+   -0.325
+  ],
+  "max": [
+   0.26,
+   0.925,
+   0.29
+  ]
+ },
+ "price": 465000,
+ "styles": [
+  "minimalis",
+  "industrial"
+ ],
+ "tags": [
+  "kebersihan"
+ ],
+ "materials": [
+  "plastik_hijau",
+  "plastik_putih",
+  "daun_hijau",
+  "karet_hitam",
+  "stainless"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.45,
+    -0.0
+   ],
+   "size": [
+    0.5,
+    0.9,
+    0.58
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [
+  {
+   "node": "MOVE_tutup",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.8326
+   ]
+  }
+ ],
+ "effects": {
+  "kebersihan": 3
+ },
+ "glb": "/assets/game-glb/outdoor/tempat_sampah_roda.glb",
+ "thumb": "/assets/thumbnails/outdoor/tempat_sampah_roda.png",
+ "blend": "/assets/source-blender/outdoor/tempat_sampah_roda.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3036
+  },
+  {
+   "level": 1,
+   "tris": 1014
+  },
+  {
+   "level": 2,
+   "tris": 376
+  }
+ ],
+ "version": 1
+}

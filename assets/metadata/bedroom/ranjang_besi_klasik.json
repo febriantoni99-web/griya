@@ -1,0 +1,144 @@
+{
+ "id": "ranjang_besi_klasik",
+ "name": "Ranjang Besi Tempa Klasik",
+ "pack": "bedroom",
+ "category": "ranjang",
+ "placement": "floor",
+ "dims": [
+  1.7847,
+  1.384,
+  2.124
+ ],
+ "bbox": {
+  "min": [
+   -0.8925,
+   0.0,
+   -1.062
+  ],
+  "max": [
+   0.8922,
+   1.384,
+   1.062
+  ]
+ },
+ "price": 4350000,
+ "styles": [
+  "klasik",
+  "industrial"
+ ],
+ "tags": [
+  "tidur",
+  "besi",
+  "queen"
+ ],
+ "materials": [
+  "baja_hitam",
+  "kuningan",
+  "kayu_pinus",
+  "kain_krem",
+  "kain_putih",
+  "kain_batik"
+ ],
+ "colliders": [
+  {
+   "center": [
+    -0.0001,
+    0.692,
+    -0.0
+   ],
+   "size": [
+    1.7847,
+    1.384,
+    2.124
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "kepala",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -1.05
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "tidur_kiri",
+   "actions": [
+    "sleep",
+    "nap",
+    "relax"
+   ],
+   "pos": [
+    -0.4,
+    0.535,
+    -0.05
+   ],
+   "facing": 0.0,
+   "pose": "lie",
+   "approach": [
+    -1.16,
+    0,
+    -0.05
+   ]
+  },
+  {
+   "id": "tidur_kanan",
+   "actions": [
+    "sleep",
+    "nap",
+    "relax"
+   ],
+   "pos": [
+    0.4,
+    0.535,
+    -0.05
+   ],
+   "facing": 0.0,
+   "pose": "lie",
+   "approach": [
+    1.16,
+    0,
+    -0.05
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "energi": 56,
+  "kenyamanan": 20,
+  "comfort": 7,
+  "beauty": 8
+ },
+ "clearance": {
+  "front": 0.6,
+  "left": 0.6,
+  "right": 0.6
+ },
+ "glb": "/assets/game-glb/bedroom/ranjang_besi_klasik.glb",
+ "thumb": "/assets/thumbnails/bedroom/ranjang_besi_klasik.png",
+ "blend": "/assets/source-blender/bedroom/ranjang_besi_klasik.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 11776
+  },
+  {
+   "level": 1,
+   "tris": 5273
+  },
+  {
+   "level": 2,
+   "tris": 1947
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,118 @@
+{
+ "id": "keranjang_cucian",
+ "name": "Keranjang Cucian Rotan Bertutup",
+ "pack": "bathroom",
+ "category": "keranjang",
+ "placement": "floor",
+ "dims": [
+  0.4962,
+  0.5536,
+  0.3616
+ ],
+ "bbox": {
+  "min": [
+   -0.2481,
+   0.0,
+   -0.1808
+  ],
+  "max": [
+   0.2481,
+   0.5536,
+   0.1808
+  ]
+ },
+ "price": 275000,
+ "styles": [
+  "tropis",
+  "kampung",
+  "scandinavian"
+ ],
+ "tags": [
+  "cucian",
+  "rotan",
+  "simpan"
+ ],
+ "materials": [
+  "rotan",
+  "kayu_jati",
+  "kulit_coklat",
+  "kain_biru",
+  "kain_putih",
+  "kain_terakota"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.265,
+    -0.0
+   ],
+   "size": [
+    0.45,
+    0.53,
+    0.35
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "cucian",
+   "actions": [
+    "laundry"
+   ],
+   "pos": [
+    0,
+    0,
+    0.48
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.5
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_tutup",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.3963
+   ]
+  }
+ ],
+ "effects": {
+  "comfort": 1,
+  "beauty": 3
+ },
+ "clearance": {
+  "front": 0.3
+ },
+ "glb": "/assets/game-glb/bathroom/keranjang_cucian.glb",
+ "thumb": "/assets/thumbnails/bathroom/keranjang_cucian.png",
+ "blend": "/assets/source-blender/bathroom/keranjang_cucian.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4896
+  },
+  {
+   "level": 1,
+   "tris": 1808
+  },
+  {
+   "level": 2,
+   "tris": 660
+  }
+ ],
+ "version": 1
+}

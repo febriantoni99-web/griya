@@ -1,0 +1,79 @@
+{
+ "id": "kantor_12lt",
+ "name": "Kantor Dua Belas Lantai",
+ "pack": "city",
+ "category": "kantor",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  49.28,
+  31.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   0.0,
+   -15.8
+  ],
+  "max": [
+   15.8,
+   49.28,
+   15.8
+  ]
+ },
+ "price": 175000000000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "kantor",
+  "gedung"
+ ],
+ "materials": [
+  "beton_halus",
+  "ubin_abu_60",
+  "batu_alam",
+  "plastik_hitam",
+  "kaca_bening",
+  "rumput",
+  "kain_biru",
+  "cat_krem",
+  "cat_abu",
+  "cat_putih",
+  "dek_kayu",
+  "daun_hijau",
+  "daun_muda",
+  "daun_tua",
+  "cat_arang",
+  "kayu_putih",
+  "baja_hitam",
+  "baja_putih",
+  "lampu_hangat",
+  "aspal",
+  "air",
+  "kulit_pohon"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/kantor_12lt.glb",
+ "thumb": "/assets/thumbnails/city/kantor_12lt.png",
+ "blend": "/assets/source-blender/city/kantor_12lt.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2266
+  },
+  {
+   "level": 1,
+   "tris": 1585
+  },
+  {
+   "level": 2,
+   "tris": 858
+  }
+ ],
+ "version": 1
+}

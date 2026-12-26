@@ -1,0 +1,68 @@
+{
+ "id": "tanaman_gantung",
+ "name": "Tanaman Sirih Gading Gantung",
+ "pack": "outdoor",
+ "category": "tanaman_pot",
+ "placement": "ceiling",
+ "dims": [
+  0.433,
+  1.3884,
+  0.4468
+ ],
+ "bbox": {
+  "min": [
+   -0.2214,
+   -1.3884,
+   -0.2178
+  ],
+  "max": [
+   0.2116,
+   0.0,
+   0.229
+  ]
+ },
+ "price": 125000,
+ "styles": [
+  "tropis",
+  "scandinavian"
+ ],
+ "tags": [
+  "tanaman",
+  "pot",
+  "gantung",
+  "indoor"
+ ],
+ "materials": [
+  "kuningan",
+  "kain_krem",
+  "cat_terakota",
+  "tanah",
+  "daun_muda",
+  "daun_hijau"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 5
+ },
+ "glb": "/assets/game-glb/outdoor/tanaman_gantung.glb",
+ "thumb": "/assets/thumbnails/outdoor/tanaman_gantung.png",
+ "blend": "/assets/source-blender/outdoor/tanaman_gantung.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2276
+  },
+  {
+   "level": 1,
+   "tris": 875
+  },
+  {
+   "level": 2,
+   "tris": 587
+  }
+ ],
+ "version": 1
+}

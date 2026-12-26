@@ -1,0 +1,151 @@
+{
+ "id": "ranjang_queen_jati",
+ "name": "Ranjang Queen Jati Kawung",
+ "pack": "bedroom",
+ "category": "ranjang",
+ "placement": "floor",
+ "dims": [
+  1.8152,
+  1.225,
+  2.1992
+ ],
+ "bbox": {
+  "min": [
+   -0.9076,
+   0.0,
+   -1.091
+  ],
+  "max": [
+   0.9076,
+   1.225,
+   1.1082
+  ]
+ },
+ "price": 6850000,
+ "styles": [
+  "tropis",
+  "klasik"
+ ],
+ "tags": [
+  "tidur",
+  "jati",
+  "queen"
+ ],
+ "materials": [
+  "kayu_jati",
+  "kayu_pinus",
+  "kayu_walnut",
+  "kain_krem",
+  "kain_putih",
+  "kain_hijau",
+  "kain_batik"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.6125,
+    0.0086
+   ],
+   "size": [
+    1.8152,
+    1.225,
+    2.1992
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "kepala",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -1.09
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "tidur_kiri",
+   "actions": [
+    "sleep",
+    "nap",
+    "relax"
+   ],
+   "pos": [
+    -0.42,
+    0.535,
+    -0.05
+   ],
+   "facing": 0.0,
+   "pose": "lie",
+   "approach": [
+    -1.18,
+    0,
+    -0.05
+   ]
+  },
+  {
+   "id": "tidur_kanan",
+   "actions": [
+    "sleep",
+    "nap",
+    "relax"
+   ],
+   "pos": [
+    0.42,
+    0.535,
+    -0.05
+   ],
+   "facing": 0.0,
+   "pose": "lie",
+   "approach": [
+    1.18,
+    0,
+    -0.05
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "energi": 60,
+  "kenyamanan": 26,
+  "comfort": 9,
+  "beauty": 7
+ },
+ "clearance": {
+  "front": 0.6,
+  "left": 0.6,
+  "right": 0.6
+ },
+ "glb": "/assets/game-glb/bedroom/ranjang_queen_jati.glb",
+ "thumb": "/assets/thumbnails/bedroom/ranjang_queen_jati.png",
+ "blend": "/assets/source-blender/bedroom/ranjang_queen_jati.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 11904
+  },
+  {
+   "level": 1,
+   "tris": 5307
+  },
+  {
+   "level": 2,
+   "tris": 2066
+  }
+ ],
+ "version": 1,
+ "previews": [
+  "/assets/previews/bedroom/ranjang_queen_jati_depan.png",
+  "/assets/previews/bedroom/ranjang_queen_jati_samping.png",
+  "/assets/previews/bedroom/ranjang_queen_jati_belakang.png",
+  "/assets/previews/bedroom/ranjang_queen_jati_atas.png"
+ ]
+}

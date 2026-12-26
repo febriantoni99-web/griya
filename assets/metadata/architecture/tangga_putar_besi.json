@@ -1,0 +1,105 @@
+{
+ "id": "tangga_putar_besi",
+ "name": "Tangga Putar Pracetak",
+ "pack": "architecture",
+ "category": "tangga",
+ "placement": "floor",
+ "dims": [
+  1.592,
+  4.23,
+  1.6056
+ ],
+ "bbox": {
+  "min": [
+   -0.797,
+   0.0,
+   -0.7956
+  ],
+  "max": [
+   0.795,
+   4.23,
+   0.81
+  ]
+ },
+ "price": 18500000,
+ "styles": [
+  "industrial",
+  "minimalis"
+ ],
+ "tags": [
+  "tangga",
+  "putar",
+  "besi"
+ ],
+ "materials": [
+  "baja_hitam",
+  "kuningan",
+  "kayu_oak",
+  "kayu_jati"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    2.075,
+    -0.0
+   ],
+   "size": [
+    0.34,
+    4.15,
+    0.34
+   ]
+  },
+  {
+   "center": [
+    0.0,
+    2.075,
+    -0.0
+   ],
+   "size": [
+    1.0,
+    4.15,
+    1.0
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "naik",
+   "type": "stair-start",
+   "pos": [
+    0.25,
+    0,
+    0.95
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  }
+ ],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 7
+ },
+ "glb": "/assets/game-glb/architecture/tangga_putar_besi.glb",
+ "thumb": "/assets/thumbnails/architecture/tangga_putar_besi.png",
+ "blend": "/assets/source-blender/architecture/tangga_putar_besi.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 6412
+  },
+  {
+   "level": 1,
+   "tris": 2828
+  },
+  {
+   "level": 2,
+   "tris": 992
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,82 @@
+{
+ "id": "alun_alun",
+ "name": "Alun-alun",
+ "pack": "city",
+ "category": "taman",
+ "placement": "ground",
+ "dims": [
+  31.5,
+  11.7788,
+  31.5
+ ],
+ "bbox": {
+  "min": [
+   -15.75,
+   0.0,
+   -15.75
+  ],
+  "max": [
+   15.75,
+   11.7788,
+   15.75
+  ]
+ },
+ "price": 2600000000,
+ "styles": [
+  "tropis",
+  "klasik"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "hijau",
+  "landmark",
+  "era:kota_kecil"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "rumput",
+  "batu_alam",
+  "tanah",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua",
+  "baja_putih",
+  "plastik_merah",
+  "kayu_pinus",
+  "bunga_kuning",
+  "plastik_biru",
+  "plastik_hijau",
+  "bata_merah",
+  "teraso",
+  "kayu_jati",
+  "genteng_tanah",
+  "kayu_putih",
+  "baja_hitam",
+  "lampu_hangat",
+  "aluminium",
+  "kain_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/alun_alun.glb",
+ "thumb": "/assets/thumbnails/city/alun_alun.png",
+ "blend": "/assets/source-blender/city/alun_alun.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 5009
+  },
+  {
+   "level": 1,
+   "tris": 2242
+  },
+  {
+   "level": 2,
+   "tris": 894
+  }
+ ],
+ "version": 1
+}

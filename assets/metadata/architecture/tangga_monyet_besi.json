@@ -1,0 +1,75 @@
+{
+ "id": "tangga_monyet_besi",
+ "name": "Tangga Monyet Besi Dinding",
+ "pack": "architecture",
+ "category": "tangga",
+ "placement": "wall",
+ "dims": [
+  0.49,
+  3.345,
+  0.224
+ ],
+ "bbox": {
+  "min": [
+   -0.245,
+   0.0,
+   -0.0
+  ],
+  "max": [
+   0.245,
+   3.345,
+   0.224
+  ]
+ },
+ "price": 1450000,
+ "styles": [
+  "industrial",
+  "minimalis"
+ ],
+ "tags": [
+  "tangga",
+  "atap",
+  "servis",
+  "pasang:0"
+ ],
+ "materials": [
+  "baja_hitam",
+  "karet_hitam",
+  "stainless"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    1.6725,
+    0.112
+   ],
+   "size": [
+    0.49,
+    3.345,
+    0.224
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/architecture/tangga_monyet_besi.glb",
+ "thumb": "/assets/thumbnails/architecture/tangga_monyet_besi.png",
+ "blend": "/assets/source-blender/architecture/tangga_monyet_besi.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3440
+  },
+  {
+   "level": 1,
+   "tris": 1504
+  },
+  {
+   "level": 2,
+   "tris": 640
+  }
+ ],
+ "version": 1
+}

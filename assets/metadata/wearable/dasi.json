@@ -1,0 +1,49 @@
+{
+ "id": "dasi",
+ "name": "Dasi",
+ "pack": "wearable",
+ "category": "dada",
+ "placement": "ground",
+ "dims": [
+  0.12,
+  0.426,
+  0.0974
+ ],
+ "bbox": {
+  "min": [
+   -0.06,
+   -0.262,
+   -0.0773
+  ],
+  "max": [
+   0.06,
+   0.164,
+   0.0201
+  ]
+ },
+ "price": 85000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "kain_biru",
+  "plastik_merah",
+  "kuningan",
+  "kain_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/dasi.glb",
+ "thumb": "/assets/thumbnails/wearable/dasi.png",
+ "blend": "/assets/source-blender/wearable/dasi.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 104
+  }
+ ],
+ "version": 1
+}

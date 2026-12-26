@@ -1,0 +1,95 @@
+{
+ "id": "cooker_hood_80",
+ "name": "Penghisap Asap Dapur 80 cm",
+ "pack": "kitchen",
+ "category": "penghisap_asap",
+ "placement": "wall",
+ "dims": [
+  0.8,
+  0.8045,
+  0.4945
+ ],
+ "bbox": {
+  "min": [
+   -0.4,
+   -0.0,
+   -0.0
+  ],
+  "max": [
+   0.4,
+   0.8045,
+   0.4945
+  ]
+ },
+ "price": 2750000,
+ "styles": [
+  "minimalis",
+  "industrial"
+ ],
+ "tags": [
+  "dapur",
+  "elektronik",
+  "pasang:1.55"
+ ],
+ "materials": [
+  "stainless",
+  "baja_hitam",
+  "aluminium",
+  "lampu_hangat",
+  "plastik_merah",
+  "plastik_hitam"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.4022,
+    0.2472
+   ],
+   "size": [
+    0.8,
+    0.8045,
+    0.4945
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "utilities": {
+  "watts": 120
+ },
+ "effects": {
+  "comfort": 2,
+  "beauty": 2
+ },
+ "glb": "/assets/game-glb/kitchen/cooker_hood_80.glb",
+ "thumb": "/assets/thumbnails/kitchen/cooker_hood_80.png",
+ "blend": "/assets/source-blender/kitchen/cooker_hood_80.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1596
+  },
+  {
+   "level": 1,
+   "tris": 704
+  },
+  {
+   "level": 2,
+   "tris": 356
+  }
+ ],
+ "version": 1,
+ "light": {
+  "type": "spot",
+  "color": "#ffe2b0",
+  "lumens": 350,
+  "pos": [
+   0,
+   0,
+   0.38
+  ],
+  "range": 2.5
+ }
+}

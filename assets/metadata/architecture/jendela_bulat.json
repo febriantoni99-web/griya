@@ -1,0 +1,83 @@
+{
+ "id": "jendela_bulat",
+ "name": "Jendela Bulat",
+ "pack": "architecture",
+ "category": "jendela",
+ "placement": "opening",
+ "dims": [
+  0.8,
+  0.8,
+  0.17
+ ],
+ "bbox": {
+  "min": [
+   -0.4,
+   -0.0,
+   -0.085
+  ],
+  "max": [
+   0.4,
+   0.8,
+   0.085
+  ]
+ },
+ "price": 1600000,
+ "styles": [
+  "minimalis",
+  "klasik"
+ ],
+ "tags": [
+  "jendela",
+  "bulat",
+  "aksen"
+ ],
+ "materials": [
+  "cat_putih",
+  "kayu_jati",
+  "kaca_bening"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.4,
+    -0.0
+   ],
+   "size": [
+    0.8,
+    0.8,
+    0.17
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 5
+ },
+ "glb": "/assets/game-glb/architecture/jendela_bulat.glb",
+ "thumb": "/assets/thumbnails/architecture/jendela_bulat.png",
+ "blend": "/assets/source-blender/architecture/jendela_bulat.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1420
+  },
+  {
+   "level": 1,
+   "tris": 630
+  },
+  {
+   "level": 2,
+   "tris": 240
+  }
+ ],
+ "version": 1,
+ "opening": {
+  "width": 0.8,
+  "height": 0.8,
+  "sill": 1.2,
+  "depth": 0.15
+ }
+}

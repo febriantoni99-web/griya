@@ -1,0 +1,146 @@
+{
+ "id": "wastafel_dinding",
+ "name": "Wastafel Dinding Keramik",
+ "pack": "bathroom",
+ "category": "wastafel",
+ "placement": "wall",
+ "dims": [
+  0.524,
+  0.5737,
+  0.444
+ ],
+ "bbox": {
+  "min": [
+   -0.262,
+   0.0,
+   -0.0
+  ],
+  "max": [
+   0.262,
+   0.5737,
+   0.444
+  ]
+ },
+ "price": 980000,
+ "styles": [
+  "minimalis",
+  "scandinavian"
+ ],
+ "tags": [
+  "cuci tangan",
+  "sanitasi",
+  "pasang:0.42"
+ ],
+ "materials": [
+  "keramik_putih",
+  "krom",
+  "stainless",
+  "plastik_hijau",
+  "kertas",
+  "plastik_putih"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.2,
+    0.22
+   ],
+   "size": [
+    0.52,
+    0.4,
+    0.44
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "air",
+   "type": "water",
+   "pos": [
+    0.12,
+    0.1,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "buang",
+   "type": "drain",
+   "pos": [
+    0,
+    0.085,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "cuci",
+   "actions": [
+    "wash_hands"
+   ],
+   "pos": [
+    0.0,
+    -0.42,
+    0.68
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0.0,
+    -0.42,
+    0.68
+   ]
+  }
+ ],
+ "movingParts": [],
+ "utilities": {
+  "water": true,
+  "drain": true
+ },
+ "effects": {
+  "kebersihan": 10,
+  "comfort": 2,
+  "beauty": 3
+ },
+ "clearance": {
+  "front": 0.55
+ },
+ "glb": "/assets/game-glb/bathroom/wastafel_dinding.glb",
+ "thumb": "/assets/thumbnails/bathroom/wastafel_dinding.png",
+ "blend": "/assets/source-blender/bathroom/wastafel_dinding.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4548
+  },
+  {
+   "level": 1,
+   "tris": 2028
+  },
+  {
+   "level": 2,
+   "tris": 700
+  }
+ ],
+ "version": 1,
+ "surfaces": [
+  [
+   -0.24,
+   0.01,
+   -0.06,
+   0.115,
+   0.402
+  ]
+ ]
+}

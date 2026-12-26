@@ -1,0 +1,93 @@
+{
+ "id": "meja_sudut_besi",
+ "name": "Meja Sudut Besi Industrial",
+ "pack": "living",
+ "category": "meja",
+ "placement": "floor",
+ "dims": [
+  0.468,
+  0.56,
+  0.468
+ ],
+ "bbox": {
+  "min": [
+   -0.234,
+   0.0,
+   -0.234
+  ],
+  "max": [
+   0.234,
+   0.56,
+   0.234
+  ]
+ },
+ "price": 720000,
+ "styles": [
+  "industrial"
+ ],
+ "tags": [
+  "meja",
+  "besi",
+  "kayu",
+  "sudut"
+ ],
+ "materials": [
+  "baja_hitam",
+  "karet_hitam",
+  "stainless",
+  "kayu_walnut",
+  "cat_arang",
+  "cat_terakota",
+  "kertas",
+  "cat_kuning",
+  "plastik_biru"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.28,
+    -0.0
+   ],
+   "size": [
+    0.468,
+    0.56,
+    0.468
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "comfort": 1,
+  "beauty": 4
+ },
+ "glb": "/assets/game-glb/living/meja_sudut_besi.glb",
+ "thumb": "/assets/thumbnails/living/meja_sudut_besi.png",
+ "blend": "/assets/source-blender/living/meja_sudut_besi.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3688
+  },
+  {
+   "level": 1,
+   "tris": 1606
+  },
+  {
+   "level": 2,
+   "tris": 792
+  }
+ ],
+ "version": 1,
+ "surfaces": [
+  [
+   -0.21,
+   -0.21,
+   0.21,
+   0.21,
+   0.56
+  ]
+ ]
+}

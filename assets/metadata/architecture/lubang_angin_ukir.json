@@ -1,0 +1,79 @@
+{
+ "id": "lubang_angin_ukir",
+ "name": "Lubang Angin Ukir Kerawang",
+ "pack": "architecture",
+ "category": "ventilasi",
+ "placement": "opening",
+ "dims": [
+  0.9,
+  0.35,
+  0.17
+ ],
+ "bbox": {
+  "min": [
+   -0.45,
+   0.0,
+   -0.085
+  ],
+  "max": [
+   0.45,
+   0.35,
+   0.085
+  ]
+ },
+ "price": 720000,
+ "styles": [
+  "klasik",
+  "tropis",
+  "kampung"
+ ],
+ "tags": [
+  "ventilasi",
+  "ukir",
+  "jati"
+ ],
+ "materials": [
+  "kayu_jati"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.175,
+    -0.0
+   ],
+   "size": [
+    0.9,
+    0.35,
+    0.17
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 3,
+  "comfort": 2
+ },
+ "glb": "/assets/game-glb/architecture/lubang_angin_ukir.glb",
+ "thumb": "/assets/thumbnails/architecture/lubang_angin_ukir.png",
+ "blend": "/assets/source-blender/architecture/lubang_angin_ukir.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3940
+  },
+  {
+   "level": 1,
+   "tris": 1658
+  }
+ ],
+ "version": 1,
+ "opening": {
+  "width": 0.9,
+  "height": 0.35,
+  "sill": 2.15,
+  "depth": 0.15
+ }
+}

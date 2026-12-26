@@ -1,0 +1,65 @@
+{
+ "id": "bajaj",
+ "name": "Bajaj",
+ "pack": "vehicle",
+ "category": "umum",
+ "placement": "ground",
+ "dims": [
+  1.53,
+  1.71,
+  2.7019
+ ],
+ "bbox": {
+  "min": [
+   -0.765,
+   0.0,
+   -1.3479
+  ],
+  "max": [
+   0.765,
+   1.71,
+   1.354
+  ]
+ },
+ "price": 68000000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "jalan",
+  "umum"
+ ],
+ "materials": [
+  "plastik_biru",
+  "plastik_hitam",
+  "kulit_hitam",
+  "kulit_coklat",
+  "karet_hitam",
+  "aluminium",
+  "lampu_putih",
+  "bunga_kuning",
+  "plastik_merah",
+  "plastik_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/bajaj.glb",
+ "thumb": "/assets/thumbnails/vehicle/bajaj.png",
+ "blend": "/assets/source-blender/vehicle/bajaj.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2657
+  },
+  {
+   "level": 1,
+   "tris": 1088
+  },
+  {
+   "level": 2,
+   "tris": 220
+  }
+ ],
+ "version": 1
+}

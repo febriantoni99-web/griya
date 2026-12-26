@@ -1,0 +1,86 @@
+{
+ "id": "rak_bumbu",
+ "name": "Rak Bumbu Kayu 2 Tingkat",
+ "pack": "kitchen",
+ "category": "rak_dapur",
+ "placement": "surface",
+ "dims": [
+  0.364,
+  0.315,
+  0.15
+ ],
+ "bbox": {
+  "min": [
+   -0.182,
+   0.0,
+   -0.075
+  ],
+  "max": [
+   0.182,
+   0.315,
+   0.075
+  ]
+ },
+ "price": 155000,
+ "styles": [
+  "kampung",
+  "scandinavian"
+ ],
+ "tags": [
+  "dapur",
+  "bumbu"
+ ],
+ "materials": [
+  "kayu_pinus",
+  "kayu_jati",
+  "kaca_bening",
+  "tanah",
+  "krom",
+  "kertas",
+  "bunga_kuning",
+  "kain_terakota",
+  "pasir",
+  "daun_tua",
+  "kayu_mahoni",
+  "aspal"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.1575,
+    -0.0
+   ],
+   "size": [
+    0.364,
+    0.315,
+    0.15
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 2,
+  "lapar": 1
+ },
+ "glb": "/assets/game-glb/kitchen/rak_bumbu.glb",
+ "thumb": "/assets/thumbnails/kitchen/rak_bumbu.png",
+ "blend": "/assets/source-blender/kitchen/rak_bumbu.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2268
+  },
+  {
+   "level": 1,
+   "tris": 972
+  },
+  {
+   "level": 2,
+   "tris": 468
+  }
+ ],
+ "version": 1
+}

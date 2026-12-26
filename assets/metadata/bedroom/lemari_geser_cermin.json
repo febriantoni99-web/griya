@@ -1,0 +1,159 @@
+{
+ "id": "lemari_geser_cermin",
+ "name": "Lemari Geser Cermin 180",
+ "pack": "bedroom",
+ "category": "lemari",
+ "placement": "floor",
+ "dims": [
+  1.8,
+  2.2,
+  0.62
+ ],
+ "bbox": {
+  "min": [
+   -0.9,
+   0.0,
+   -0.31
+  ],
+  "max": [
+   0.9,
+   2.2,
+   0.31
+  ]
+ },
+ "price": 7900000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "pakaian",
+  "cermin",
+  "simpan"
+ ],
+ "materials": [
+  "kayu_putih",
+  "kayu_oak",
+  "aluminium",
+  "stainless",
+  "kain_biru",
+  "krom",
+  "kayu_pinus",
+  "kain_putih",
+  "kain_batik",
+  "kain_abu",
+  "kain_hijau",
+  "kain_krem",
+  "kain_terakota",
+  "baja_hitam",
+  "rotan",
+  "cermin"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    1.1,
+    -0.0
+   ],
+   "size": [
+    1.8,
+    2.2,
+    0.62
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.31
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "buka",
+   "actions": [
+    "open_door"
+   ],
+   "pos": [
+    -0.45,
+    0,
+    0.7
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    -0.45,
+    0,
+    0.72
+   ]
+  },
+  {
+   "id": "bercermin",
+   "actions": [
+    "mirror"
+   ],
+   "pos": [
+    -0.45,
+    0,
+    0.85
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    -0.45,
+    0,
+    0.85
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_pintu_kiri",
+   "type": "slide",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0,
+    0.845
+   ]
+  }
+ ],
+ "effects": {
+  "comfort": 5,
+  "beauty": 6
+ },
+ "clearance": {
+  "front": 0.7
+ },
+ "glb": "/assets/game-glb/bedroom/lemari_geser_cermin.glb",
+ "thumb": "/assets/thumbnails/bedroom/lemari_geser_cermin.png",
+ "blend": "/assets/source-blender/bedroom/lemari_geser_cermin.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 6604
+  },
+  {
+   "level": 1,
+   "tris": 2784
+  },
+  {
+   "level": 2,
+   "tris": 1466
+  }
+ ],
+ "version": 1
+}

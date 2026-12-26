@@ -1,0 +1,162 @@
+{
+ "id": "akuarium",
+ "name": "Akuarium dan Lemari Penyangga",
+ "pack": "living",
+ "category": "akuarium",
+ "placement": "floor",
+ "dims": [
+  1.0427,
+  1.2155,
+  0.4451
+ ],
+ "bbox": {
+  "min": [
+   -0.5409,
+   0.0,
+   -0.2191
+  ],
+  "max": [
+   0.5018,
+   1.2155,
+   0.226
+  ]
+ },
+ "price": 2850000,
+ "styles": [
+  "minimalis",
+  "tropis"
+ ],
+ "tags": [
+  "akuarium",
+  "ikan",
+  "hiburan"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "kayu_walnut",
+  "karet_hitam",
+  "kaca_bening",
+  "pasir",
+  "batu_kali",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_muda",
+  "daun_tua",
+  "bunga_kuning",
+  "bunga_putih",
+  "plastik_merah",
+  "kain_terakota",
+  "plastik_biru",
+  "air",
+  "lampu_putih",
+  "aluminium",
+  "kuningan"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.6065,
+    -0.0
+   ],
+   "size": [
+    1.0,
+    1.213,
+    0.42
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.21
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "lihat",
+   "actions": [
+    "relax"
+   ],
+   "pos": [
+    0,
+    0,
+    0.63
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.63
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_pintu_kiri",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.7453
+   ]
+  },
+  {
+   "node": "MOVE_pintu_kanan",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.7453
+   ]
+  }
+ ],
+ "utilities": {
+  "watts": 35
+ },
+ "effects": {
+  "hiburan": 8,
+  "comfort": 2,
+  "beauty": 13
+ },
+ "clearance": {
+  "front": 0.45
+ },
+ "glb": "/assets/game-glb/living/akuarium.glb",
+ "thumb": "/assets/thumbnails/living/akuarium.png",
+ "blend": "/assets/source-blender/living/akuarium.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4646
+  },
+  {
+   "level": 1,
+   "tris": 1907
+  },
+  {
+   "level": 2,
+   "tris": 1268
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,78 @@
+{
+ "id": "pabrik_elektronik",
+ "name": "Pabrik Elektronik",
+ "pack": "city",
+ "category": "industri",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  13.4,
+  31.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   0.0,
+   -15.8
+  ],
+  "max": [
+   15.8,
+   13.4,
+   15.8
+  ]
+ },
+ "price": 125000000000,
+ "styles": [
+  "minimalis",
+  "industrial"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "elektronik",
+  "pabrik",
+  "teknologi"
+ ],
+ "materials": [
+  "beton_halus",
+  "ubin_abu_60",
+  "cat_putih",
+  "plastik_biru",
+  "cat_arang",
+  "plastik_hijau",
+  "plastik_hitam",
+  "kaca_bening",
+  "kain_biru",
+  "aluminium",
+  "kuningan",
+  "bunga_kuning",
+  "lampu_hangat",
+  "baja_putih",
+  "aspal",
+  "rumput",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/pabrik_elektronik.glb",
+ "thumb": "/assets/thumbnails/city/pabrik_elektronik.png",
+ "blend": "/assets/source-blender/city/pabrik_elektronik.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2266
+  },
+  {
+   "level": 1,
+   "tris": 1785
+  },
+  {
+   "level": 2,
+   "tris": 542
+  }
+ ],
+ "version": 1
+}

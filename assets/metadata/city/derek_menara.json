@@ -1,0 +1,56 @@
+{
+ "id": "derek_menara",
+ "name": "Derek Menara",
+ "pack": "city",
+ "category": "perlengkapan",
+ "placement": "ground",
+ "dims": [
+  37.5352,
+  45.5,
+  5.02
+ ],
+ "bbox": {
+  "min": [
+   -10.5,
+   0.0,
+   -2.2
+  ],
+  "max": [
+   27.0352,
+   45.5,
+   2.82
+  ]
+ },
+ "price": 1850000000,
+ "styles": [
+  "industrial"
+ ],
+ "tags": [
+  "kota",
+  "proyek"
+ ],
+ "materials": [
+  "beton_ekspos",
+  "bunga_kuning",
+  "baja_hitam",
+  "cat_putih",
+  "kaca_bening",
+  "aluminium",
+  "plastik_merah",
+  "lampu_hangat"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/derek_menara.glb",
+ "thumb": "/assets/thumbnails/city/derek_menara.png",
+ "blend": "/assets/source-blender/city/derek_menara.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1110
+  }
+ ],
+ "version": 1
+}

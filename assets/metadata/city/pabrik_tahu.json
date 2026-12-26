@@ -1,0 +1,82 @@
+{
+ "id": "pabrik_tahu",
+ "name": "Pabrik Tahu",
+ "pack": "city",
+ "category": "industri",
+ "placement": "ground",
+ "dims": [
+  15.6,
+  12.8336,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -7.8,
+   -0.0529,
+   -7.8
+  ],
+  "max": [
+   7.8,
+   12.7807,
+   7.8
+  ]
+ },
+ "price": 560000000,
+ "styles": [
+  "kampung",
+  "industrial"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "makanan",
+  "usaha",
+  "desa"
+ ],
+ "materials": [
+  "beton_halus",
+  "beton_ekspos",
+  "cat_putih",
+  "ubin_mosaik_biru",
+  "genteng_beton",
+  "kayu_putih",
+  "plastik_hitam",
+  "kayu_oak",
+  "kayu_jati",
+  "kaca_bening",
+  "bunga_kuning",
+  "plastik_merah",
+  "bata_merah",
+  "bunga_putih",
+  "kain_krem",
+  "plastik_biru",
+  "kulit_pohon",
+  "kayu_pinus",
+  "plastik_hijau",
+  "batu_kali",
+  "rumput",
+  "daun_hijau",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/pabrik_tahu.glb",
+ "thumb": "/assets/thumbnails/city/pabrik_tahu.png",
+ "blend": "/assets/source-blender/city/pabrik_tahu.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2610
+  },
+  {
+   "level": 1,
+   "tris": 1409
+  },
+  {
+   "level": 2,
+   "tris": 429
+  }
+ ],
+ "version": 1
+}

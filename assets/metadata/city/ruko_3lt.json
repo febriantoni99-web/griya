@@ -1,0 +1,78 @@
+{
+ "id": "ruko_3lt",
+ "name": "Ruko Tiga Lantai",
+ "pack": "city",
+ "category": "niaga",
+ "placement": "ground",
+ "dims": [
+  15.6,
+  13.1875,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -7.8,
+   -0.0675,
+   -7.8
+  ],
+  "max": [
+   7.8,
+   13.12,
+   7.8
+  ]
+ },
+ "price": 3400000000,
+ "styles": [
+  "minimalis",
+  "industrial"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "ruko",
+  "toko"
+ ],
+ "materials": [
+  "beton_halus",
+  "ubin_abu_60",
+  "cat_putih",
+  "bata_merah",
+  "plastik_hitam",
+  "kain_terakota",
+  "kaca_bening",
+  "baja_hitam",
+  "stainless",
+  "kain_biru",
+  "kayu_oak",
+  "daun_hijau",
+  "cat_arang",
+  "bunga_kuning",
+  "plastik_biru",
+  "baja_putih",
+  "daun_muda",
+  "aspal",
+  "rumput",
+  "kulit_pohon"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/ruko_3lt.glb",
+ "thumb": "/assets/thumbnails/city/ruko_3lt.png",
+ "blend": "/assets/source-blender/city/ruko_3lt.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1680
+  },
+  {
+   "level": 1,
+   "tris": 894
+  },
+  {
+   "level": 2,
+   "tris": 489
+  }
+ ],
+ "version": 1
+}

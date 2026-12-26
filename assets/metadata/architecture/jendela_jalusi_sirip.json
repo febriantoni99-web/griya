@@ -1,0 +1,191 @@
+{
+ "id": "jendela_jalusi_sirip",
+ "name": "Jendela Jalusi Sirip Aluminium",
+ "pack": "architecture",
+ "category": "jendela",
+ "placement": "opening",
+ "dims": [
+  1.0,
+  1.25,
+  0.173
+ ],
+ "bbox": {
+  "min": [
+   -0.5,
+   0.0,
+   -0.088
+  ],
+  "max": [
+   0.5,
+   1.25,
+   0.085
+  ]
+ },
+ "price": 2600000,
+ "styles": [
+  "minimalis",
+  "industrial"
+ ],
+ "tags": [
+  "jendela",
+  "jalusi",
+  "sirip",
+  "peneduh"
+ ],
+ "materials": [
+  "aluminium",
+  "kaca_bening",
+  "karet_hitam",
+  "baja_hitam"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.625,
+    -0.0015
+   ],
+   "size": [
+    1.0,
+    1.25,
+    0.173
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [
+  {
+   "node": "MOVE_sirip_1",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.1345
+   ]
+  },
+  {
+   "node": "MOVE_sirip_2",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.1345
+   ]
+  },
+  {
+   "node": "MOVE_sirip_3",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.1345
+   ]
+  },
+  {
+   "node": "MOVE_sirip_4",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.1345
+   ]
+  },
+  {
+   "node": "MOVE_sirip_5",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.1345
+   ]
+  },
+  {
+   "node": "MOVE_sirip_6",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.1345
+   ]
+  },
+  {
+   "node": "MOVE_sirip_7",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.1345
+   ]
+  },
+  {
+   "node": "MOVE_sirip_8",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.1345
+   ]
+  }
+ ],
+ "effects": {
+  "beauty": 4,
+  "comfort": 2
+ },
+ "glb": "/assets/game-glb/architecture/jendela_jalusi_sirip.glb",
+ "thumb": "/assets/thumbnails/architecture/jendela_jalusi_sirip.png",
+ "blend": "/assets/source-blender/architecture/jendela_jalusi_sirip.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2628
+  },
+  {
+   "level": 1,
+   "tris": 960
+  },
+  {
+   "level": 2,
+   "tris": 372
+  }
+ ],
+ "version": 1,
+ "opening": {
+  "width": 1.0,
+  "height": 1.25,
+  "sill": 0.8,
+  "depth": 0.15
+ }
+}

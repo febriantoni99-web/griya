@@ -1,0 +1,146 @@
+{
+ "id": "warga_paruhbaya_wanita",
+ "name": "Warga Paruh Baya Wanita",
+ "pack": "character",
+ "category": "warga",
+ "placement": "floor",
+ "dims": [
+  0.5751,
+  1.5625,
+  0.3594
+ ],
+ "bbox": {
+  "min": [
+   -0.2876,
+   -0.0,
+   -0.1702
+  ],
+  "max": [
+   0.2875,
+   1.5625,
+   0.1892
+  ]
+ },
+ "price": 0,
+ "styles": [],
+ "tags": [
+  "wanita",
+  "paruh baya"
+ ],
+ "materials": [],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.775,
+    0
+   ],
+   "size": [
+    0.44,
+    1.55,
+    0.44
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/character/warga_paruhbaya_wanita.glb",
+ "thumb": "/assets/thumbnails/character/warga_paruhbaya_wanita.png",
+ "previews": [
+  "/assets/previews/character/warga_paruhbaya_wanita_depan.png",
+  "/assets/previews/character/warga_paruhbaya_wanita_samping.png",
+  "/assets/previews/character/warga_paruhbaya_wanita_belakang.png",
+  "/assets/previews/character/warga_paruhbaya_wanita_wajah.png"
+ ],
+ "blend": "/assets/source-blender/character/warga_paruhbaya_wanita.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 13741
+  },
+  {
+   "level": 1,
+   "tris": 4501
+  }
+ ],
+ "rig": {
+  "skeleton": "griya_humanoid_v1",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "sit",
+   "sit_idle",
+   "sleep",
+   "cook",
+   "eat",
+   "shower",
+   "open_door",
+   "work",
+   "use",
+   "talk",
+   "sweep",
+   "pray",
+   "squat"
+  ],
+  "speeds": {
+   "walk": 1.1,
+   "run": 2.2
+  },
+  "durations": {
+   "idle": 4.0,
+   "walk": 0.9,
+   "run": 0.6667,
+   "sit": 4.0,
+   "sit_idle": 6.0,
+   "sleep": 5.0,
+   "cook": 3.0,
+   "eat": 3.0,
+   "shower": 4.0,
+   "open_door": 2.0,
+   "work": 3.0,
+   "use": 2.5,
+   "talk": 4.0,
+   "sweep": 1.8,
+   "pray": 4.0,
+   "squat": 4.0
+  },
+  "lod1": "/assets/game-glb/character/warga_paruhbaya_wanita_lod1.glb",
+  "seatHeight": 0.45,
+  "soleHeight": 0.012,
+  "styles": {
+   "hair": [
+    "sanggul",
+    "hijab"
+   ],
+   "top": [
+    "daster",
+    "blus",
+    "tunik"
+   ],
+   "bottom": [
+    "celana_pendek",
+    "rok",
+    "celana_panjang"
+   ],
+   "shoes": [
+    "sandal_jepit",
+    "sepatu"
+   ]
+  },
+  "defaults": {
+   "hair": "sanggul",
+   "top": "daster",
+   "bottom": "celana_pendek",
+   "shoes": "sandal_jepit",
+   "skin": "#b07d57",
+   "hairColor": "#2b2220",
+   "topColor": "#a8577a",
+   "bottomColor": "#4a4450",
+   "shoesColor": "#5a3a4a",
+   "headwear": "#8fa39a"
+  }
+ },
+ "version": 1
+}

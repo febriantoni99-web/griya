@@ -1,0 +1,100 @@
+{
+ "id": "pot_monstera",
+ "name": "Monstera dalam Pot Tanah Liat",
+ "pack": "outdoor",
+ "category": "tanaman_pot",
+ "placement": "floor",
+ "dims": [
+  0.9281,
+  1.1716,
+  0.9783
+ ],
+ "bbox": {
+  "min": [
+   -0.5086,
+   0.0,
+   -0.5086
+  ],
+  "max": [
+   0.4195,
+   1.1716,
+   0.4697
+  ]
+ },
+ "price": 285000,
+ "styles": [
+  "tropis",
+  "scandinavian",
+  "minimalis"
+ ],
+ "tags": [
+  "tanaman",
+  "pot",
+  "indoor"
+ ],
+ "materials": [
+  "cat_terakota",
+  "tanah",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_muda",
+  "daun_tua"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.5,
+    -0.0
+   ],
+   "size": [
+    0.42,
+    1.0,
+    0.42
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "rawat",
+   "actions": [
+    "garden"
+   ],
+   "pos": [
+    0,
+    0,
+    0.65
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.65
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "beauty": 6
+ },
+ "glb": "/assets/game-glb/outdoor/pot_monstera.glb",
+ "thumb": "/assets/thumbnails/outdoor/pot_monstera.png",
+ "blend": "/assets/source-blender/outdoor/pot_monstera.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3397
+  },
+  {
+   "level": 1,
+   "tris": 1514
+  },
+  {
+   "level": 2,
+   "tris": 582
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,75 @@
+{
+ "id": "septic_tank",
+ "name": "Septic Tank Beton",
+ "pack": "outdoor",
+ "category": "utilitas_sanitasi",
+ "placement": "ground",
+ "dims": [
+  1.9,
+  0.1463,
+  1.15
+ ],
+ "bbox": {
+  "min": [
+   -0.95,
+   0.0,
+   -0.575
+  ],
+  "max": [
+   0.95,
+   0.1463,
+   0.575
+  ]
+ },
+ "price": 4500000,
+ "styles": [
+  "kampung",
+  "minimalis"
+ ],
+ "tags": [
+  "sumber:sanitasi"
+ ],
+ "materials": [
+  "beton_ekspos",
+  "beton_halus",
+  "baja_hitam",
+  "plastik_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [
+  {
+   "id": "sanitasi",
+   "type": "sanitasi",
+   "pos": [
+    0,
+    0,
+    -0.575
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/outdoor/septic_tank.glb",
+ "thumb": "/assets/thumbnails/outdoor/septic_tank.png",
+ "blend": "/assets/source-blender/outdoor/septic_tank.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2104
+  },
+  {
+   "level": 1,
+   "tris": 946
+  },
+  {
+   "level": 2,
+   "tris": 332
+  }
+ ],
+ "version": 1
+}

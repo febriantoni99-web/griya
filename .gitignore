@@ -1,0 +1,24 @@
+node_modules/
+dist/
+dist-server/
+.claude/
+*.log
+.env*
+
+# hasil kemasan dan kunci tanda tangan
+desktop/keluaran/
+mobile/android/app/build/
+mobile/android/build/
+mobile/android/.gradle/
+mobile/android/local.properties
+mobile/android/app/src/main/assets/public/
+*.keystore
+*.jks
+keystore.properties
+
+# cadangan otomatis Blender
+*.blend1
+__pycache__/
+
+# lembar pratinjau bisa dibuat ulang (--sheet)
+assets/previews/

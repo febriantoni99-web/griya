@@ -1,0 +1,101 @@
+{
+ "id": "deret_pot_terakota",
+ "name": "Deret Pot Tanah Liat",
+ "pack": "outdoor",
+ "category": "tanaman_pot",
+ "placement": "ground",
+ "dims": [
+  1.6085,
+  0.572,
+  0.6134
+ ],
+ "bbox": {
+  "min": [
+   -0.7874,
+   0.0,
+   -0.2838
+  ],
+  "max": [
+   0.8211,
+   0.572,
+   0.3296
+  ]
+ },
+ "price": 265000,
+ "styles": [
+  "kampung",
+  "tropis"
+ ],
+ "tags": [
+  "tanaman",
+  "pot",
+  "bunga",
+  "dapur_hidup"
+ ],
+ "materials": [
+  "cat_terakota",
+  "tanah",
+  "daun_hijau",
+  "daun_muda",
+  "bunga_merah",
+  "daun_tua",
+  "bunga_kuning"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.3,
+    -0.0
+   ],
+   "size": [
+    1.4,
+    0.6,
+    0.34
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "rawat",
+   "actions": [
+    "garden"
+   ],
+   "pos": [
+    0,
+    0,
+    0.65
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.65
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "beauty": 6
+ },
+ "glb": "/assets/game-glb/outdoor/deret_pot_terakota.glb",
+ "thumb": "/assets/thumbnails/outdoor/deret_pot_terakota.png",
+ "blend": "/assets/source-blender/outdoor/deret_pot_terakota.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 5037
+  },
+  {
+   "level": 1,
+   "tris": 2441
+  },
+  {
+   "level": 2,
+   "tris": 1303
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,93 @@
+{
+ "id": "lampu_taman",
+ "name": "Lampu Taman Tiang",
+ "pack": "outdoor",
+ "category": "lampu_luar",
+ "placement": "ground",
+ "dims": [
+  0.2616,
+  2.222,
+  0.2616
+ ],
+ "bbox": {
+  "min": [
+   -0.1308,
+   0.0,
+   -0.1308
+  ],
+  "max": [
+   0.1308,
+   2.222,
+   0.1308
+  ]
+ },
+ "price": 685000,
+ "styles": [
+  "klasik",
+  "tropis"
+ ],
+ "tags": [
+  "lampu",
+  "taman"
+ ],
+ "materials": [
+  "beton_ekspos",
+  "baja_hitam",
+  "stainless",
+  "kaca_bening",
+  "plastik_putih",
+  "lampu_hangat"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    1.05,
+    -0.0
+   ],
+   "size": [
+    0.26,
+    2.1,
+    0.26
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "utilities": {
+  "watts": 12
+ },
+ "effects": {
+  "beauty": 4
+ },
+ "glb": "/assets/game-glb/outdoor/lampu_taman.glb",
+ "thumb": "/assets/thumbnails/outdoor/lampu_taman.png",
+ "blend": "/assets/source-blender/outdoor/lampu_taman.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1866
+  },
+  {
+   "level": 1,
+   "tris": 824
+  },
+  {
+   "level": 2,
+   "tris": 318
+  }
+ ],
+ "version": 1,
+ "light": {
+  "type": "point",
+  "color": "#ffcf8a",
+  "lumens": 900,
+  "pos": [
+   0,
+   1.91,
+   0
+  ],
+  "range": 7
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "id": "grobogan_jati",
+ "name": "Lemari Makan Jati (Grobogan)",
+ "pack": "kitchen",
+ "category": "lemari_makan",
+ "placement": "floor",
+ "dims": [
+  1.03,
+  1.795,
+  0.475
+ ],
+ "bbox": {
+  "min": [
+   -0.515,
+   0.0,
+   -0.22
+  ],
+  "max": [
+   0.515,
+   1.795,
+   0.255
+  ]
+ },
+ "price": 4350000,
+ "styles": [
+  "kampung",
+  "klasik",
+  "tropis"
+ ],
+ "tags": [
+  "dapur",
+  "makanan",
+  "penyimpanan",
+  "jati"
+ ],
+ "materials": [
+  "kayu_jati",
+  "kayu_mahoni",
+  "kuningan",
+  "keramik_putih",
+  "kayu_oak",
+  "aluminium",
+  "plastik_hitam",
+  "kaca_bening",
+  "kertas",
+  "plastik_merah",
+  "tanah"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.85,
+    -0.0
+   ],
+   "size": [
+    0.96,
+    1.7,
+    0.44
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.22
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "ambil",
+   "actions": [
+    "get_food"
+   ],
+   "pos": [
+    0,
+    0,
+    0.6
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.6
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_bawah_1",
+   "type": "hinge",
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.7453
+   ]
+  },
+  {
+   "node": "MOVE_atas_1",
+   "type": "hinge",
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.7453
+   ]
+  },
+  {
+   "node": "MOVE_bawah_2",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.7453
+   ]
+  },
+  {
+   "node": "MOVE_atas_2",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.7453
+   ]
+  }
+ ],
+ "effects": {
+  "lapar": 4,
+  "comfort": 2,
+  "beauty": 5
+ },
+ "clearance": {
+  "front": 0.7
+ },
+ "glb": "/assets/game-glb/kitchen/grobogan_jati.glb",
+ "thumb": "/assets/thumbnails/kitchen/grobogan_jati.png",
+ "blend": "/assets/source-blender/kitchen/grobogan_jati.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 9552
+  },
+  {
+   "level": 1,
+   "tris": 2816
+  },
+  {
+   "level": 2,
+   "tris": 1064
+  }
+ ],
+ "version": 1
+}

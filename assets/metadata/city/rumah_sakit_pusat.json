@@ -1,0 +1,77 @@
+{
+ "id": "rumah_sakit_pusat",
+ "name": "Rumah Sakit Pusat",
+ "pack": "city",
+ "category": "layanan",
+ "placement": "ground",
+ "dims": [
+  47.5,
+  47.66,
+  47.5
+ ],
+ "bbox": {
+  "min": [
+   -23.75,
+   0.0,
+   -23.75
+  ],
+  "max": [
+   23.75,
+   47.66,
+   23.75
+  ]
+ },
+ "price": 420000000000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:3x3",
+  "kesehatan",
+  "era:metropolitan"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "rumput",
+  "cat_putih",
+  "baja_hitam",
+  "kaca_bening",
+  "plastik_hijau",
+  "baja_putih",
+  "aspal",
+  "cat_hijau_sage",
+  "kulit_pohon",
+  "daun_hijau",
+  "aluminium",
+  "plastik_hitam",
+  "plastik_biru",
+  "kayu_putih",
+  "plastik_merah",
+  "lampu_putih",
+  "daun_tua",
+  "cat_arang"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/rumah_sakit_pusat.glb",
+ "thumb": "/assets/thumbnails/city/rumah_sakit_pusat.png",
+ "blend": "/assets/source-blender/city/rumah_sakit_pusat.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3553
+  },
+  {
+   "level": 1,
+   "tris": 1591
+  },
+  {
+   "level": 2,
+   "tris": 880
+  }
+ ],
+ "version": 1
+}

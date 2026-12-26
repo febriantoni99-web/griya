@@ -1,0 +1,78 @@
+{
+ "id": "resor_tropis",
+ "name": "Resor Tropis",
+ "pack": "city",
+ "category": "niaga",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  9.6417,
+  31.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   -0.2722,
+   -15.8
+  ],
+  "max": [
+   15.8,
+   9.3695,
+   15.8
+  ]
+ },
+ "price": 36000000000,
+ "styles": [
+  "tropis",
+  "kampung"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "hotel",
+  "wisata",
+  "resor"
+ ],
+ "materials": [
+  "batu_alam",
+  "rumput",
+  "pasir",
+  "air",
+  "dek_kayu",
+  "bambu",
+  "kayu_jati",
+  "atap_sirap",
+  "cat_krem",
+  "plastik_hitam",
+  "kaca_bening",
+  "kayu_putih",
+  "kain_krem",
+  "cat_putih",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_muda",
+  "bunga_merah",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/resor_tropis.glb",
+ "thumb": "/assets/thumbnails/city/resor_tropis.png",
+ "blend": "/assets/source-blender/city/resor_tropis.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1650
+  },
+  {
+   "level": 1,
+   "tris": 1189
+  },
+  {
+   "level": 2,
+   "tris": 897
+  }
+ ],
+ "version": 1
+}

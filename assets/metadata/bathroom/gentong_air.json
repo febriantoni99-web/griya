@@ -1,0 +1,107 @@
+{
+ "id": "gentong_air",
+ "name": "Gentong Tanah Liat & Batok",
+ "pack": "bathroom",
+ "category": "bak_mandi",
+ "placement": "floor",
+ "dims": [
+  0.6131,
+  0.8536,
+  0.5381
+ ],
+ "bbox": {
+  "min": [
+   -0.2892,
+   -0.0027,
+   -0.2635
+  ],
+  "max": [
+   0.3239,
+   0.8509,
+   0.2746
+  ]
+ },
+ "price": 385000,
+ "styles": [
+  "kampung",
+  "tropis"
+ ],
+ "tags": [
+  "air",
+  "wudu",
+  "gayung"
+ ],
+ "materials": [
+  "kayu_jati",
+  "cat_terakota",
+  "air",
+  "kayu_walnut",
+  "bambu"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.35,
+    -0.0
+   ],
+   "size": [
+    0.52,
+    0.7,
+    0.52
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "basuh",
+   "actions": [
+    "wash_hands",
+    "shower"
+   ],
+   "pos": [
+    0,
+    0,
+    0.55
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.56
+   ]
+  }
+ ],
+ "movingParts": [],
+ "utilities": {
+  "water": true
+ },
+ "effects": {
+  "kebersihan": 18,
+  "comfort": 1,
+  "beauty": 5
+ },
+ "clearance": {
+  "front": 0.5
+ },
+ "glb": "/assets/game-glb/bathroom/gentong_air.glb",
+ "thumb": "/assets/thumbnails/bathroom/gentong_air.png",
+ "blend": "/assets/source-blender/bathroom/gentong_air.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4924
+  },
+  {
+   "level": 1,
+   "tris": 2175
+  },
+  {
+   "level": 2,
+   "tris": 786
+  }
+ ],
+ "version": 1
+}

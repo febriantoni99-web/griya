@@ -1,0 +1,162 @@
+{
+ "id": "pintu_kaca_dorong_ganda",
+ "name": "Pintu Dorong Kaca Ganda",
+ "pack": "architecture",
+ "category": "pintu",
+ "placement": "opening",
+ "dims": [
+  1.6,
+  2.2,
+  0.236
+ ],
+ "bbox": {
+  "min": [
+   -0.8,
+   0.0,
+   -0.151
+  ],
+  "max": [
+   0.8,
+   2.2,
+   0.085
+  ]
+ },
+ "price": 9200000,
+ "styles": [
+  "minimalis",
+  "industrial"
+ ],
+ "tags": [
+  "pintu",
+  "kaca",
+  "dorong",
+  "toko"
+ ],
+ "materials": [
+  "stainless",
+  "granit_abu",
+  "kaca_bening",
+  "aluminium",
+  "baja_hitam"
+ ],
+ "colliders": [
+  {
+   "center": [
+    -0.7775,
+    1.1,
+    0
+   ],
+   "size": [
+    0.045,
+    2.2,
+    0.17
+   ]
+  },
+  {
+   "center": [
+    0.7775,
+    1.1,
+    0
+   ],
+   "size": [
+    0.045,
+    2.2,
+    0.17
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "lewat",
+   "actions": [
+    "open_door"
+   ],
+   "pos": [
+    0,
+    0,
+    0.6
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.6
+   ]
+  },
+  {
+   "id": "lewat_dalam",
+   "actions": [
+    "open_door"
+   ],
+   "pos": [
+    0,
+    0,
+    -0.6
+   ],
+   "facing": 0.0,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    -0.6
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_daun_kiri",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.6581
+   ]
+  },
+  {
+   "node": "MOVE_daun_kanan",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.6581
+   ]
+  }
+ ],
+ "effects": {
+  "beauty": 3
+ },
+ "glb": "/assets/game-glb/architecture/pintu_kaca_dorong_ganda.glb",
+ "thumb": "/assets/thumbnails/architecture/pintu_kaca_dorong_ganda.png",
+ "blend": "/assets/source-blender/architecture/pintu_kaca_dorong_ganda.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 6784
+  },
+  {
+   "level": 1,
+   "tris": 674
+  },
+  {
+   "level": 2,
+   "tris": 240
+  }
+ ],
+ "version": 1,
+ "opening": {
+  "width": 1.6,
+  "height": 2.2,
+  "sill": 0,
+  "depth": 0.15
+ }
+}

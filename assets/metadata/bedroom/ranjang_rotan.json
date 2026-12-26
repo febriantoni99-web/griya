@@ -1,0 +1,151 @@
+{
+ "id": "ranjang_rotan",
+ "name": "Ranjang Rotan Kipas",
+ "pack": "bedroom",
+ "category": "ranjang",
+ "placement": "floor",
+ "dims": [
+  1.8154,
+  1.3128,
+  2.1628
+ ],
+ "bbox": {
+  "min": [
+   -0.9075,
+   0.0,
+   -1.055
+  ],
+  "max": [
+   0.9079,
+   1.3128,
+   1.1078
+  ]
+ },
+ "price": 5600000,
+ "styles": [
+  "tropis",
+  "scandinavian"
+ ],
+ "tags": [
+  "tidur",
+  "rotan",
+  "queen"
+ ],
+ "materials": [
+  "rotan",
+  "bambu",
+  "kayu_pinus",
+  "kain_putih",
+  "kain_terakota",
+  "kain_krem",
+  "kain_hijau"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0002,
+    0.6564,
+    0.0264
+   ],
+   "size": [
+    1.8154,
+    1.3128,
+    2.1628
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "kepala",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -1.055
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "tidur_kiri",
+   "actions": [
+    "sleep",
+    "nap",
+    "relax"
+   ],
+   "pos": [
+    -0.42,
+    0.535,
+    -0.05
+   ],
+   "facing": 0.0,
+   "pose": "lie",
+   "approach": [
+    -1.18,
+    0,
+    -0.05
+   ]
+  },
+  {
+   "id": "tidur_kanan",
+   "actions": [
+    "sleep",
+    "nap",
+    "relax"
+   ],
+   "pos": [
+    0.42,
+    0.535,
+    -0.05
+   ],
+   "facing": 0.0,
+   "pose": "lie",
+   "approach": [
+    1.18,
+    0,
+    -0.05
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "energi": 57,
+  "kenyamanan": 23,
+  "comfort": 8,
+  "beauty": 9
+ },
+ "clearance": {
+  "front": 0.6,
+  "left": 0.6,
+  "right": 0.6
+ },
+ "glb": "/assets/game-glb/bedroom/ranjang_rotan.glb",
+ "thumb": "/assets/thumbnails/bedroom/ranjang_rotan.png",
+ "blend": "/assets/source-blender/bedroom/ranjang_rotan.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 11114
+  },
+  {
+   "level": 1,
+   "tris": 4898
+  },
+  {
+   "level": 2,
+   "tris": 1874
+  }
+ ],
+ "version": 1,
+ "previews": [
+  "/assets/previews/bedroom/ranjang_rotan_depan.png",
+  "/assets/previews/bedroom/ranjang_rotan_samping.png",
+  "/assets/previews/bedroom/ranjang_rotan_belakang.png",
+  "/assets/previews/bedroom/ranjang_rotan_atas.png"
+ ]
+}

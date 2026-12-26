@@ -1,0 +1,118 @@
+{
+ "id": "kursi_santai_skandi",
+ "name": "Kursi Santai Oak Skandinavia",
+ "pack": "living",
+ "category": "kursi",
+ "placement": "floor",
+ "dims": [
+  0.704,
+  0.8687,
+  0.8163
+ ],
+ "bbox": {
+  "min": [
+   -0.352,
+   -0.0026,
+   -0.456
+  ],
+  "max": [
+   0.352,
+   0.8661,
+   0.3603
+  ]
+ },
+ "price": 2350000,
+ "styles": [
+  "scandinavian",
+  "minimalis"
+ ],
+ "tags": [
+  "duduk",
+  "kursi",
+  "kayu",
+  "kain"
+ ],
+ "materials": [
+  "kayu_oak",
+  "kain_biru"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.22,
+    -0.0
+   ],
+   "size": [
+    0.72,
+    0.44,
+    0.74
+   ]
+  },
+  {
+   "center": [
+    0,
+    0.63,
+    -0.33
+   ],
+   "size": [
+    0.6,
+    0.38,
+    0.2
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "duduk_1",
+   "actions": [
+    "sit",
+    "watch_tv",
+    "read",
+    "relax",
+    "chat"
+   ],
+   "pos": [
+    0,
+    0.445,
+    0.06
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    0,
+    0,
+    0.72
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "kenyamanan": 16,
+  "hiburan": 1,
+  "comfort": 6,
+  "beauty": 7
+ },
+ "clearance": {
+  "front": 0.55
+ },
+ "glb": "/assets/game-glb/living/kursi_santai_skandi.glb",
+ "thumb": "/assets/thumbnails/living/kursi_santai_skandi.png",
+ "blend": "/assets/source-blender/living/kursi_santai_skandi.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3740
+  },
+  {
+   "level": 1,
+   "tris": 1662
+  },
+  {
+   "level": 2,
+   "tris": 734
+  }
+ ],
+ "version": 1
+}

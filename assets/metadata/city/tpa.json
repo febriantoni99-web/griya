@@ -1,0 +1,80 @@
+{
+ "id": "tpa",
+ "name": "Tempat Pemrosesan Akhir Sampah",
+ "pack": "city",
+ "category": "utilitas",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  7.55,
+  31.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   0.0,
+   -15.8
+  ],
+  "max": [
+   15.8,
+   7.55,
+   15.8
+  ]
+ },
+ "price": 16000000000,
+ "styles": [
+  "industrial"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "sampah",
+  "daur ulang"
+ ],
+ "materials": [
+  "batu_kali",
+  "tanah",
+  "aspal",
+  "rumput",
+  "koral",
+  "kertas",
+  "plastik_biru",
+  "cat_putih",
+  "plastik_merah",
+  "bunga_kuning",
+  "plastik_hijau",
+  "cat_arang",
+  "plastik_hitam",
+  "baja_hitam",
+  "cat_hijau_sage",
+  "atap_spandek",
+  "kayu_putih",
+  "aluminium",
+  "kaca_bening",
+  "beton_halus",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/tpa.glb",
+ "thumb": "/assets/thumbnails/city/tpa.png",
+ "blend": "/assets/source-blender/city/tpa.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3376
+  },
+  {
+   "level": 1,
+   "tris": 2803
+  },
+  {
+   "level": 2,
+   "tris": 588
+  }
+ ],
+ "version": 1
+}

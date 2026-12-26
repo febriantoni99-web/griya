@@ -1,0 +1,189 @@
+{
+ "id": "laci_tinggi",
+ "name": "Laci Tinggi Lima Susun",
+ "pack": "bedroom",
+ "category": "laci",
+ "placement": "floor",
+ "dims": [
+  0.84,
+  1.2032,
+  0.48
+ ],
+ "bbox": {
+  "min": [
+   -0.42,
+   -0.0032,
+   -0.24
+  ],
+  "max": [
+   0.42,
+   1.2,
+   0.24
+  ]
+ },
+ "price": 2650000,
+ "styles": [
+  "scandinavian",
+  "minimalis"
+ ],
+ "tags": [
+  "simpan",
+  "pakaian",
+  "laci"
+ ],
+ "materials": [
+  "kayu_oak",
+  "kuningan",
+  "kayu_pinus",
+  "kayu_putih",
+  "kain_biru",
+  "kain_abu",
+  "kain_hijau",
+  "kain_krem",
+  "kain_terakota",
+  "kain_putih"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.6,
+    -0.0
+   ],
+   "size": [
+    0.84,
+    1.2,
+    0.48
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.23
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "buka",
+   "actions": [
+    "open_door"
+   ],
+   "pos": [
+    0,
+    0,
+    0.66
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.68
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_laci_1",
+   "type": "slide",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "range": [
+    0,
+    0.3
+   ]
+  },
+  {
+   "node": "MOVE_laci_2",
+   "type": "slide",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "range": [
+    0,
+    0.3
+   ]
+  },
+  {
+   "node": "MOVE_laci_3",
+   "type": "slide",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "range": [
+    0,
+    0.3
+   ]
+  },
+  {
+   "node": "MOVE_laci_4",
+   "type": "slide",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "range": [
+    0,
+    0.3
+   ]
+  },
+  {
+   "node": "MOVE_laci_5",
+   "type": "slide",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "range": [
+    0,
+    0.3
+   ]
+  }
+ ],
+ "effects": {
+  "comfort": 3,
+  "beauty": 5
+ },
+ "clearance": {
+  "front": 0.6
+ },
+ "glb": "/assets/game-glb/bedroom/laci_tinggi.glb",
+ "thumb": "/assets/thumbnails/bedroom/laci_tinggi.png",
+ "blend": "/assets/source-blender/bedroom/laci_tinggi.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 5700
+  }
+ ],
+ "version": 1,
+ "surfaces": [
+  [
+   -0.41,
+   -0.23,
+   0.41,
+   0.23,
+   1.2
+  ]
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "bandara",
+ "name": "Bandara",
+ "pack": "city",
+ "category": "transportasi",
+ "placement": "ground",
+ "dims": [
+  95.6,
+  36.1671,
+  65.34
+ ],
+ "bbox": {
+  "min": [
+   -47.8,
+   -0.2503,
+   -33.54
+  ],
+  "max": [
+   47.8,
+   35.9168,
+   31.8
+  ]
+ },
+ "price": 2800000000000,
+ "styles": [
+  "minimalis",
+  "tropis"
+ ],
+ "tags": [
+  "tapak:6x4",
+  "pesawat",
+  "bandara",
+  "ikon"
+ ],
+ "materials": [
+  "beton_halus",
+  "rumput",
+  "aspal",
+  "beton_ekspos",
+  "cat_putih",
+  "bunga_kuning",
+  "lampu_putih",
+  "kain_biru",
+  "kaca_bening",
+  "kayu_oak",
+  "cat_arang",
+  "cat_abu",
+  "plastik_hitam",
+  "plastik_merah",
+  "plastik_biru",
+  "plastik_hijau",
+  "baja_putih",
+  "atap_spandek",
+  "aluminium",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_muda",
+  "bunga_merah",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/bandara.glb",
+ "thumb": "/assets/thumbnails/city/bandara.png",
+ "blend": "/assets/source-blender/city/bandara.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4682
+  },
+  {
+   "level": 1,
+   "tris": 2269
+  },
+  {
+   "level": 2,
+   "tris": 1379
+  }
+ ],
+ "version": 1
+}

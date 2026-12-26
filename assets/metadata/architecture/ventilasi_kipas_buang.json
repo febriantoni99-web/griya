@@ -1,0 +1,87 @@
+{
+ "id": "ventilasi_kipas_buang",
+ "name": "Kipas Buang Dinding",
+ "pack": "architecture",
+ "category": "ventilasi",
+ "placement": "opening",
+ "dims": [
+  0.3,
+  0.3,
+  0.169
+ ],
+ "bbox": {
+  "min": [
+   -0.15,
+   0.0,
+   -0.085
+  ],
+  "max": [
+   0.15,
+   0.3,
+   0.084
+  ]
+ },
+ "price": 540000,
+ "styles": [
+  "minimalis",
+  "industrial"
+ ],
+ "tags": [
+  "ventilasi",
+  "kipas",
+  "dapur",
+  "kamar mandi"
+ ],
+ "materials": [
+  "plastik_putih",
+  "plastik_hitam",
+  "stainless"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.15,
+    -0.0005
+   ],
+   "size": [
+    0.3,
+    0.3,
+    0.169
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "comfort": 3
+ },
+ "utilities": {
+  "watts": 28
+ },
+ "glb": "/assets/game-glb/architecture/ventilasi_kipas_buang.glb",
+ "thumb": "/assets/thumbnails/architecture/ventilasi_kipas_buang.png",
+ "blend": "/assets/source-blender/architecture/ventilasi_kipas_buang.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2424
+  },
+  {
+   "level": 1,
+   "tris": 1063
+  },
+  {
+   "level": 2,
+   "tris": 506
+  }
+ ],
+ "version": 1,
+ "opening": {
+  "width": 0.3,
+  "height": 0.3,
+  "sill": 2.1,
+  "depth": 0.15
+ }
+}

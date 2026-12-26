@@ -1,0 +1,110 @@
+{
+ "id": "tv_layar_43",
+ "name": "TV Layar Datar 43 Inci",
+ "pack": "living",
+ "category": "tv",
+ "placement": "surface",
+ "dims": [
+  0.962,
+  0.6285,
+  0.241
+ ],
+ "bbox": {
+  "min": [
+   -0.481,
+   -0.0005,
+   -0.1205
+  ],
+  "max": [
+   0.481,
+   0.628,
+   0.1205
+  ]
+ },
+ "price": 4350000,
+ "styles": [
+  "minimalis",
+  "industrial"
+ ],
+ "tags": [
+  "tv",
+  "elektronik",
+  "hiburan"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "layar",
+  "aluminium",
+  "lampu_putih",
+  "karet_hitam",
+  "baja_hitam",
+  "krom",
+  "plastik_biru",
+  "kuningan"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.314,
+    -0.01
+   ],
+   "size": [
+    0.962,
+    0.628,
+    0.06
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "tonton",
+   "actions": [
+    "watch_tv",
+    "play"
+   ],
+   "pos": [
+    0,
+    0,
+    1.8
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    1.8
+   ]
+  }
+ ],
+ "movingParts": [],
+ "utilities": {
+  "watts": 85
+ },
+ "effects": {
+  "hiburan": 22,
+  "beauty": 2
+ },
+ "clearance": {
+  "front": 1.2
+ },
+ "glb": "/assets/game-glb/living/tv_layar_43.glb",
+ "thumb": "/assets/thumbnails/living/tv_layar_43.png",
+ "blend": "/assets/source-blender/living/tv_layar_43.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3996
+  },
+  {
+   "level": 1,
+   "tris": 1756
+  },
+  {
+   "level": 2,
+   "tris": 612
+  }
+ ],
+ "version": 1
+}

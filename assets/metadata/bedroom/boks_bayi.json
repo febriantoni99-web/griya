@@ -1,0 +1,104 @@
+{
+ "id": "boks_bayi",
+ "name": "Boks Bayi Jeruji & Mainan Gantung",
+ "pack": "bedroom",
+ "category": "ranjang_bayi",
+ "placement": "floor",
+ "dims": [
+  1.264,
+  1.3884,
+  0.684
+ ],
+ "bbox": {
+  "min": [
+   -0.632,
+   0.0006,
+   -0.342
+  ],
+  "max": [
+   0.632,
+   1.389,
+   0.342
+  ]
+ },
+ "price": 2850000,
+ "styles": [
+  "scandinavian",
+  "minimalis"
+ ],
+ "tags": [
+  "bayi",
+  "anak",
+  "tidur"
+ ],
+ "materials": [
+  "kayu_putih",
+  "kayu_oak",
+  "stainless",
+  "plastik_hitam",
+  "kain_putih",
+  "kain_hijau",
+  "kain_krem",
+  "bunga_kuning",
+  "plastik_biru",
+  "bunga_merah",
+  "plastik_hijau"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.5,
+    -0.0
+   ],
+   "size": [
+    1.26,
+    1.0,
+    0.68
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.34
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "comfort": 4,
+  "beauty": 6
+ },
+ "clearance": {
+  "front": 0.5
+ },
+ "glb": "/assets/game-glb/bedroom/boks_bayi.glb",
+ "thumb": "/assets/thumbnails/bedroom/boks_bayi.png",
+ "blend": "/assets/source-blender/bedroom/boks_bayi.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 7862
+  },
+  {
+   "level": 1,
+   "tris": 3417
+  },
+  {
+   "level": 2,
+   "tris": 1392
+  }
+ ],
+ "version": 1
+}

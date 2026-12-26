@@ -1,0 +1,79 @@
+{
+ "id": "genset_desa",
+ "name": "Genset Desa",
+ "pack": "city",
+ "category": "utilitas",
+ "placement": "ground",
+ "dims": [
+  15.6,
+  8.5117,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -7.8,
+   -0.1117,
+   -7.8
+  ],
+  "max": [
+   7.8,
+   8.4,
+   7.8
+  ]
+ },
+ "price": 450000000,
+ "styles": [
+  "kampung",
+  "industrial"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "listrik",
+  "desa"
+ ],
+ "materials": [
+  "batu_kali",
+  "tanah",
+  "beton_ekspos",
+  "bata_merah",
+  "plastik_hitam",
+  "kayu_pinus",
+  "kayu_jati",
+  "kayu_mahoni",
+  "atap_spandek",
+  "bunga_kuning",
+  "cat_arang",
+  "beton_halus",
+  "plastik_hijau",
+  "plastik_merah",
+  "baja_hitam",
+  "kulit_pohon",
+  "keramik_putih",
+  "cat_abu",
+  "plastik_biru",
+  "daun_hijau",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/genset_desa.glb",
+ "thumb": "/assets/thumbnails/city/genset_desa.png",
+ "blend": "/assets/source-blender/city/genset_desa.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2687
+  },
+  {
+   "level": 1,
+   "tris": 1868
+  },
+  {
+   "level": 2,
+   "tris": 483
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,54 @@
+{
+ "id": "semak_taman",
+ "name": "Semak Taman",
+ "pack": "city",
+ "category": "perlengkapan",
+ "placement": "ground",
+ "dims": [
+  3.2501,
+  1.1893,
+  1.6093
+ ],
+ "bbox": {
+  "min": [
+   -1.6539,
+   -0.0103,
+   -0.8272
+  ],
+  "max": [
+   1.5962,
+   1.179,
+   0.7821
+  ]
+ },
+ "price": 250000,
+ "styles": [
+  "tropis"
+ ],
+ "tags": [
+  "kota",
+  "tanaman",
+  "perdu"
+ ],
+ "materials": [
+  "daun_tua",
+  "daun_muda",
+  "bunga_merah",
+  "daun_hijau",
+  "bunga_kuning"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/semak_taman.glb",
+ "thumb": "/assets/thumbnails/city/semak_taman.png",
+ "blend": "/assets/source-blender/city/semak_taman.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 846
+  }
+ ],
+ "version": 1
+}

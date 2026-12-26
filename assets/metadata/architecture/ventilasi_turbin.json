@@ -1,0 +1,77 @@
+{
+ "id": "ventilasi_turbin",
+ "name": "Turbin Ventilasi Atap",
+ "pack": "architecture",
+ "category": "ventilasi",
+ "placement": "floor",
+ "dims": [
+  0.52,
+  0.574,
+  0.52
+ ],
+ "bbox": {
+  "min": [
+   -0.26,
+   0.0,
+   -0.26
+  ],
+  "max": [
+   0.26,
+   0.574,
+   0.26
+  ]
+ },
+ "price": 890000,
+ "styles": [
+  "industrial",
+  "minimalis"
+ ],
+ "tags": [
+  "ventilasi",
+  "atap",
+  "turbin"
+ ],
+ "materials": [
+  "aluminium",
+  "stainless",
+  "baja_hitam"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.287,
+    -0.0
+   ],
+   "size": [
+    0.52,
+    0.574,
+    0.52
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "comfort": 3
+ },
+ "glb": "/assets/game-glb/architecture/ventilasi_turbin.glb",
+ "thumb": "/assets/thumbnails/architecture/ventilasi_turbin.png",
+ "blend": "/assets/source-blender/architecture/ventilasi_turbin.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2508
+  },
+  {
+   "level": 1,
+   "tris": 1105
+  },
+  {
+   "level": 2,
+   "tris": 386
+  }
+ ],
+ "version": 1
+}

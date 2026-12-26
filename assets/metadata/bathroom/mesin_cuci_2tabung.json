@@ -1,0 +1,148 @@
+{
+ "id": "mesin_cuci_2tabung",
+ "name": "Mesin Cuci Dua Tabung",
+ "pack": "bathroom",
+ "category": "mesin_cuci",
+ "placement": "floor",
+ "dims": [
+  0.7887,
+  0.9682,
+  0.4595
+ ],
+ "bbox": {
+  "min": [
+   -0.38,
+   -0.0032,
+   -0.2395
+  ],
+  "max": [
+   0.4087,
+   0.965,
+   0.22
+  ]
+ },
+ "price": 1850000,
+ "styles": [
+  "minimalis",
+  "kampung"
+ ],
+ "tags": [
+  "cucian",
+  "listrik"
+ ],
+ "materials": [
+  "plastik_putih",
+  "plastik_biru",
+  "stainless",
+  "plastik_hitam",
+  "karet_hitam",
+  "kaca_buram"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.47,
+    -0.0
+   ],
+   "size": [
+    0.76,
+    0.94,
+    0.44
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.22
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "cuci",
+   "actions": [
+    "laundry"
+   ],
+   "pos": [
+    0,
+    0,
+    0.5
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.52
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_tutup_cuci",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.4312
+   ]
+  },
+  {
+   "node": "MOVE_tutup_peras",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.4312
+   ]
+  }
+ ],
+ "utilities": {
+  "watts": 340,
+  "water": true,
+  "drain": true
+ },
+ "effects": {
+  "comfort": 3
+ },
+ "clearance": {
+  "front": 0.6
+ },
+ "glb": "/assets/game-glb/bathroom/mesin_cuci_2tabung.glb",
+ "thumb": "/assets/thumbnails/bathroom/mesin_cuci_2tabung.png",
+ "blend": "/assets/source-blender/bathroom/mesin_cuci_2tabung.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4922
+  },
+  {
+   "level": 1,
+   "tris": 1800
+  },
+  {
+   "level": 2,
+   "tris": 595
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,97 @@
+{
+ "id": "kipas_plafon",
+ "name": "Kipas Plafon Lima Bilah",
+ "pack": "living",
+ "category": "kipas",
+ "placement": "ceiling",
+ "dims": [
+  1.2608,
+  0.6298,
+  1.2001
+ ],
+ "bbox": {
+  "min": [
+   -0.6302,
+   -0.6298,
+   -0.65
+  ],
+  "max": [
+   0.6306,
+   0.0,
+   0.5501
+  ]
+ },
+ "price": 1150000,
+ "styles": [
+  "tropis",
+  "klasik"
+ ],
+ "tags": [
+  "kipas",
+  "pendingin",
+  "lampu",
+  "plafon"
+ ],
+ "materials": [
+  "kuningan",
+  "baja_putih",
+  "plastik_hitam",
+  "lampu_hangat",
+  "kayu_jati"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [
+  {
+   "node": "MOVE_baling",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    6.2832
+   ]
+  }
+ ],
+ "utilities": {
+  "watts": 65,
+  "cooling": 2
+ },
+ "effects": {
+  "comfort": 7,
+  "beauty": 5
+ },
+ "glb": "/assets/game-glb/living/kipas_plafon.glb",
+ "thumb": "/assets/thumbnails/living/kipas_plafon.png",
+ "blend": "/assets/source-blender/living/kipas_plafon.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4568
+  },
+  {
+   "level": 1,
+   "tris": 750
+  },
+  {
+   "level": 2,
+   "tris": 310
+  }
+ ],
+ "version": 1,
+ "light": {
+  "type": "point",
+  "color": "#ffe0b0",
+  "lumens": 1100,
+  "pos": [
+   0,
+   -0.55,
+   0
+  ],
+  "range": 7
+ }
+}

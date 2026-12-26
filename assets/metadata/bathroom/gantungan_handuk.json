@@ -1,0 +1,84 @@
+{
+ "id": "gantungan_handuk",
+ "name": "Gantungan Handuk Papan Jati",
+ "pack": "bathroom",
+ "category": "gantungan",
+ "placement": "wall",
+ "dims": [
+  0.7172,
+  0.7433,
+  0.1259
+ ],
+ "bbox": {
+  "min": [
+   -0.3872,
+   -0.0003,
+   -0.0
+  ],
+  "max": [
+   0.33,
+   0.743,
+   0.1259
+  ]
+ },
+ "price": 185000,
+ "styles": [
+  "tropis",
+  "scandinavian"
+ ],
+ "tags": [
+  "handuk",
+  "jati",
+  "pasang:1.04"
+ ],
+ "materials": [
+  "kayu_jati",
+  "kayu_walnut",
+  "kain_biru",
+  "kain_krem",
+  "kain_putih",
+  "bunga_merah"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.375,
+    0.06
+   ],
+   "size": [
+    0.66,
+    0.75,
+    0.12
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "comfort": 1,
+  "beauty": 3
+ },
+ "clearance": {
+  "front": 0.3
+ },
+ "glb": "/assets/game-glb/bathroom/gantungan_handuk.glb",
+ "thumb": "/assets/thumbnails/bathroom/gantungan_handuk.png",
+ "blend": "/assets/source-blender/bathroom/gantungan_handuk.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3270
+  },
+  {
+   "level": 1,
+   "tris": 1513
+  },
+  {
+   "level": 2,
+   "tris": 905
+  }
+ ],
+ "version": 1
+}

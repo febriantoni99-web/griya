@@ -1,0 +1,75 @@
+{
+ "id": "bank_cabang",
+ "name": "Bank Cabang",
+ "pack": "city",
+ "category": "kantor",
+ "placement": "ground",
+ "dims": [
+  15.6,
+  9.6,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -7.8,
+   0.0,
+   -7.8
+  ],
+  "max": [
+   7.8,
+   9.6,
+   7.8
+  ]
+ },
+ "price": 6500000000,
+ "styles": [
+  "klasik"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "bank",
+  "kantor"
+ ],
+ "materials": [
+  "beton_halus",
+  "granit_abu",
+  "marmer_putih",
+  "cat_krem",
+  "kuningan",
+  "plastik_hitam",
+  "kaca_bening",
+  "kayu_mahoni",
+  "baja_putih",
+  "plastik_biru",
+  "layar",
+  "cat_putih",
+  "aspal",
+  "cat_arang",
+  "daun_tua",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_muda"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/bank_cabang.glb",
+ "thumb": "/assets/thumbnails/city/bank_cabang.png",
+ "blend": "/assets/source-blender/city/bank_cabang.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1826
+  },
+  {
+   "level": 1,
+   "tris": 994
+  },
+  {
+   "level": 2,
+   "tris": 508
+  }
+ ],
+ "version": 1
+}

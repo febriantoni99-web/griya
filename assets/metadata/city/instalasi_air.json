@@ -1,0 +1,77 @@
+{
+ "id": "instalasi_air",
+ "name": "Instalasi Air Bersih",
+ "pack": "city",
+ "category": "utilitas",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  19.0,
+  31.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   0.0,
+   -15.8
+  ],
+  "max": [
+   15.8,
+   19.0,
+   15.8
+  ]
+ },
+ "price": 42000000000,
+ "styles": [
+  "industrial",
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "air",
+  "pengolahan"
+ ],
+ "materials": [
+  "beton_halus",
+  "rumput",
+  "aspal",
+  "air",
+  "baja_hitam",
+  "plastik_biru",
+  "bunga_kuning",
+  "ubin_mosaik_biru",
+  "cat_putih",
+  "genteng_beton",
+  "kayu_putih",
+  "plastik_hitam",
+  "kaca_bening",
+  "baja_putih",
+  "plastik_hijau",
+  "cat_krem",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/instalasi_air.glb",
+ "thumb": "/assets/thumbnails/city/instalasi_air.png",
+ "blend": "/assets/source-blender/city/instalasi_air.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3048
+  },
+  {
+   "level": 1,
+   "tris": 2108
+  },
+  {
+   "level": 2,
+   "tris": 612
+  }
+ ],
+ "version": 1
+}

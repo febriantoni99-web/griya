@@ -1,0 +1,59 @@
+{
+ "id": "videotron_jalan",
+ "name": "Videotron Jalan",
+ "pack": "city",
+ "category": "perlengkapan",
+ "placement": "ground",
+ "dims": [
+  4.8,
+  11.34,
+  1.2
+ ],
+ "bbox": {
+  "min": [
+   -2.4,
+   0.0,
+   -0.6
+  ],
+  "max": [
+   2.4,
+   11.34,
+   0.6
+  ]
+ },
+ "price": 420000000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "kota",
+  "iklan",
+  "lampu"
+ ],
+ "materials": [
+  "granit_abu",
+  "baja_hitam",
+  "kayu_jati",
+  "aluminium",
+  "layar",
+  "plastik_biru",
+  "lampu_hangat",
+  "cat_biru_langit",
+  "ubin_mosaik_biru",
+  "lampu_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/videotron_jalan.glb",
+ "thumb": "/assets/thumbnails/city/videotron_jalan.png",
+ "blend": "/assets/source-blender/city/videotron_jalan.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 414
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,72 @@
+{
+ "id": "rumah_kaca",
+ "name": "Rumah Kaca",
+ "pack": "city",
+ "category": "tani",
+ "placement": "ground",
+ "dims": [
+  15.5,
+  5.145,
+  15.5
+ ],
+ "bbox": {
+  "min": [
+   -7.75,
+   0.0,
+   -7.75
+  ],
+  "max": [
+   7.75,
+   5.145,
+   7.75
+  ]
+ },
+ "price": 950000000,
+ "styles": [
+  "minimalis",
+  "industrial"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "era:kota",
+  "era:metropolitan"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "daun_tua",
+  "kaca_bening",
+  "baja_putih",
+  "daun_hijau",
+  "kayu_pinus",
+  "tanah",
+  "daun_muda",
+  "bunga_merah",
+  "bunga_kuning",
+  "plastik_hijau",
+  "plastik_biru",
+  "kulit_pohon"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/rumah_kaca.glb",
+ "thumb": "/assets/thumbnails/city/rumah_kaca.png",
+ "blend": "/assets/source-blender/city/rumah_kaca.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1248
+  },
+  {
+   "level": 1,
+   "tris": 546
+  },
+  {
+   "level": 2,
+   "tris": 398
+  }
+ ],
+ "version": 1
+}

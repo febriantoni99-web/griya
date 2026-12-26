@@ -1,0 +1,104 @@
+{
+ "id": "kursi_kerja",
+ "name": "Kursi Kerja Putar",
+ "pack": "bedroom",
+ "category": "kursi",
+ "placement": "floor",
+ "dims": [
+  0.651,
+  1.1486,
+  0.5992
+ ],
+ "bbox": {
+  "min": [
+   -0.3255,
+   0.0,
+   -0.3253
+  ],
+  "max": [
+   0.3255,
+   1.1486,
+   0.2739
+  ]
+ },
+ "price": 1250000,
+ "styles": [
+  "minimalis",
+  "industrial"
+ ],
+ "tags": [
+  "duduk",
+  "kerja"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "krom",
+  "karet_hitam",
+  "stainless",
+  "kain_abu"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.55,
+    -0.02
+   ],
+   "size": [
+    0.56,
+    1.1,
+    0.56
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "duduk",
+   "actions": [
+    "sit",
+    "work",
+    "read"
+   ],
+   "pos": [
+    0,
+    0.47,
+    -0.0
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    0.62,
+    0,
+    0
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "kenyamanan": 14,
+  "comfort": 4,
+  "beauty": 2
+ },
+ "clearance": {
+  "front": 0.4
+ },
+ "glb": "/assets/game-glb/bedroom/kursi_kerja.glb",
+ "thumb": "/assets/thumbnails/bedroom/kursi_kerja.png",
+ "blend": "/assets/source-blender/bedroom/kursi_kerja.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 6856
+  },
+  {
+   "level": 1,
+   "tris": 3039
+  },
+  {
+   "level": 2,
+   "tris": 1156
+  }
+ ],
+ "version": 1
+}

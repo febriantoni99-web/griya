@@ -1,0 +1,123 @@
+{
+ "id": "meja_makan_bundar",
+ "name": "Meja Makan Bundar Oak 110 cm",
+ "pack": "kitchen",
+ "category": "meja_makan",
+ "placement": "floor",
+ "dims": [
+  1.1,
+  0.75,
+  1.1
+ ],
+ "bbox": {
+  "min": [
+   -0.55,
+   0.0,
+   -0.55
+  ],
+  "max": [
+   0.55,
+   0.75,
+   0.55
+  ]
+ },
+ "price": 3850000,
+ "styles": [
+  "scandinavian",
+  "klasik"
+ ],
+ "tags": [
+  "makan"
+ ],
+ "materials": [
+  "kayu_oak"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.71,
+    0
+   ],
+   "size": [
+    0.8,
+    0.08,
+    0.8
+   ]
+  },
+  {
+   "center": [
+    0,
+    0.71,
+    0
+   ],
+   "size": [
+    1.08,
+    0.08,
+    0.44
+   ]
+  },
+  {
+   "center": [
+    0,
+    0.71,
+    0
+   ],
+   "size": [
+    0.44,
+    0.08,
+    1.08
+   ]
+  },
+  {
+   "center": [
+    0.0,
+    0.335,
+    -0.0
+   ],
+   "size": [
+    0.3,
+    0.67,
+    0.3
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "comfort": 3,
+  "beauty": 6
+ },
+ "clearance": {
+  "front": 0.6,
+  "back": 0.6
+ },
+ "glb": "/assets/game-glb/kitchen/meja_makan_bundar.glb",
+ "thumb": "/assets/thumbnails/kitchen/meja_makan_bundar.png",
+ "blend": "/assets/source-blender/kitchen/meja_makan_bundar.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2488
+  },
+  {
+   "level": 1,
+   "tris": 1112
+  },
+  {
+   "level": 2,
+   "tris": 387
+  }
+ ],
+ "version": 1,
+ "surfaces": [
+  [
+   -0.38,
+   -0.38,
+   0.38,
+   0.38,
+   0.75
+  ]
+ ]
+}

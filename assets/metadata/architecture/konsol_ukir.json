@@ -1,0 +1,62 @@
+{
+ "id": "konsol_ukir",
+ "name": "Konsol Kayu Ukir",
+ "pack": "architecture",
+ "category": "konsol",
+ "placement": "wall",
+ "dims": [
+  0.13,
+  0.5,
+  0.36
+ ],
+ "bbox": {
+  "min": [
+   -0.065,
+   0.0,
+   -0.0
+  ],
+  "max": [
+   0.065,
+   0.5,
+   0.36
+  ]
+ },
+ "price": 460000,
+ "styles": [
+  "klasik",
+  "tropis"
+ ],
+ "tags": [
+  "konsol",
+  "ukir",
+  "pasang:2.4"
+ ],
+ "materials": [
+  "kayu_jati"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 2
+ },
+ "glb": "/assets/game-glb/architecture/konsol_ukir.glb",
+ "thumb": "/assets/thumbnails/architecture/konsol_ukir.png",
+ "blend": "/assets/source-blender/architecture/konsol_ukir.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1292
+  },
+  {
+   "level": 1,
+   "tris": 572
+  },
+  {
+   "level": 2,
+   "tris": 250
+  }
+ ],
+ "version": 1
+}

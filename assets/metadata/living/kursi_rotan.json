@@ -1,0 +1,120 @@
+{
+ "id": "kursi_rotan",
+ "name": "Kursi Rotan Anyam",
+ "pack": "living",
+ "category": "kursi",
+ "placement": "floor",
+ "dims": [
+  0.7444,
+  0.881,
+  0.6859
+ ],
+ "bbox": {
+  "min": [
+   -0.369,
+   -0.0024,
+   -0.3714
+  ],
+  "max": [
+   0.3754,
+   0.8786,
+   0.3145
+  ]
+ },
+ "price": 1350000,
+ "styles": [
+  "tropis",
+  "kampung",
+  "scandinavian"
+ ],
+ "tags": [
+  "duduk",
+  "kursi",
+  "rotan",
+  "anyaman"
+ ],
+ "materials": [
+  "bambu",
+  "rotan",
+  "kain_krem"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.22,
+    -0.015
+   ],
+   "size": [
+    0.72,
+    0.44,
+    0.66
+   ]
+  },
+  {
+   "center": [
+    0,
+    0.65,
+    -0.3
+   ],
+   "size": [
+    0.66,
+    0.42,
+    0.12
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "duduk_1",
+   "actions": [
+    "sit",
+    "watch_tv",
+    "read",
+    "relax",
+    "chat"
+   ],
+   "pos": [
+    0,
+    0.445,
+    0.03
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    0,
+    0,
+    0.66
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "kenyamanan": 12,
+  "hiburan": 1,
+  "comfort": 5,
+  "beauty": 7
+ },
+ "clearance": {
+  "front": 0.55
+ },
+ "glb": "/assets/game-glb/living/kursi_rotan.glb",
+ "thumb": "/assets/thumbnails/living/kursi_rotan.png",
+ "blend": "/assets/source-blender/living/kursi_rotan.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 11638
+  },
+  {
+   "level": 1,
+   "tris": 5800
+  },
+  {
+   "level": 2,
+   "tris": 3840
+  }
+ ],
+ "version": 1
+}

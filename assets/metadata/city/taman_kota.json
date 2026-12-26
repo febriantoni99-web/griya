@@ -1,0 +1,80 @@
+{
+ "id": "taman_kota",
+ "name": "Taman Kota",
+ "pack": "city",
+ "category": "taman",
+ "placement": "ground",
+ "dims": [
+  47.5,
+  9.9366,
+  47.5
+ ],
+ "bbox": {
+  "min": [
+   -23.75,
+   0.0,
+   -23.75
+  ],
+  "max": [
+   23.75,
+   9.9366,
+   23.75
+  ]
+ },
+ "price": 9500000000,
+ "styles": [
+  "tropis",
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:3x3",
+  "hijau",
+  "era:kota"
+ ],
+ "materials": [
+  "beton_halus",
+  "rumput",
+  "batu_kali",
+  "air",
+  "cat_terakota",
+  "paving",
+  "bunga_kuning",
+  "bunga_merah",
+  "batu_alam",
+  "dek_kayu",
+  "plastik_merah",
+  "kayu_jati",
+  "atap_sirap",
+  "kayu_putih",
+  "kayu_pinus",
+  "cat_putih",
+  "cat_biru_langit",
+  "kulit_pohon",
+  "daun_tua",
+  "daun_hijau",
+  "baja_hitam",
+  "lampu_hangat"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/taman_kota.glb",
+ "thumb": "/assets/thumbnails/city/taman_kota.png",
+ "blend": "/assets/source-blender/city/taman_kota.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4644
+  },
+  {
+   "level": 1,
+   "tris": 2115
+  },
+  {
+   "level": 2,
+   "tris": 887
+  }
+ ],
+ "version": 1
+}

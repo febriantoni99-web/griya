@@ -1,0 +1,110 @@
+{
+ "id": "jendela_papan_kampung",
+ "name": "Jendela Papan Jeruji Kayu",
+ "pack": "architecture",
+ "category": "jendela",
+ "placement": "opening",
+ "dims": [
+  0.8,
+  1.0,
+  0.205
+ ],
+ "bbox": {
+  "min": [
+   -0.4,
+   0.0,
+   -0.085
+  ],
+  "max": [
+   0.4,
+   1.0,
+   0.12
+  ]
+ },
+ "price": 680000,
+ "styles": [
+  "kampung",
+  "tropis"
+ ],
+ "tags": [
+  "jendela",
+  "papan",
+  "jeruji"
+ ],
+ "materials": [
+  "kayu_jati",
+  "baja_hitam",
+  "kayu_pinus"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.5,
+    0.0175
+   ],
+   "size": [
+    0.8,
+    1.0,
+    0.205
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [
+  {
+   "node": "MOVE_daun_kiri",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.8326
+   ]
+  },
+  {
+   "node": "MOVE_daun_kanan",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.8326
+   ]
+  }
+ ],
+ "effects": {
+  "beauty": 2
+ },
+ "glb": "/assets/game-glb/architecture/jendela_papan_kampung.glb",
+ "thumb": "/assets/thumbnails/architecture/jendela_papan_kampung.png",
+ "blend": "/assets/source-blender/architecture/jendela_papan_kampung.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2508
+  },
+  {
+   "level": 1,
+   "tris": 845
+  },
+  {
+   "level": 2,
+   "tris": 366
+  }
+ ],
+ "version": 1,
+ "opening": {
+  "width": 0.8,
+  "height": 1.0,
+  "sill": 0.9,
+  "depth": 0.15
+ }
+}

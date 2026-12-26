@@ -1,0 +1,188 @@
+{
+ "id": "lemari_ukir_3pintu",
+ "name": "Lemari Ukir Mahoni 3 Pintu",
+ "pack": "bedroom",
+ "category": "lemari",
+ "placement": "floor",
+ "dims": [
+  1.688,
+  2.2204,
+  0.6515
+ ],
+ "bbox": {
+  "min": [
+   -0.844,
+   0.0,
+   -0.307
+  ],
+  "max": [
+   0.844,
+   2.2204,
+   0.3445
+  ]
+ },
+ "price": 8650000,
+ "styles": [
+  "klasik",
+  "tropis"
+ ],
+ "tags": [
+  "pakaian",
+  "ukir",
+  "simpan"
+ ],
+ "materials": [
+  "kayu_mahoni",
+  "kayu_pinus",
+  "kuningan",
+  "kain_batik",
+  "krom",
+  "kain_putih",
+  "kain_terakota",
+  "kain_biru",
+  "kain_krem",
+  "kain_hijau",
+  "kain_abu",
+  "cermin"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.995,
+    -0.0
+   ],
+   "size": [
+    1.65,
+    1.99,
+    0.61
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.29
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "buka",
+   "actions": [
+    "open_door"
+   ],
+   "pos": [
+    0,
+    0,
+    0.86
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.9
+   ]
+  },
+  {
+   "id": "bercermin",
+   "actions": [
+    "mirror"
+   ],
+   "pos": [
+    0,
+    0,
+    0.8
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.8
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_pintu_kiri",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.8326
+   ]
+  },
+  {
+   "node": "MOVE_pintu_tengah",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.8326
+   ]
+  },
+  {
+   "node": "MOVE_pintu_kanan",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.8326
+   ]
+  }
+ ],
+ "effects": {
+  "comfort": 5,
+  "beauty": 10
+ },
+ "clearance": {
+  "front": 0.7
+ },
+ "glb": "/assets/game-glb/bedroom/lemari_ukir_3pintu.glb",
+ "thumb": "/assets/thumbnails/bedroom/lemari_ukir_3pintu.png",
+ "blend": "/assets/source-blender/bedroom/lemari_ukir_3pintu.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 11998
+  },
+  {
+   "level": 1,
+   "tris": 3075
+  },
+  {
+   "level": 2,
+   "tris": 1526
+  }
+ ],
+ "version": 1,
+ "previews": [
+  "/assets/previews/bedroom/lemari_ukir_3pintu_depan.png",
+  "/assets/previews/bedroom/lemari_ukir_3pintu_samping.png",
+  "/assets/previews/bedroom/lemari_ukir_3pintu_belakang.png",
+  "/assets/previews/bedroom/lemari_ukir_3pintu_atas.png"
+ ]
+}

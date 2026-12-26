@@ -1,0 +1,69 @@
+{
+ "id": "gapura_kota",
+ "name": "Gapura Kota",
+ "pack": "city",
+ "category": "landmark",
+ "placement": "ground",
+ "dims": [
+  15.5,
+  15.423,
+  15.5
+ ],
+ "bbox": {
+  "min": [
+   -7.75,
+   -0.123,
+   -7.75
+  ],
+  "max": [
+   7.75,
+   15.3,
+   7.75
+  ]
+ },
+ "price": 3500000000,
+ "styles": [
+  "klasik",
+  "tropis"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "gerbang",
+  "era:kota_kecil",
+  "era:kota"
+ ],
+ "materials": [
+  "beton_halus",
+  "batu_alam",
+  "paving",
+  "batu_candi",
+  "bata_merah",
+  "kuningan",
+  "rumput",
+  "lampu_hangat",
+  "bunga_kuning",
+  "bunga_merah"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/gapura_kota.glb",
+ "thumb": "/assets/thumbnails/city/gapura_kota.png",
+ "blend": "/assets/source-blender/city/gapura_kota.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1201
+  },
+  {
+   "level": 1,
+   "tris": 1012
+  },
+  {
+   "level": 2,
+   "tris": 444
+  }
+ ],
+ "version": 1
+}

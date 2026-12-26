@@ -1,0 +1,74 @@
+{
+ "id": "tangga_kolam",
+ "name": "Tangga Kolam Renang",
+ "pack": "outdoor",
+ "category": "kolam",
+ "placement": "ground",
+ "dims": [
+  0.6,
+  1.9439,
+  0.5625
+ ],
+ "bbox": {
+  "min": [
+   -0.3,
+   -1.13,
+   -0.39
+  ],
+  "max": [
+   0.3,
+   0.8139,
+   0.1725
+  ]
+ },
+ "price": 2650000,
+ "styles": [
+  "minimalis",
+  "klasik"
+ ],
+ "tags": [
+  "kolam_renang"
+ ],
+ "materials": [
+  "stainless",
+  "karet_hitam",
+  "krom",
+  "plastik_hitam"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.4,
+    -0.34
+   ],
+   "size": [
+    0.56,
+    0.8,
+    0.12
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {},
+ "glb": "/assets/game-glb/outdoor/tangga_kolam.glb",
+ "thumb": "/assets/thumbnails/outdoor/tangga_kolam.png",
+ "blend": "/assets/source-blender/outdoor/tangga_kolam.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2904
+  },
+  {
+   "level": 1,
+   "tris": 1262
+  },
+  {
+   "level": 2,
+   "tris": 492
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,65 @@
+{
+ "id": "mobil_dinas",
+ "name": "Mobil Dinas",
+ "pack": "vehicle",
+ "category": "mobil",
+ "placement": "ground",
+ "dims": [
+  2.07,
+  1.5,
+  5.0914
+ ],
+ "bbox": {
+  "min": [
+   -1.035,
+   0.0,
+   -2.5808
+  ],
+  "max": [
+   1.035,
+   1.5,
+   2.5106
+  ]
+ },
+ "price": 780000000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "jalan",
+  "pemerintah"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "layar",
+  "karet_hitam",
+  "aluminium",
+  "krom",
+  "lampu_putih",
+  "baja_hitam",
+  "plastik_merah",
+  "plastik_putih",
+  "cermin"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/mobil_dinas.glb",
+ "thumb": "/assets/thumbnails/vehicle/mobil_dinas.png",
+ "blend": "/assets/source-blender/vehicle/mobil_dinas.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2650
+  },
+  {
+   "level": 1,
+   "tris": 1218
+  },
+  {
+   "level": 2,
+   "tris": 270
+  }
+ ],
+ "version": 1
+}

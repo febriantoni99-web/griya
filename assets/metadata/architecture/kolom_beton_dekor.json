@@ -1,0 +1,76 @@
+{
+ "id": "kolom_beton_dekor",
+ "name": "Kolom Beton Umpak",
+ "pack": "architecture",
+ "category": "kolom",
+ "placement": "floor",
+ "dims": [
+  0.38,
+  3.0,
+  0.38
+ ],
+ "bbox": {
+  "min": [
+   -0.19,
+   0.0,
+   -0.19
+  ],
+  "max": [
+   0.19,
+   3.0,
+   0.19
+  ]
+ },
+ "price": 1450000,
+ "styles": [
+  "klasik",
+  "tropis"
+ ],
+ "tags": [
+  "kolom",
+  "beton",
+  "teras"
+ ],
+ "materials": [
+  "granit_abu",
+  "beton_halus"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    1.5,
+    -0.0
+   ],
+   "size": [
+    0.34,
+    3.0,
+    0.34
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 4
+ },
+ "glb": "/assets/game-glb/architecture/kolom_beton_dekor.glb",
+ "thumb": "/assets/thumbnails/architecture/kolom_beton_dekor.png",
+ "blend": "/assets/source-blender/architecture/kolom_beton_dekor.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3544
+  },
+  {
+   "level": 1,
+   "tris": 1586
+  },
+  {
+   "level": 2,
+   "tris": 546
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,113 @@
+{
+ "id": "cermin_berdiri",
+ "name": "Cermin Berdiri Oval",
+ "pack": "bedroom",
+ "category": "cermin",
+ "placement": "floor",
+ "dims": [
+  0.748,
+  1.7113,
+  0.554
+ ],
+ "bbox": {
+  "min": [
+   -0.374,
+   -0.0013,
+   -0.277
+  ],
+  "max": [
+   0.374,
+   1.71,
+   0.277
+  ]
+ },
+ "price": 1350000,
+ "styles": [
+  "klasik",
+  "tropis"
+ ],
+ "tags": [
+  "rias",
+  "cermin"
+ ],
+ "materials": [
+  "kayu_mahoni",
+  "kuningan",
+  "cermin"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.8,
+    -0.0
+   ],
+   "size": [
+    0.72,
+    1.6,
+    0.5
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "bercermin",
+   "actions": [
+    "mirror"
+   ],
+   "pos": [
+    0,
+    0,
+    0.85
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.85
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_kaca",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    -0.2443
+   ]
+  }
+ ],
+ "effects": {
+  "comfort": 1,
+  "beauty": 7
+ },
+ "clearance": {
+  "front": 0.7
+ },
+ "glb": "/assets/game-glb/bedroom/cermin_berdiri.glb",
+ "thumb": "/assets/thumbnails/bedroom/cermin_berdiri.png",
+ "blend": "/assets/source-blender/bedroom/cermin_berdiri.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3824
+  },
+  {
+   "level": 1,
+   "tris": 1180
+  },
+  {
+   "level": 2,
+   "tris": 412
+  }
+ ],
+ "version": 1
+}

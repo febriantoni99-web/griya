@@ -1,0 +1,75 @@
+{
+ "id": "musala",
+ "name": "Musala Kampung",
+ "pack": "city",
+ "category": "ibadah",
+ "placement": "ground",
+ "dims": [
+  15.5027,
+  11.669,
+  15.5
+ ],
+ "bbox": {
+  "min": [
+   -7.75,
+   -0.069,
+   -7.75
+  ],
+  "max": [
+   7.7527,
+   11.6,
+   7.75
+  ]
+ },
+ "price": 320000000,
+ "styles": [
+  "kampung",
+  "tropis"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "era:kampung"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "rumput",
+  "ubin_putih_60",
+  "cat_putih",
+  "ubin_mosaik_biru",
+  "plastik_hijau",
+  "kayu_jati",
+  "baja_hitam",
+  "kaca_bening",
+  "genteng_tanah",
+  "kayu_putih",
+  "kuningan",
+  "baja_putih",
+  "aluminium",
+  "kulit_pohon",
+  "daun_hijau",
+  "bunga_kuning"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/musala.glb",
+ "thumb": "/assets/thumbnails/city/musala.png",
+ "blend": "/assets/source-blender/city/musala.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1232
+  },
+  {
+   "level": 1,
+   "tris": 639
+  },
+  {
+   "level": 2,
+   "tris": 495
+  }
+ ],
+ "version": 1
+}

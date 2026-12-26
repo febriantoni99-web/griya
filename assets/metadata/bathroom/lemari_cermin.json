@@ -1,0 +1,155 @@
+{
+ "id": "lemari_cermin",
+ "name": "Lemari Cermin Dinding Berlampu",
+ "pack": "bathroom",
+ "category": "cermin",
+ "placement": "wall",
+ "dims": [
+  0.7,
+  0.69,
+  0.185
+ ],
+ "bbox": {
+  "min": [
+   -0.35,
+   0.0,
+   -0.0
+  ],
+  "max": [
+   0.35,
+   0.69,
+   0.185
+  ]
+ },
+ "price": 1650000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "simpan",
+  "rias",
+  "pasang:1.2"
+ ],
+ "materials": [
+  "kayu_putih",
+  "kaca_bening",
+  "aluminium",
+  "lampu_putih",
+  "plastik_biru",
+  "kertas",
+  "plastik_putih",
+  "plastik_hijau",
+  "plastik_merah",
+  "kaca_buram",
+  "kuningan",
+  "bunga_kuning",
+  "kain_putih",
+  "kain_krem",
+  "bunga_putih",
+  "teraso",
+  "cermin",
+  "krom"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.345,
+    0.0925
+   ],
+   "size": [
+    0.7,
+    0.69,
+    0.185
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "bercermin",
+   "actions": [
+    "mirror"
+   ],
+   "pos": [
+    0.0,
+    -1.2,
+    0.72
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0.0,
+    -1.2,
+    0.72
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_pintu_kiri",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.7453
+   ]
+  },
+  {
+   "node": "MOVE_pintu_kanan",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.7453
+   ]
+  }
+ ],
+ "utilities": {
+  "watts": 12
+ },
+ "effects": {
+  "comfort": 3,
+  "beauty": 5
+ },
+ "clearance": {
+  "front": 0.5
+ },
+ "glb": "/assets/game-glb/bathroom/lemari_cermin.glb",
+ "thumb": "/assets/thumbnails/bathroom/lemari_cermin.png",
+ "blend": "/assets/source-blender/bathroom/lemari_cermin.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3472
+  },
+  {
+   "level": 1,
+   "tris": 1317
+  },
+  {
+   "level": 2,
+   "tris": 590
+  }
+ ],
+ "version": 1,
+ "light": {
+  "type": "point",
+  "color": "#f4f8ff",
+  "lumens": 450,
+  "pos": [
+   0,
+   0.63,
+   0.22
+  ],
+  "range": 3
+ }
+}

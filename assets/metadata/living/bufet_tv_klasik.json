@@ -1,0 +1,166 @@
+{
+ "id": "bufet_tv_klasik",
+ "name": "Bufet TV Ukir Mahoni",
+ "pack": "living",
+ "category": "bufet",
+ "placement": "floor",
+ "dims": [
+  1.8,
+  0.66,
+  0.484
+ ],
+ "bbox": {
+  "min": [
+   -0.9,
+   0.0,
+   -0.24
+  ],
+  "max": [
+   0.9,
+   0.66,
+   0.244
+  ]
+ },
+ "price": 5600000,
+ "styles": [
+  "klasik"
+ ],
+ "tags": [
+  "rak",
+  "bufet",
+  "tv",
+  "penyimpanan",
+  "ukir"
+ ],
+ "materials": [
+  "kayu_mahoni",
+  "kuningan",
+  "kayu_pinus"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.33,
+    -0.0
+   ],
+   "size": [
+    1.8,
+    0.66,
+    0.48
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.24
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [],
+ "movingParts": [
+  {
+   "node": "MOVE_pintu_kiri",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.7453
+   ]
+  },
+  {
+   "node": "MOVE_pintu_kanan",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.7453
+   ]
+  },
+  {
+   "node": "MOVE_laci_kiri",
+   "type": "slide",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "range": [
+    0,
+    0.271
+   ]
+  },
+  {
+   "node": "MOVE_laci_kanan",
+   "type": "slide",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "range": [
+    0,
+    0.271
+   ]
+  }
+ ],
+ "effects": {
+  "comfort": 2,
+  "beauty": 11
+ },
+ "clearance": {
+  "front": 0.55
+ },
+ "glb": "/assets/game-glb/living/bufet_tv_klasik.glb",
+ "thumb": "/assets/thumbnails/living/bufet_tv_klasik.png",
+ "blend": "/assets/source-blender/living/bufet_tv_klasik.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 8472
+  },
+  {
+   "level": 1,
+   "tris": 1604
+  },
+  {
+   "level": 2,
+   "tris": 762
+  }
+ ],
+ "version": 1,
+ "surfaces": [
+  [
+   -0.87,
+   -0.21,
+   0.87,
+   0.21,
+   0.66
+  ],
+  [
+   -0.33,
+   -0.18,
+   0.33,
+   0.19,
+   0.314
+  ]
+ ]
+}

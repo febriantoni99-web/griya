@@ -1,0 +1,105 @@
+{
+ "id": "rak_tanaman_tingkat",
+ "name": "Rak Tanaman Tiga Tingkat",
+ "pack": "outdoor",
+ "category": "tanaman_pot",
+ "placement": "floor",
+ "dims": [
+  0.9977,
+  1.1547,
+  0.8986
+ ],
+ "bbox": {
+  "min": [
+   -0.5187,
+   -0.01,
+   -0.4485
+  ],
+  "max": [
+   0.479,
+   1.1447,
+   0.4501
+  ]
+ },
+ "price": 785000,
+ "styles": [
+  "scandinavian",
+  "tropis"
+ ],
+ "tags": [
+  "tanaman",
+  "pot",
+  "rak",
+  "indoor"
+ ],
+ "materials": [
+  "kayu_oak",
+  "cat_terakota",
+  "tanah",
+  "keramik_putih",
+  "beton_halus",
+  "daun_muda",
+  "daun_hijau",
+  "bunga_kuning",
+  "kulit_pohon",
+  "daun_tua",
+  "bunga_merah"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.525,
+    -0.0
+   ],
+   "size": [
+    0.96,
+    1.05,
+    0.74
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "rawat",
+   "actions": [
+    "garden"
+   ],
+   "pos": [
+    0,
+    0,
+    0.72
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.72
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "beauty": 8
+ },
+ "glb": "/assets/game-glb/outdoor/rak_tanaman_tingkat.glb",
+ "thumb": "/assets/thumbnails/outdoor/rak_tanaman_tingkat.png",
+ "blend": "/assets/source-blender/outdoor/rak_tanaman_tingkat.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 6592
+  },
+  {
+   "level": 1,
+   "tris": 3076
+  },
+  {
+   "level": 2,
+   "tris": 1931
+  }
+ ],
+ "version": 1
+}

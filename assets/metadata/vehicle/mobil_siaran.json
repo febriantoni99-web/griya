@@ -1,0 +1,65 @@
+{
+ "id": "mobil_siaran",
+ "name": "Mobil Siaran",
+ "pack": "vehicle",
+ "category": "layanan",
+ "placement": "ground",
+ "dims": [
+  2.403,
+  4.84,
+  5.844
+ ],
+ "bbox": {
+  "min": [
+   -1.2015,
+   0.0,
+   -2.877
+  ],
+  "max": [
+   1.2015,
+   4.84,
+   2.967
+  ]
+ },
+ "price": 890000000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "jalan",
+  "media"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "cat_putih",
+  "karet_hitam",
+  "aluminium",
+  "plastik_biru",
+  "plastik_merah",
+  "krom",
+  "plastik_putih",
+  "lampu_putih",
+  "cermin"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/mobil_siaran.glb",
+ "thumb": "/assets/thumbnails/vehicle/mobil_siaran.png",
+ "blend": "/assets/source-blender/vehicle/mobil_siaran.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3154
+  },
+  {
+   "level": 1,
+   "tris": 1213
+  },
+  {
+   "level": 2,
+   "tris": 324
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,96 @@
+{
+ "id": "lampu_meja_gerabah",
+ "name": "Lampu Meja Gerabah",
+ "pack": "living",
+ "category": "lampu",
+ "placement": "surface",
+ "dims": [
+  0.304,
+  0.4426,
+  0.304
+ ],
+ "bbox": {
+  "min": [
+   -0.152,
+   0.0,
+   -0.152
+  ],
+  "max": [
+   0.152,
+   0.4426,
+   0.152
+  ]
+ },
+ "price": 285000,
+ "styles": [
+  "tropis",
+  "klasik",
+  "scandinavian"
+ ],
+ "tags": [
+  "lampu",
+  "penerangan",
+  "gerabah"
+ ],
+ "materials": [
+  "cat_terakota",
+  "kuningan",
+  "kain_krem",
+  "kain_terakota",
+  "lampu_hangat",
+  "karet_hitam"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.22,
+    -0.0
+   ],
+   "size": [
+    0.17,
+    0.44,
+    0.17
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "utilities": {
+  "watts": 7
+ },
+ "effects": {
+  "comfort": 2,
+  "beauty": 5
+ },
+ "glb": "/assets/game-glb/living/lampu_meja_gerabah.glb",
+ "thumb": "/assets/thumbnails/living/lampu_meja_gerabah.png",
+ "blend": "/assets/source-blender/living/lampu_meja_gerabah.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2656
+  },
+  {
+   "level": 1,
+   "tris": 1240
+  },
+  {
+   "level": 2,
+   "tris": 682
+  }
+ ],
+ "version": 1,
+ "light": {
+  "type": "point",
+  "color": "#ffd59a",
+  "lumens": 470,
+  "pos": [
+   0,
+   0.37,
+   0
+  ],
+  "range": 4
+ }
+}

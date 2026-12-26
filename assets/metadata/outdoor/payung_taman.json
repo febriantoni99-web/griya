@@ -1,0 +1,80 @@
+{
+ "id": "payung_taman",
+ "name": "Payung Taman",
+ "pack": "outdoor",
+ "category": "payung",
+ "placement": "ground",
+ "dims": [
+  2.676,
+  2.648,
+  2.676
+ ],
+ "bbox": {
+  "min": [
+   -1.338,
+   0.0,
+   -1.338
+  ],
+  "max": [
+   1.338,
+   2.648,
+   1.338
+  ]
+ },
+ "price": 875000,
+ "styles": [
+  "tropis",
+  "minimalis"
+ ],
+ "tags": [
+  "taman",
+  "peneduh"
+ ],
+ "materials": [
+  "beton_halus",
+  "kayu_jati",
+  "stainless",
+  "kain_terakota",
+  "kuningan",
+  "kain_krem"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.95,
+    -0.0
+   ],
+   "size": [
+    0.5,
+    1.9,
+    0.5
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 4,
+  "comfort": 3
+ },
+ "glb": "/assets/game-glb/outdoor/payung_taman.glb",
+ "thumb": "/assets/thumbnails/outdoor/payung_taman.png",
+ "blend": "/assets/source-blender/outdoor/payung_taman.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2450
+  },
+  {
+   "level": 1,
+   "tris": 1058
+  },
+  {
+   "level": 2,
+   "tris": 489
+  }
+ ],
+ "version": 1
+}

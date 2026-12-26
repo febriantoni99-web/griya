@@ -1,0 +1,78 @@
+{
+ "id": "pusat_kebugaran",
+ "name": "Pusat Kebugaran",
+ "pack": "city",
+ "category": "niaga",
+ "placement": "ground",
+ "dims": [
+  15.6,
+  10.87,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -7.8,
+   0.0,
+   -7.8
+  ],
+  "max": [
+   7.8,
+   10.87,
+   7.8
+  ]
+ },
+ "price": 4200000000,
+ "styles": [
+  "industrial",
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "olahraga",
+  "gym"
+ ],
+ "materials": [
+  "beton_halus",
+  "ubin_abu_60",
+  "cat_arang",
+  "kain_biru",
+  "kaca_bening",
+  "aluminium",
+  "plastik_hitam",
+  "plastik_merah",
+  "kayu_pinus",
+  "plastik_biru",
+  "plastik_hijau",
+  "bunga_kuning",
+  "cat_putih",
+  "baja_hitam",
+  "stainless",
+  "baja_putih",
+  "ubin_tegel_merah",
+  "aspal",
+  "kulit_pohon",
+  "daun_hijau"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/pusat_kebugaran.glb",
+ "thumb": "/assets/thumbnails/city/pusat_kebugaran.png",
+ "blend": "/assets/source-blender/city/pusat_kebugaran.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1457
+  },
+  {
+   "level": 1,
+   "tris": 1013
+  },
+  {
+   "level": 2,
+   "tris": 388
+  }
+ ],
+ "version": 1
+}

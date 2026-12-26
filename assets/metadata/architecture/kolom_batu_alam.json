@@ -1,0 +1,79 @@
+{
+ "id": "kolom_batu_alam",
+ "name": "Kolom Batu Susun",
+ "pack": "architecture",
+ "category": "kolom",
+ "placement": "floor",
+ "dims": [
+  0.48,
+  3.0,
+  0.48
+ ],
+ "bbox": {
+  "min": [
+   -0.24,
+   0.0,
+   -0.24
+  ],
+  "max": [
+   0.24,
+   3.0,
+   0.24
+  ]
+ },
+ "price": 2900000,
+ "styles": [
+  "tropis",
+  "minimalis",
+  "kampung"
+ ],
+ "tags": [
+  "kolom",
+  "batu",
+  "teras"
+ ],
+ "materials": [
+  "beton_halus",
+  "beton_ekspos",
+  "batu_kali",
+  "granit_abu"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    1.5,
+    -0.0
+   ],
+   "size": [
+    0.44,
+    3.0,
+    0.44
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 6
+ },
+ "glb": "/assets/game-glb/architecture/kolom_batu_alam.glb",
+ "thumb": "/assets/thumbnails/architecture/kolom_batu_alam.png",
+ "blend": "/assets/source-blender/architecture/kolom_batu_alam.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 7596
+  },
+  {
+   "level": 1,
+   "tris": 3084
+  },
+  {
+   "level": 2,
+   "tris": 2052
+  }
+ ],
+ "version": 1
+}

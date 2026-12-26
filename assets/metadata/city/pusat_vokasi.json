@@ -1,0 +1,78 @@
+{
+ "id": "pusat_vokasi",
+ "name": "Pusat Vokasi",
+ "pack": "city",
+ "category": "layanan",
+ "placement": "ground",
+ "dims": [
+  31.5,
+  12.34,
+  15.5
+ ],
+ "bbox": {
+  "min": [
+   -15.75,
+   0.0,
+   -7.75
+  ],
+  "max": [
+   15.75,
+   12.34,
+   7.75
+  ]
+ },
+ "price": 8800000000,
+ "styles": [
+  "industrial",
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:2x1",
+  "pendidikan",
+  "era:kota_kecil",
+  "era:kota"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "rumput",
+  "cat_abu",
+  "atap_spandek",
+  "baja_hitam",
+  "kaca_bening",
+  "bunga_kuning",
+  "plastik_hitam",
+  "cat_terakota",
+  "cat_putih",
+  "kayu_putih",
+  "plastik_biru",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua",
+  "aluminium",
+  "kain_putih",
+  "plastik_merah"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/pusat_vokasi.glb",
+ "thumb": "/assets/thumbnails/city/pusat_vokasi.png",
+ "blend": "/assets/source-blender/city/pusat_vokasi.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1281
+  },
+  {
+   "level": 1,
+   "tris": 593
+  },
+  {
+   "level": 2,
+   "tris": 450
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,66 @@
+{
+ "id": "truk_boks",
+ "name": "Truk Boks",
+ "pack": "vehicle",
+ "category": "niaga",
+ "placement": "ground",
+ "dims": [
+  2.455,
+  2.95,
+  6.314
+ ],
+ "bbox": {
+  "min": [
+   -1.2275,
+   0.0,
+   -3.187
+  ],
+  "max": [
+   1.2275,
+   2.95,
+   3.127
+  ]
+ },
+ "price": 395000000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "jalan",
+  "niaga"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "cat_putih",
+  "lampu_putih",
+  "krom",
+  "cermin",
+  "plastik_putih",
+  "karet_hitam",
+  "aluminium",
+  "baja_hitam",
+  "plastik_biru",
+  "plastik_merah"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/truk_boks.glb",
+ "thumb": "/assets/thumbnails/vehicle/truk_boks.png",
+ "blend": "/assets/source-blender/vehicle/truk_boks.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3630
+  },
+  {
+   "level": 1,
+   "tris": 1402
+  },
+  {
+   "level": 2,
+   "tris": 298
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,110 @@
+{
+ "id": "kursi_makan_jati",
+ "name": "Kursi Makan Jati",
+ "pack": "kitchen",
+ "category": "kursi_makan",
+ "placement": "floor",
+ "dims": [
+  0.44,
+  0.885,
+  0.5321
+ ],
+ "bbox": {
+  "min": [
+   -0.22,
+   0.0,
+   -0.2936
+  ],
+  "max": [
+   0.22,
+   0.885,
+   0.2385
+  ]
+ },
+ "price": 725000,
+ "styles": [
+  "tropis",
+  "klasik"
+ ],
+ "tags": [
+  "makan",
+  "duduk",
+  "jati"
+ ],
+ "materials": [
+  "kayu_jati",
+  "kayu_walnut"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.225,
+    0.005
+   ],
+   "size": [
+    0.44,
+    0.45,
+    0.46
+   ]
+  },
+  {
+   "center": [
+    0,
+    0.67,
+    -0.235
+   ],
+   "size": [
+    0.42,
+    0.44,
+    0.09
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "duduk",
+   "actions": [
+    "sit",
+    "eat"
+   ],
+   "pos": [
+    0,
+    0.442,
+    0.02
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    0,
+    0,
+    -0.56
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "kenyamanan": 8,
+  "comfort": 2,
+  "beauty": 2
+ },
+ "glb": "/assets/game-glb/kitchen/kursi_makan_jati.glb",
+ "thumb": "/assets/thumbnails/kitchen/kursi_makan_jati.png",
+ "blend": "/assets/source-blender/kitchen/kursi_makan_jati.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3558
+  },
+  {
+   "level": 1,
+   "tris": 1562
+  },
+  {
+   "level": 2,
+   "tris": 630
+  }
+ ],
+ "version": 1
+}

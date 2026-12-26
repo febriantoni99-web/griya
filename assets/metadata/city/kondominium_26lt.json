@@ -1,0 +1,76 @@
+{
+ "id": "kondominium_26lt",
+ "name": "Kondominium Taman Langit",
+ "pack": "city",
+ "category": "hunian",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  91.2,
+  31.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   0.0,
+   -15.8
+  ],
+  "max": [
+   15.8,
+   91.2,
+   15.8
+  ]
+ },
+ "price": 390000000000,
+ "styles": [
+  "tropis",
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "apartemen",
+  "hunian",
+  "menara",
+  "hijau"
+ ],
+ "materials": [
+  "beton_halus",
+  "ubin_abu_60",
+  "batu_alam",
+  "plastik_hitam",
+  "kaca_bening",
+  "kayu_jati",
+  "dek_kayu",
+  "cat_putih",
+  "daun_hijau",
+  "daun_muda",
+  "daun_tua",
+  "cat_arang",
+  "rumput",
+  "kulit_pohon",
+  "lampu_hangat",
+  "air"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/kondominium_26lt.glb",
+ "thumb": "/assets/thumbnails/city/kondominium_26lt.png",
+ "blend": "/assets/source-blender/city/kondominium_26lt.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 5350
+  },
+  {
+   "level": 1,
+   "tris": 4164
+  },
+  {
+   "level": 2,
+   "tris": 888
+  }
+ ],
+ "version": 1
+}

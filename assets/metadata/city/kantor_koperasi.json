@@ -1,0 +1,81 @@
+{
+ "id": "kantor_koperasi",
+ "name": "Kantor Koperasi",
+ "pack": "city",
+ "category": "kantor",
+ "placement": "ground",
+ "dims": [
+  15.6,
+  8.0139,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -7.8,
+   -0.0633,
+   -7.8
+  ],
+  "max": [
+   7.8,
+   7.9506,
+   7.8
+  ]
+ },
+ "price": 2600000000,
+ "styles": [
+  "kampung",
+  "tropis"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "kantor",
+  "koperasi",
+  "simpan pinjam"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "cat_hijau_sage",
+  "ubin_tegel_merah",
+  "kayu_jati",
+  "plastik_hitam",
+  "kaca_bening",
+  "cat_putih",
+  "batu_candi",
+  "genteng_tanah",
+  "kayu_putih",
+  "plastik_hijau",
+  "baja_putih",
+  "plastik_merah",
+  "kertas",
+  "kayu_pinus",
+  "batu_kali",
+  "rumput",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_muda",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/kantor_koperasi.glb",
+ "thumb": "/assets/thumbnails/city/kantor_koperasi.png",
+ "blend": "/assets/source-blender/city/kantor_koperasi.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1442
+  },
+  {
+   "level": 1,
+   "tris": 641
+  },
+  {
+   "level": 2,
+   "tris": 475
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,78 @@
+{
+ "id": "menara_hunian_38",
+ "name": "Menara Hunian Tiga Puluh Delapan",
+ "pack": "city",
+ "category": "hunian",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  136.4668,
+  31.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   0.0,
+   -15.8
+  ],
+  "max": [
+   15.8,
+   136.4668,
+   15.8
+  ]
+ },
+ "price": 720000000000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "apartemen",
+  "hunian",
+  "menara"
+ ],
+ "materials": [
+  "beton_halus",
+  "ubin_abu_60",
+  "cat_putih",
+  "plastik_hitam",
+  "kaca_bening",
+  "paving",
+  "air",
+  "daun_hijau",
+  "daun_muda",
+  "kain_biru",
+  "cat_arang",
+  "cat_abu",
+  "baja_putih",
+  "plastik_merah",
+  "kayu_jati",
+  "lampu_hangat",
+  "rumput",
+  "kulit_pohon",
+  "daun_tua",
+  "batu_alam"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/menara_hunian_38.glb",
+ "thumb": "/assets/thumbnails/city/menara_hunian_38.png",
+ "blend": "/assets/source-blender/city/menara_hunian_38.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4158
+  },
+  {
+   "level": 1,
+   "tris": 2072
+  },
+  {
+   "level": 2,
+   "tris": 864
+  }
+ ],
+ "version": 1
+}

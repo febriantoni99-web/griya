@@ -1,0 +1,120 @@
+{
+ "id": "peti_kayu",
+ "name": "Peti Kayu Jati Berlapis Kuningan",
+ "pack": "bedroom",
+ "category": "peti",
+ "placement": "floor",
+ "dims": [
+  1.0408,
+  0.5338,
+  0.5337
+ ],
+ "bbox": {
+  "min": [
+   -0.5204,
+   0.0,
+   -0.262
+  ],
+  "max": [
+   0.5204,
+   0.5338,
+   0.2717
+  ]
+ },
+ "price": 1450000,
+ "styles": [
+  "klasik",
+  "kampung",
+  "tropis"
+ ],
+ "tags": [
+  "simpan",
+  "jati",
+  "antik"
+ ],
+ "materials": [
+  "kayu_jati",
+  "kayu_pinus",
+  "kuningan",
+  "karet_hitam",
+  "kain_batik",
+  "kain_krem",
+  "kain_putih",
+  "kain_terakota"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.265,
+    -0.0
+   ],
+   "size": [
+    0.98,
+    0.53,
+    0.5
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "buka",
+   "actions": [
+    "open_door"
+   ],
+   "pos": [
+    0,
+    0,
+    0.62
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.62
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_tutup",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.3963
+   ]
+  }
+ ],
+ "effects": {
+  "comfort": 2,
+  "beauty": 7
+ },
+ "clearance": {
+  "front": 0.5
+ },
+ "glb": "/assets/game-glb/bedroom/peti_kayu.glb",
+ "thumb": "/assets/thumbnails/bedroom/peti_kayu.png",
+ "blend": "/assets/source-blender/bedroom/peti_kayu.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 8012
+  },
+  {
+   "level": 1,
+   "tris": 2404
+  },
+  {
+   "level": 2,
+   "tris": 1270
+  }
+ ],
+ "version": 1
+}

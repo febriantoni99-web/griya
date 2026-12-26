@@ -1,0 +1,157 @@
+{
+ "id": "pemanas_air",
+ "name": "Pemanas Air Tabung & Shower Tangan",
+ "pack": "bathroom",
+ "category": "shower",
+ "placement": "wall",
+ "dims": [
+  0.62,
+  1.1508,
+  0.405
+ ],
+ "bbox": {
+  "min": [
+   -0.31,
+   0.0062,
+   -0.0
+  ],
+  "max": [
+   0.31,
+   1.157,
+   0.405
+  ]
+ },
+ "price": 2750000,
+ "styles": [
+  "minimalis",
+  "industrial"
+ ],
+ "tags": [
+  "mandi",
+  "air panas",
+  "listrik",
+  "pasang:0.95"
+ ],
+ "materials": [
+  "baja_putih",
+  "stainless",
+  "baja_hitam",
+  "plastik_hitam",
+  "krom",
+  "plastik_merah",
+  "lampu_hangat",
+  "plastik_hijau",
+  "kuningan",
+  "plastik_biru",
+  "plastik_putih"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.98,
+    0.19
+   ],
+   "size": [
+    0.62,
+    0.36,
+    0.38
+   ]
+  },
+  {
+   "center": [
+    0,
+    0.43,
+    0.06
+   ],
+   "size": [
+    0.3,
+    0.3,
+    0.12
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "listrik",
+   "type": "power",
+   "pos": [
+    -0.27,
+    0.7,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "air",
+   "type": "water",
+   "pos": [
+    0.075,
+    0.4,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "mandi",
+   "actions": [
+    "shower"
+   ],
+   "pos": [
+    0.0,
+    -0.95,
+    0.61
+   ],
+   "facing": 0.0,
+   "pose": "stand",
+   "approach": [
+    0.0,
+    -0.95,
+    0.61
+   ]
+  }
+ ],
+ "movingParts": [],
+ "utilities": {
+  "watts": 350,
+  "water": true,
+  "drain": true
+ },
+ "effects": {
+  "kebersihan": 68,
+  "kenyamanan": 14,
+  "comfort": 7,
+  "beauty": 2
+ },
+ "clearance": {
+  "front": 0.8
+ },
+ "glb": "/assets/game-glb/bathroom/pemanas_air.glb",
+ "thumb": "/assets/thumbnails/bathroom/pemanas_air.png",
+ "blend": "/assets/source-blender/bathroom/pemanas_air.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 5020
+  },
+  {
+   "level": 1,
+   "tris": 2232
+  },
+  {
+   "level": 2,
+   "tris": 769
+  }
+ ],
+ "version": 1
+}

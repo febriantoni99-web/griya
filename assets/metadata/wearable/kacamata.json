@@ -1,0 +1,48 @@
+{
+ "id": "kacamata",
+ "name": "Kacamata",
+ "pack": "wearable",
+ "category": "wajah",
+ "placement": "ground",
+ "dims": [
+  0.1712,
+  0.0392,
+  0.1315
+ ],
+ "bbox": {
+  "min": [
+   -0.0856,
+   -0.0216,
+   -0.0956
+  ],
+  "max": [
+   0.0856,
+   0.0176,
+   0.0359
+  ]
+ },
+ "price": 165000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "kaca_bening",
+  "plastik_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/kacamata.glb",
+ "thumb": "/assets/thumbnails/wearable/kacamata.png",
+ "blend": "/assets/source-blender/wearable/kacamata.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 496
+  }
+ ],
+ "version": 1
+}

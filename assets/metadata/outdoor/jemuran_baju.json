@@ -1,0 +1,106 @@
+{
+ "id": "jemuran_baju",
+ "name": "Jemuran Baju Lipat",
+ "pack": "outdoor",
+ "category": "jemuran",
+ "placement": "ground",
+ "dims": [
+  1.586,
+  1.4455,
+  0.756
+ ],
+ "bbox": {
+  "min": [
+   -0.793,
+   0.0,
+   -0.378
+  ],
+  "max": [
+   0.793,
+   1.4455,
+   0.378
+  ]
+ },
+ "price": 325000,
+ "styles": [
+  "kampung",
+  "minimalis"
+ ],
+ "tags": [
+  "cuci",
+  "jemur"
+ ],
+ "materials": [
+  "stainless",
+  "plastik_hitam",
+  "kain_batik",
+  "kain_putih",
+  "kain_terakota",
+  "kain_biru",
+  "plastik_biru",
+  "kain_krem",
+  "kain_hijau",
+  "plastik_merah",
+  "kain_abu"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.725,
+    -0.0
+   ],
+   "size": [
+    1.6,
+    1.45,
+    0.74
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "jemur",
+   "actions": [
+    "laundry"
+   ],
+   "pos": [
+    0,
+    0,
+    0.72
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.72
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "kebersihan": 3
+ },
+ "clearance": {
+  "front": 0.6
+ },
+ "glb": "/assets/game-glb/outdoor/jemuran_baju.glb",
+ "thumb": "/assets/thumbnails/outdoor/jemuran_baju.png",
+ "blend": "/assets/source-blender/outdoor/jemuran_baju.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3834
+  },
+  {
+   "level": 1,
+   "tris": 1958
+  },
+  {
+   "level": 2,
+   "tris": 1488
+  }
+ ],
+ "version": 1
+}

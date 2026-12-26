@@ -1,0 +1,71 @@
+{
+ "id": "skylight_kubah",
+ "name": "Skylight Kubah",
+ "pack": "architecture",
+ "category": "skylight",
+ "placement": "floor",
+ "dims": [
+  1.16,
+  0.4927,
+  1.16
+ ],
+ "bbox": {
+  "min": [
+   -0.58,
+   -0.0,
+   -0.58
+  ],
+  "max": [
+   0.58,
+   0.4927,
+   0.58
+  ]
+ },
+ "price": 3600000,
+ "styles": [
+  "minimalis",
+  "scandinavian"
+ ],
+ "tags": [
+  "skylight",
+  "atap",
+  "cahaya"
+ ],
+ "materials": [
+  "beton_halus",
+  "aluminium",
+  "kaca_buram",
+  "karet_hitam",
+  "stainless"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.2463,
+    -0.0
+   ],
+   "size": [
+    1.16,
+    0.4927,
+    1.16
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 4
+ },
+ "glb": "/assets/game-glb/architecture/skylight_kubah.glb",
+ "thumb": "/assets/thumbnails/architecture/skylight_kubah.png",
+ "blend": "/assets/source-blender/architecture/skylight_kubah.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1098
+  }
+ ],
+ "version": 1
+}

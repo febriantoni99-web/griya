@@ -1,0 +1,138 @@
+{
+ "id": "pintu_minimalis_alur",
+ "name": "Pintu Minimalis Alur Mendatar",
+ "pack": "architecture",
+ "category": "pintu",
+ "placement": "opening",
+ "dims": [
+  0.8,
+  2.1,
+  0.218
+ ],
+ "bbox": {
+  "min": [
+   -0.4,
+   0.0,
+   -0.133
+  ],
+  "max": [
+   0.4,
+   2.1,
+   0.085
+  ]
+ },
+ "price": 2700000,
+ "styles": [
+  "minimalis",
+  "scandinavian"
+ ],
+ "tags": [
+  "pintu",
+  "walnut",
+  "kamar"
+ ],
+ "materials": [
+  "kayu_walnut",
+  "aluminium",
+  "baja_hitam"
+ ],
+ "colliders": [
+  {
+   "center": [
+    -0.379,
+    1.05,
+    0
+   ],
+   "size": [
+    0.042,
+    2.1,
+    0.17
+   ]
+  },
+  {
+   "center": [
+    0.379,
+    1.05,
+    0
+   ],
+   "size": [
+    0.042,
+    2.1,
+    0.17
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "lewat",
+   "actions": [
+    "open_door"
+   ],
+   "pos": [
+    0,
+    0,
+    0.6
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.6
+   ]
+  },
+  {
+   "id": "lewat_dalam",
+   "actions": [
+    "open_door"
+   ],
+   "pos": [
+    0,
+    0,
+    -0.6
+   ],
+   "facing": 0.0,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    -0.6
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_daun",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.6581
+   ]
+  }
+ ],
+ "effects": {
+  "beauty": 3
+ },
+ "glb": "/assets/game-glb/architecture/pintu_minimalis_alur.glb",
+ "thumb": "/assets/thumbnails/architecture/pintu_minimalis_alur.png",
+ "blend": "/assets/source-blender/architecture/pintu_minimalis_alur.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1884
+  }
+ ],
+ "version": 1,
+ "opening": {
+  "width": 0.8,
+  "height": 2.1,
+  "sill": 0,
+  "depth": 0.15
+ }
+}

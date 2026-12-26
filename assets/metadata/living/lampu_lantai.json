@@ -1,0 +1,97 @@
+{
+ "id": "lampu_lantai",
+ "name": "Lampu Lantai Tripod Jati",
+ "pack": "living",
+ "category": "lampu",
+ "placement": "floor",
+ "dims": [
+  0.487,
+  1.5038,
+  0.521
+ ],
+ "bbox": {
+  "min": [
+   -0.2435,
+   -0.0001,
+   -0.303
+  ],
+  "max": [
+   0.2435,
+   1.5037,
+   0.218
+  ]
+ },
+ "price": 685000,
+ "styles": [
+  "scandinavian",
+  "tropis",
+  "minimalis"
+ ],
+ "tags": [
+  "lampu",
+  "penerangan"
+ ],
+ "materials": [
+  "kayu_jati",
+  "kuningan",
+  "kain_krem",
+  "rotan",
+  "lampu_hangat",
+  "karet_hitam",
+  "plastik_hitam",
+  "plastik_putih"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.75,
+    0
+   ],
+   "size": [
+    0.3,
+    1.5,
+    0.3
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "utilities": {
+  "watts": 9
+ },
+ "effects": {
+  "comfort": 2,
+  "beauty": 5
+ },
+ "glb": "/assets/game-glb/living/lampu_lantai.glb",
+ "thumb": "/assets/thumbnails/living/lampu_lantai.png",
+ "blend": "/assets/source-blender/living/lampu_lantai.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4252
+  },
+  {
+   "level": 1,
+   "tris": 1888
+  },
+  {
+   "level": 2,
+   "tris": 682
+  }
+ ],
+ "version": 1,
+ "light": {
+  "type": "point",
+  "color": "#ffd9a0",
+  "lumens": 806,
+  "pos": [
+   0,
+   1.36,
+   0
+  ],
+  "range": 6
+ }
+}

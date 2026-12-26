@@ -1,0 +1,80 @@
+{
+ "id": "bengkel_motor",
+ "name": "Bengkel Motor",
+ "pack": "city",
+ "category": "niaga",
+ "placement": "ground",
+ "dims": [
+  15.6,
+  6.85,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -7.8,
+   0.0,
+   -7.8
+  ],
+  "max": [
+   7.8,
+   6.85,
+   7.8
+  ]
+ },
+ "price": 900000000,
+ "styles": [
+  "industrial",
+  "kampung"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "bengkel",
+  "motor"
+ ],
+ "materials": [
+  "beton_halus",
+  "beton_ekspos",
+  "cat_abu",
+  "cat_terakota",
+  "plastik_hitam",
+  "kaca_bening",
+  "baja_putih",
+  "kayu_putih",
+  "granit_abu",
+  "atap_spandek",
+  "plastik_merah",
+  "cat_putih",
+  "bunga_kuning",
+  "aluminium",
+  "plastik_biru",
+  "plastik_hijau",
+  "karet_hitam",
+  "baja_hitam",
+  "aspal",
+  "cat_arang",
+  "kulit_pohon",
+  "daun_hijau"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/bengkel_motor.glb",
+ "thumb": "/assets/thumbnails/city/bengkel_motor.png",
+ "blend": "/assets/source-blender/city/bengkel_motor.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1987
+  },
+  {
+   "level": 1,
+   "tris": 1534
+  },
+  {
+   "level": 2,
+   "tris": 378
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Griya",
+  "short_name": "Griya",
+  "description": "Simulator kehidupan, pembangun rumah, dan pembangun kota bernuansa Indonesia",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#24352c",
+  "theme_color": "#12231c",
+  "icons": [
+    {
+      "src": "./ikon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./ikon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+ "id": "mobil_damkar",
+ "name": "Mobil Pemadam Kebakaran",
+ "pack": "vehicle",
+ "category": "layanan",
+ "placement": "ground",
+ "dims": [
+  2.845,
+  3.2879,
+  8.144
+ ],
+ "bbox": {
+  "min": [
+   -1.4225,
+   0.0,
+   -4.067
+  ],
+  "max": [
+   1.4225,
+   3.2879,
+   4.077
+  ]
+ },
+ "price": 2450000000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "jalan",
+  "darurat"
+ ],
+ "materials": [
+  "plastik_putih",
+  "plastik_merah",
+  "plastik_hitam",
+  "lampu_putih",
+  "krom",
+  "cermin",
+  "karet_hitam",
+  "aluminium",
+  "baja_hitam",
+  "bunga_kuning",
+  "plastik_biru"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/mobil_damkar.glb",
+ "thumb": "/assets/thumbnails/vehicle/mobil_damkar.png",
+ "blend": "/assets/source-blender/vehicle/mobil_damkar.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3754
+  },
+  {
+   "level": 1,
+   "tris": 1582
+  },
+  {
+   "level": 2,
+   "tris": 332
+  }
+ ],
+ "version": 1
+}

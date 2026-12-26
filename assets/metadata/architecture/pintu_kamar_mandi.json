@@ -1,0 +1,141 @@
+{
+ "id": "pintu_kamar_mandi",
+ "name": "Pintu Kamar Mandi PVC",
+ "pack": "architecture",
+ "category": "pintu",
+ "placement": "opening",
+ "dims": [
+  0.75,
+  2.05,
+  0.231
+ ],
+ "bbox": {
+  "min": [
+   -0.375,
+   0.0,
+   -0.146
+  ],
+  "max": [
+   0.375,
+   2.05,
+   0.085
+  ]
+ },
+ "price": 950000,
+ "styles": [
+  "minimalis",
+  "scandinavian"
+ ],
+ "tags": [
+  "pintu",
+  "kamar mandi",
+  "pvc"
+ ],
+ "materials": [
+  "aluminium",
+  "granit_abu",
+  "stainless",
+  "plastik_putih",
+  "kaca_buram",
+  "plastik_hijau"
+ ],
+ "colliders": [
+  {
+   "center": [
+    -0.354,
+    1.025,
+    0
+   ],
+   "size": [
+    0.042,
+    2.05,
+    0.17
+   ]
+  },
+  {
+   "center": [
+    0.354,
+    1.025,
+    0
+   ],
+   "size": [
+    0.042,
+    2.05,
+    0.17
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "lewat",
+   "actions": [
+    "open_door"
+   ],
+   "pos": [
+    0,
+    0,
+    0.6
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.6
+   ]
+  },
+  {
+   "id": "lewat_dalam",
+   "actions": [
+    "open_door"
+   ],
+   "pos": [
+    0,
+    0,
+    -0.6
+   ],
+   "facing": 0.0,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    -0.6
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_daun",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.6581
+   ]
+  }
+ ],
+ "effects": {
+  "beauty": 1
+ },
+ "glb": "/assets/game-glb/architecture/pintu_kamar_mandi.glb",
+ "thumb": "/assets/thumbnails/architecture/pintu_kamar_mandi.png",
+ "blend": "/assets/source-blender/architecture/pintu_kamar_mandi.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3336
+  }
+ ],
+ "version": 1,
+ "opening": {
+  "width": 0.75,
+  "height": 2.05,
+  "sill": 0,
+  "depth": 0.15
+ }
+}

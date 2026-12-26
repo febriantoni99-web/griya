@@ -1,0 +1,91 @@
+{
+ "id": "ac_split",
+ "name": "AC Split 1 PK",
+ "pack": "outdoor",
+ "category": "pendingin",
+ "placement": "wall",
+ "dims": [
+  0.86,
+  0.2931,
+  0.2066
+ ],
+ "bbox": {
+  "min": [
+   -0.43,
+   0.0005,
+   -0.0
+  ],
+  "max": [
+   0.43,
+   0.2936,
+   0.2066
+  ]
+ },
+ "price": 3950000,
+ "styles": [
+  "minimalis",
+  "scandinavian"
+ ],
+ "tags": [
+  "elektronik",
+  "pasang:2.2"
+ ],
+ "materials": [
+  "plastik_putih",
+  "plastik_hitam",
+  "baja_hitam",
+  "layar",
+  "lampu_putih",
+  "plastik_hijau"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.145,
+    0.105
+   ],
+   "size": [
+    0.86,
+    0.29,
+    0.21
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "listrik",
+   "type": "listrik",
+   "pos": [
+    0.38,
+    0.2,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [],
+ "movingParts": [],
+ "utilities": {
+  "watts": 780,
+  "cooling": 7
+ },
+ "effects": {
+  "kenyamanan": 4,
+  "comfort": 10
+ },
+ "glb": "/assets/game-glb/outdoor/ac_split.glb",
+ "thumb": "/assets/thumbnails/outdoor/ac_split.png",
+ "blend": "/assets/source-blender/outdoor/ac_split.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1100
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,49 @@
+{
+ "id": "spatula",
+ "name": "Spatula",
+ "pack": "wearable",
+ "category": "tangan",
+ "placement": "ground",
+ "dims": [
+  0.082,
+  0.0435,
+  0.368
+ ],
+ "bbox": {
+  "min": [
+   -0.041,
+   -0.013,
+   -0.1
+  ],
+  "max": [
+   0.041,
+   0.0305,
+   0.268
+  ]
+ },
+ "price": 35000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "kayu_jati",
+  "stainless",
+  "plastik_hitam",
+  "krom"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/spatula.glb",
+ "thumb": "/assets/thumbnails/wearable/spatula.png",
+ "blend": "/assets/source-blender/wearable/spatula.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 160
+  }
+ ],
+ "version": 1
+}

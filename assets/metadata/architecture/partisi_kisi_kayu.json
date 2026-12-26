@@ -1,0 +1,70 @@
+{
+ "id": "partisi_kisi_kayu",
+ "name": "Partisi Kisi Bilah Kayu",
+ "pack": "architecture",
+ "category": "partisi",
+ "placement": "floor",
+ "dims": [
+  1.5,
+  2.7,
+  0.1
+ ],
+ "bbox": {
+  "min": [
+   -0.75,
+   0.0,
+   -0.05
+  ],
+  "max": [
+   0.75,
+   2.7,
+   0.05
+  ]
+ },
+ "price": 2400000,
+ "styles": [
+  "minimalis",
+  "scandinavian",
+  "tropis"
+ ],
+ "tags": [
+  "partisi",
+  "penyekat",
+  "kisi",
+  "oak"
+ ],
+ "materials": [
+  "kayu_oak",
+  "baja_hitam"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    1.35,
+    -0.0
+   ],
+   "size": [
+    1.5,
+    2.7,
+    0.1
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 5
+ },
+ "glb": "/assets/game-glb/architecture/partisi_kisi_kayu.glb",
+ "thumb": "/assets/thumbnails/architecture/partisi_kisi_kayu.png",
+ "blend": "/assets/source-blender/architecture/partisi_kisi_kayu.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 980
+  }
+ ],
+ "version": 1
+}

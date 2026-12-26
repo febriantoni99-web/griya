@@ -1,0 +1,158 @@
+{
+ "id": "pintu_bovenlicht",
+ "name": "Pintu Jati Bovenlicht Kipas",
+ "pack": "architecture",
+ "category": "pintu",
+ "placement": "opening",
+ "dims": [
+  0.95,
+  2.7,
+  0.2255
+ ],
+ "bbox": {
+  "min": [
+   -0.475,
+   0.0,
+   -0.1405
+  ],
+  "max": [
+   0.475,
+   2.7,
+   0.085
+  ]
+ },
+ "price": 5400000,
+ "styles": [
+  "klasik",
+  "tropis",
+  "kampung"
+ ],
+ "tags": [
+  "pintu",
+  "jati",
+  "boven",
+  "kolonial"
+ ],
+ "materials": [
+  "kayu_jati",
+  "granit_abu",
+  "kaca_buram",
+  "kuningan",
+  "kaca_bening",
+  "stainless",
+  "baja_hitam"
+ ],
+ "colliders": [
+  {
+   "center": [
+    -0.446,
+    1.35,
+    0
+   ],
+   "size": [
+    0.058,
+    2.7,
+    0.17
+   ]
+  },
+  {
+   "center": [
+    0.446,
+    1.35,
+    0
+   ],
+   "size": [
+    0.058,
+    2.7,
+    0.17
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "lewat",
+   "actions": [
+    "open_door"
+   ],
+   "pos": [
+    0,
+    0,
+    0.6
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.6
+   ]
+  },
+  {
+   "id": "lewat_dalam",
+   "actions": [
+    "open_door"
+   ],
+   "pos": [
+    0,
+    0,
+    -0.6
+   ],
+   "facing": 0.0,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    -0.6
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_daun",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.6581
+   ]
+  }
+ ],
+ "effects": {
+  "beauty": 7
+ },
+ "glb": "/assets/game-glb/architecture/pintu_bovenlicht.glb",
+ "thumb": "/assets/thumbnails/architecture/pintu_bovenlicht.png",
+ "blend": "/assets/source-blender/architecture/pintu_bovenlicht.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3668
+  },
+  {
+   "level": 1,
+   "tris": 692
+  },
+  {
+   "level": 2,
+   "tris": 320
+  }
+ ],
+ "version": 1,
+ "previews": [
+  "/assets/previews/architecture/pintu_bovenlicht_depan.png",
+  "/assets/previews/architecture/pintu_bovenlicht_samping.png",
+  "/assets/previews/architecture/pintu_bovenlicht_belakang.png",
+  "/assets/previews/architecture/pintu_bovenlicht_atas.png"
+ ],
+ "opening": {
+  "width": 0.95,
+  "height": 2.7,
+  "sill": 0,
+  "depth": 0.15
+ }
+}

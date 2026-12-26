@@ -1,0 +1,86 @@
+{
+ "id": "jendela_bay",
+ "name": "Jendela Bay Bangku Baca",
+ "pack": "architecture",
+ "category": "jendela",
+ "placement": "opening",
+ "dims": [
+  1.8,
+  1.65,
+  0.72
+ ],
+ "bbox": {
+  "min": [
+   -0.9,
+   0.0,
+   -0.185
+  ],
+  "max": [
+   0.9,
+   1.65,
+   0.535
+  ]
+ },
+ "price": 7200000,
+ "styles": [
+  "klasik",
+  "scandinavian"
+ ],
+ "tags": [
+  "jendela",
+  "bay",
+  "menjorok",
+  "bangku"
+ ],
+ "materials": [
+  "kayu_putih",
+  "genteng_beton",
+  "kaca_bening",
+  "kain_krem"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.825,
+    0.175
+   ],
+   "size": [
+    1.8,
+    1.65,
+    0.72
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 9,
+  "comfort": 3
+ },
+ "glb": "/assets/game-glb/architecture/jendela_bay.glb",
+ "thumb": "/assets/thumbnails/architecture/jendela_bay.png",
+ "blend": "/assets/source-blender/architecture/jendela_bay.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1760
+  },
+  {
+   "level": 1,
+   "tris": 788
+  },
+  {
+   "level": 2,
+   "tris": 458
+  }
+ ],
+ "version": 1,
+ "opening": {
+  "width": 1.8,
+  "height": 1.65,
+  "sill": 0.45,
+  "depth": 0.15
+ }
+}

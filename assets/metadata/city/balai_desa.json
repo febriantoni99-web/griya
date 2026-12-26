@@ -1,0 +1,77 @@
+{
+ "id": "balai_desa",
+ "name": "Balai Desa",
+ "pack": "city",
+ "category": "pemerintahan",
+ "placement": "ground",
+ "dims": [
+  15.5098,
+  7.0694,
+  15.5
+ ],
+ "bbox": {
+  "min": [
+   -7.7572,
+   0.0,
+   -7.75
+  ],
+  "max": [
+   7.7526,
+   7.0694,
+   7.75
+  ]
+ },
+ "price": 650000000,
+ "styles": [
+  "kampung",
+  "klasik"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "era:kampung"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "rumput",
+  "batu_kali",
+  "ubin_tegel_merah",
+  "kayu_jati",
+  "kayu_mahoni",
+  "genteng_tanah",
+  "kayu_putih",
+  "cat_krem",
+  "kayu_walnut",
+  "baja_hitam",
+  "kaca_bening",
+  "aluminium",
+  "kain_putih",
+  "plastik_merah",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua",
+  "bunga_merah"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/balai_desa.glb",
+ "thumb": "/assets/thumbnails/city/balai_desa.png",
+ "blend": "/assets/source-blender/city/balai_desa.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1242
+  },
+  {
+   "level": 1,
+   "tris": 810
+  },
+  {
+   "level": 2,
+   "tris": 499
+  }
+ ],
+ "version": 1
+}

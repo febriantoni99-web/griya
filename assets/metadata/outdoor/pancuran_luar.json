@@ -1,0 +1,128 @@
+{
+ "id": "pancuran_luar",
+ "name": "Pancuran Mandi Luar",
+ "pack": "outdoor",
+ "category": "shower_luar",
+ "placement": "ground",
+ "dims": [
+  1.05,
+  2.2379,
+  1.05
+ ],
+ "bbox": {
+  "min": [
+   -0.525,
+   0.0,
+   -0.525
+  ],
+  "max": [
+   0.525,
+   2.2379,
+   0.525
+  ]
+ },
+ "price": 3150000,
+ "styles": [
+  "tropis",
+  "minimalis"
+ ],
+ "tags": [
+  "mandi",
+  "kolam",
+  "taman"
+ ],
+ "materials": [
+  "koral",
+  "beton_halus",
+  "dek_kayu",
+  "kayu_jati",
+  "stainless",
+  "plastik_hitam",
+  "plastik_merah",
+  "plastik_biru",
+  "kaca_buram",
+  "kain_hijau",
+  "kain_putih"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    1.1,
+    -0.42
+   ],
+   "size": [
+    0.98,
+    2.2,
+    0.1
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "air",
+   "type": "air",
+   "pos": [
+    0.0,
+    0.95,
+    -0.42
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "mandi",
+   "actions": [
+    "shower"
+   ],
+   "pos": [
+    0,
+    0.088,
+    0.04
+   ],
+   "facing": 0.0,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.82
+   ]
+  }
+ ],
+ "movingParts": [],
+ "utilities": {
+  "water": true,
+  "drain": true
+ },
+ "effects": {
+  "kebersihan": 6,
+  "comfort": 3,
+  "beauty": 4
+ },
+ "clearance": {
+  "front": 0.6
+ },
+ "glb": "/assets/game-glb/outdoor/pancuran_luar.glb",
+ "thumb": "/assets/thumbnails/outdoor/pancuran_luar.png",
+ "blend": "/assets/source-blender/outdoor/pancuran_luar.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4484
+  },
+  {
+   "level": 1,
+   "tris": 1996
+  },
+  {
+   "level": 2,
+   "tris": 892
+  }
+ ],
+ "version": 1
+}

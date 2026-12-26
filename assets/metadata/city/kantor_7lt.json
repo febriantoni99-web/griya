@@ -1,0 +1,76 @@
+{
+ "id": "kantor_7lt",
+ "name": "Kantor Tujuh Lantai",
+ "pack": "city",
+ "category": "kantor",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  29.4,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   0.0,
+   -7.8
+  ],
+  "max": [
+   15.8,
+   29.4,
+   7.8
+  ]
+ },
+ "price": 62000000000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:2x1",
+  "kantor",
+  "gedung"
+ ],
+ "materials": [
+  "beton_halus",
+  "ubin_abu_60",
+  "granit_abu",
+  "plastik_hitam",
+  "kaca_bening",
+  "cat_putih",
+  "aluminium",
+  "cat_terakota",
+  "kain_biru",
+  "baja_putih",
+  "beton_ekspos",
+  "stainless",
+  "rumput",
+  "daun_hijau",
+  "lampu_hangat",
+  "aspal",
+  "cat_arang",
+  "kulit_pohon",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/kantor_7lt.glb",
+ "thumb": "/assets/thumbnails/city/kantor_7lt.png",
+ "blend": "/assets/source-blender/city/kantor_7lt.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1362
+  },
+  {
+   "level": 1,
+   "tris": 959
+  },
+  {
+   "level": 2,
+   "tris": 802
+  }
+ ],
+ "version": 1
+}

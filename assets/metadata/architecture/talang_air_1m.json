@@ -1,0 +1,55 @@
+{
+ "id": "talang_air_1m",
+ "name": "Talang Air Setengah Bulat 1 m",
+ "pack": "architecture",
+ "category": "talang",
+ "placement": "wall",
+ "dims": [
+  1.0,
+  0.135,
+  0.17
+ ],
+ "bbox": {
+  "min": [
+   -0.5,
+   0.005,
+   -0.0
+  ],
+  "max": [
+   0.5,
+   0.14,
+   0.17
+  ]
+ },
+ "price": 95000,
+ "styles": [
+  "minimalis",
+  "kampung",
+  "klasik"
+ ],
+ "tags": [
+  "talang",
+  "atap",
+  "modul",
+  "pasang:2.55"
+ ],
+ "materials": [
+  "baja_putih",
+  "baja_hitam",
+  "stainless"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/architecture/talang_air_1m.glb",
+ "thumb": "/assets/thumbnails/architecture/talang_air_1m.png",
+ "blend": "/assets/source-blender/architecture/talang_air_1m.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 548
+  }
+ ],
+ "version": 1
+}

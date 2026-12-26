@@ -1,0 +1,107 @@
+{
+ "id": "kursi_berjemur",
+ "name": "Kursi Berjemur Jati",
+ "pack": "outdoor",
+ "category": "kursi_taman",
+ "placement": "ground",
+ "dims": [
+  0.666,
+  0.8912,
+  1.92
+ ],
+ "bbox": {
+  "min": [
+   -0.333,
+   -0.003,
+   -0.96
+  ],
+  "max": [
+   0.333,
+   0.8882,
+   0.96
+  ]
+ },
+ "price": 1850000,
+ "styles": [
+  "tropis",
+  "minimalis"
+ ],
+ "tags": [
+  "duduk",
+  "taman",
+  "kolam"
+ ],
+ "materials": [
+  "kayu_jati",
+  "karet_hitam",
+  "stainless",
+  "kain_krem",
+  "kain_biru"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.25,
+    -0.0
+   ],
+   "size": [
+    0.66,
+    0.5,
+    1.92
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "rebah",
+   "actions": [
+    "relax",
+    "nap",
+    "read"
+   ],
+   "pos": [
+    0,
+    0.415,
+    -0.0
+   ],
+   "facing": 0.0,
+   "pose": "lie",
+   "approach": [
+    -0.72,
+    0,
+    0.1
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "kenyamanan": 14,
+  "energi": 2,
+  "comfort": 6,
+  "beauty": 3
+ },
+ "clearance": {
+  "left": 0.5,
+  "right": 0.5
+ },
+ "glb": "/assets/game-glb/outdoor/kursi_berjemur.glb",
+ "thumb": "/assets/thumbnails/outdoor/kursi_berjemur.png",
+ "blend": "/assets/source-blender/outdoor/kursi_berjemur.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 5380
+  },
+  {
+   "level": 1,
+   "tris": 2388
+  },
+  {
+   "level": 2,
+   "tris": 850
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,66 @@
+{
+ "id": "bus_sekolah",
+ "name": "Bus Sekolah",
+ "pack": "vehicle",
+ "category": "umum",
+ "placement": "ground",
+ "dims": [
+  2.776,
+  2.86,
+  8.334
+ ],
+ "bbox": {
+  "min": [
+   -1.388,
+   0.0,
+   -4.082
+  ],
+  "max": [
+   1.388,
+   2.86,
+   4.252
+  ]
+ },
+ "price": 890000000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "jalan",
+  "umum",
+  "pendidikan"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "bunga_kuning",
+  "karet_hitam",
+  "aluminium",
+  "lampu_putih",
+  "krom",
+  "lampu_hangat",
+  "plastik_merah",
+  "plastik_putih",
+  "cermin"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/bus_sekolah.glb",
+ "thumb": "/assets/thumbnails/vehicle/bus_sekolah.png",
+ "blend": "/assets/source-blender/vehicle/bus_sekolah.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3746
+  },
+  {
+   "level": 1,
+   "tris": 1826
+  },
+  {
+   "level": 2,
+   "tris": 294
+  }
+ ],
+ "version": 1
+}

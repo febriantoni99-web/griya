@@ -1,0 +1,163 @@
+{
+ "id": "lemari_2pintu",
+ "name": "Lemari Pakaian Jati 2 Pintu",
+ "pack": "bedroom",
+ "category": "lemari",
+ "placement": "floor",
+ "dims": [
+  1.168,
+  1.978,
+  0.652
+ ],
+ "bbox": {
+  "min": [
+   -0.584,
+   0.0,
+   -0.314
+  ],
+  "max": [
+   0.584,
+   1.978,
+   0.338
+  ]
+ },
+ "price": 4750000,
+ "styles": [
+  "tropis",
+  "klasik"
+ ],
+ "tags": [
+  "pakaian",
+  "jati",
+  "simpan"
+ ],
+ "materials": [
+  "kayu_jati",
+  "kayu_pinus",
+  "stainless",
+  "kain_batik",
+  "krom",
+  "kain_putih",
+  "kain_biru",
+  "kain_terakota",
+  "kain_abu",
+  "kain_krem",
+  "kain_hijau",
+  "rotan",
+  "kayu_walnut",
+  "kuningan",
+  "plastik_hitam"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.989,
+    0.012
+   ],
+   "size": [
+    1.1,
+    1.978,
+    0.59
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.28
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "buka",
+   "actions": [
+    "open_door"
+   ],
+   "pos": [
+    0,
+    0,
+    0.92
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.92
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_pintu_kiri",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.9548
+   ]
+  },
+  {
+   "node": "MOVE_pintu_kanan",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.9548
+   ]
+  }
+ ],
+ "effects": {
+  "comfort": 3,
+  "beauty": 5
+ },
+ "clearance": {
+  "front": 0.75
+ },
+ "glb": "/assets/game-glb/bedroom/lemari_2pintu.glb",
+ "thumb": "/assets/thumbnails/bedroom/lemari_2pintu.png",
+ "blend": "/assets/source-blender/bedroom/lemari_2pintu.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 10196
+  },
+  {
+   "level": 1,
+   "tris": 2600
+  },
+  {
+   "level": 2,
+   "tris": 1304
+  }
+ ],
+ "version": 1,
+ "surfaces": [
+  [
+   -0.55,
+   -0.28,
+   0.55,
+   0.28,
+   1.978
+  ]
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "id": "ipal",
+ "name": "Instalasi Pengolahan Air Limbah",
+ "pack": "city",
+ "category": "utilitas",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  8.6,
+  31.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   -0.15,
+   -15.8
+  ],
+  "max": [
+   15.8,
+   8.45,
+   15.8
+  ]
+ },
+ "price": 38000000000,
+ "styles": [
+  "minimalis",
+  "tropis"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "air",
+  "limbah",
+  "hijau"
+ ],
+ "materials": [
+  "batu_kali",
+  "rumput",
+  "beton_halus",
+  "ubin_mosaik_biru",
+  "bunga_kuning",
+  "bunga_putih",
+  "plastik_hijau",
+  "air",
+  "cat_hijau_sage",
+  "baja_hitam",
+  "cat_putih",
+  "plastik_hitam",
+  "kaca_bening",
+  "kayu_putih",
+  "kayu_jati",
+  "daun_hijau",
+  "daun_muda",
+  "bunga_merah",
+  "paving",
+  "kulit_pohon",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/ipal.glb",
+ "thumb": "/assets/thumbnails/city/ipal.png",
+ "blend": "/assets/source-blender/city/ipal.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3309
+  },
+  {
+   "level": 1,
+   "tris": 2398
+  },
+  {
+   "level": 2,
+   "tris": 623
+  }
+ ],
+ "version": 1
+}

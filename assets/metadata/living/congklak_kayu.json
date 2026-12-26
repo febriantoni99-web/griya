@@ -1,0 +1,98 @@
+{
+ "id": "congklak_kayu",
+ "name": "Congklak Kayu Ukir",
+ "pack": "living",
+ "category": "permainan",
+ "placement": "surface",
+ "dims": [
+  0.8726,
+  0.1326,
+  0.1848
+ ],
+ "bbox": {
+  "min": [
+   -0.4363,
+   0.0,
+   -0.0924
+  ],
+  "max": [
+   0.4363,
+   0.1326,
+   0.0924
+  ]
+ },
+ "price": 185000,
+ "styles": [
+  "tropis",
+  "kampung",
+  "klasik"
+ ],
+ "tags": [
+  "congklak",
+  "permainan",
+  "kayu",
+  "hiburan"
+ ],
+ "materials": [
+  "kayu_mahoni",
+  "kain_putih"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.05,
+    -0.0
+   ],
+   "size": [
+    0.8,
+    0.1,
+    0.18
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "main",
+   "actions": [
+    "play"
+   ],
+   "pos": [
+    0,
+    0,
+    0.72
+   ],
+   "facing": 3.1416,
+   "pose": "squat",
+   "approach": [
+    0,
+    0,
+    0.72
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "hiburan": 14,
+  "beauty": 5
+ },
+ "glb": "/assets/game-glb/living/congklak_kayu.glb",
+ "thumb": "/assets/thumbnails/living/congklak_kayu.png",
+ "blend": "/assets/source-blender/living/congklak_kayu.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 6716
+  },
+  {
+   "level": 1,
+   "tris": 2982
+  },
+  {
+   "level": 2,
+   "tris": 2002
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,49 @@
+{
+ "id": "topi_bisbol",
+ "name": "Topi Bisbol",
+ "pack": "wearable",
+ "category": "kepala",
+ "placement": "ground",
+ "dims": [
+  0.1942,
+  0.1278,
+  0.314
+ ],
+ "bbox": {
+  "min": [
+   -0.0971,
+   -0.106,
+   -0.119
+  ],
+  "max": [
+   0.0971,
+   0.0218,
+   0.195
+  ]
+ },
+ "price": 75000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "plastik_biru",
+  "plastik_merah",
+  "cat_abu",
+  "plastik_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/topi_bisbol.glb",
+ "thumb": "/assets/thumbnails/wearable/topi_bisbol.png",
+ "blend": "/assets/source-blender/wearable/topi_bisbol.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 532
+  }
+ ],
+ "version": 1
+}

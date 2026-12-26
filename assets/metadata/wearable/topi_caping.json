@@ -1,0 +1,48 @@
+{
+ "id": "topi_caping",
+ "name": "Caping",
+ "pack": "wearable",
+ "category": "kepala",
+ "placement": "ground",
+ "dims": [
+  0.506,
+  0.3053,
+  0.506
+ ],
+ "bbox": {
+  "min": [
+   -0.253,
+   -0.2523,
+   -0.253
+  ],
+  "max": [
+   0.253,
+   0.053,
+   0.253
+  ]
+ },
+ "price": 35000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "bambu",
+  "rotan",
+  "kain_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/topi_caping.glb",
+ "thumb": "/assets/thumbnails/wearable/topi_caping.png",
+ "blend": "/assets/source-blender/wearable/topi_caping.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 868
+  }
+ ],
+ "version": 1
+}

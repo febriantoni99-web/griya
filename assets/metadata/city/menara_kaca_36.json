@@ -1,0 +1,74 @@
+{
+ "id": "menara_kaca_36",
+ "name": "Menara Kaca Tiga Puluh Enam",
+ "pack": "city",
+ "category": "kantor",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  142.1396,
+  31.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   -0.1396,
+   -15.8
+  ],
+  "max": [
+   15.8,
+   142.0,
+   15.8
+  ]
+ },
+ "price": 880000000000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "kantor",
+  "menara",
+  "pencakar langit"
+ ],
+ "materials": [
+  "beton_halus",
+  "ubin_abu_60",
+  "kaca_bening",
+  "kain_biru",
+  "aluminium",
+  "cat_arang",
+  "plastik_hitam",
+  "cat_putih",
+  "lampu_hangat",
+  "lampu_putih",
+  "granit_abu",
+  "air",
+  "rumput",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/menara_kaca_36.glb",
+ "thumb": "/assets/thumbnails/city/menara_kaca_36.png",
+ "blend": "/assets/source-blender/city/menara_kaca_36.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2861
+  },
+  {
+   "level": 1,
+   "tris": 2128
+  },
+  {
+   "level": 2,
+   "tris": 840
+  }
+ ],
+ "version": 1
+}

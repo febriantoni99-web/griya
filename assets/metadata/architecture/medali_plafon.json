@@ -1,0 +1,62 @@
+{
+ "id": "medali_plafon",
+ "name": "Medali Plafon Padma",
+ "pack": "architecture",
+ "category": "lis",
+ "placement": "ceiling",
+ "dims": [
+  0.72,
+  0.0368,
+  0.72
+ ],
+ "bbox": {
+  "min": [
+   -0.36,
+   -0.0368,
+   -0.36
+  ],
+  "max": [
+   0.36,
+   0.0,
+   0.36
+  ]
+ },
+ "price": 390000,
+ "styles": [
+  "klasik"
+ ],
+ "tags": [
+  "plafon",
+  "medali",
+  "gypsum"
+ ],
+ "materials": [
+  "cat_putih",
+  "kuningan"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 3
+ },
+ "glb": "/assets/game-glb/architecture/medali_plafon.glb",
+ "thumb": "/assets/thumbnails/architecture/medali_plafon.png",
+ "blend": "/assets/source-blender/architecture/medali_plafon.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4378
+  },
+  {
+   "level": 1,
+   "tris": 1900
+  },
+  {
+   "level": 2,
+   "tris": 828
+  }
+ ],
+ "version": 1
+}

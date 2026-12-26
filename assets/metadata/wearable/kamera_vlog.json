@@ -1,0 +1,51 @@
+{
+ "id": "kamera_vlog",
+ "name": "Kamera Vlog",
+ "pack": "wearable",
+ "category": "tangan",
+ "placement": "ground",
+ "dims": [
+  0.1925,
+  0.154,
+  0.292
+ ],
+ "bbox": {
+  "min": [
+   -0.059,
+   -0.018,
+   -0.09
+  ],
+  "max": [
+   0.1335,
+   0.136,
+   0.202
+  ]
+ },
+ "price": 4500000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "karet_hitam",
+  "plastik_hitam",
+  "cat_abu",
+  "krom",
+  "layar",
+  "plastik_merah"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/kamera_vlog.glb",
+ "thumb": "/assets/thumbnails/wearable/kamera_vlog.png",
+ "blend": "/assets/source-blender/wearable/kamera_vlog.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 792
+  }
+ ],
+ "version": 1
+}

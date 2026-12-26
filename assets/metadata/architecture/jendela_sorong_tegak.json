@@ -1,0 +1,89 @@
+{
+ "id": "jendela_sorong_tegak",
+ "name": "Jendela Sorong Tegak",
+ "pack": "architecture",
+ "category": "jendela",
+ "placement": "opening",
+ "dims": [
+  0.8,
+  1.4,
+  0.21
+ ],
+ "bbox": {
+  "min": [
+   -0.4,
+   0.0,
+   -0.085
+  ],
+  "max": [
+   0.4,
+   1.4,
+   0.125
+  ]
+ },
+ "price": 2100000,
+ "styles": [
+  "klasik",
+  "scandinavian"
+ ],
+ "tags": [
+  "jendela",
+  "sorong",
+  "sash"
+ ],
+ "materials": [
+  "kayu_putih",
+  "kaca_bening",
+  "kuningan"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.7,
+    0.02
+   ],
+   "size": [
+    0.8,
+    1.4,
+    0.21
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [
+  {
+   "node": "MOVE_daun_bawah",
+   "type": "slide",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0,
+    0.589
+   ]
+  }
+ ],
+ "effects": {
+  "beauty": 4
+ },
+ "glb": "/assets/game-glb/architecture/jendela_sorong_tegak.glb",
+ "thumb": "/assets/thumbnails/architecture/jendela_sorong_tegak.png",
+ "blend": "/assets/source-blender/architecture/jendela_sorong_tegak.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1392
+  }
+ ],
+ "version": 1,
+ "opening": {
+  "width": 0.8,
+  "height": 1.4,
+  "sill": 0.8,
+  "depth": 0.15
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "id": "tabung_gas_kompor",
+ "name": "Tabung Gas 3 kg dan Regulator",
+ "pack": "kitchen",
+ "category": "alat_masak",
+ "placement": "floor",
+ "dims": [
+  0.3541,
+  0.4067,
+  0.3049
+ ],
+ "bbox": {
+  "min": [
+   -0.172,
+   -0.001,
+   -0.1724
+  ],
+  "max": [
+   0.1821,
+   0.4057,
+   0.1325
+  ]
+ },
+ "price": 245000,
+ "styles": [
+  "kampung"
+ ],
+ "tags": [
+  "dapur",
+  "memasak"
+ ],
+ "materials": [
+  "plastik_hijau",
+  "kuningan",
+  "aluminium",
+  "plastik_hitam",
+  "karet_hitam"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.205,
+    -0.0
+   ],
+   "size": [
+    0.27,
+    0.41,
+    0.27
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": -1
+ },
+ "glb": "/assets/game-glb/kitchen/tabung_gas_kompor.glb",
+ "thumb": "/assets/thumbnails/kitchen/tabung_gas_kompor.png",
+ "blend": "/assets/source-blender/kitchen/tabung_gas_kompor.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2872
+  },
+  {
+   "level": 1,
+   "tris": 1280
+  },
+  {
+   "level": 2,
+   "tris": 495
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,74 @@
+{
+ "id": "roster_terakota_silang",
+ "name": "Roster Terakota Silang",
+ "pack": "architecture",
+ "category": "roster",
+ "placement": "opening",
+ "dims": [
+  0.2,
+  0.2,
+  0.1
+ ],
+ "bbox": {
+  "min": [
+   -0.1,
+   0.0,
+   -0.05
+  ],
+  "max": [
+   0.1,
+   0.2,
+   0.05
+  ]
+ },
+ "price": 22000,
+ "styles": [
+  "kampung",
+  "tropis"
+ ],
+ "tags": [
+  "roster",
+  "ventilasi",
+  "modul"
+ ],
+ "materials": [
+  "cat_terakota"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.1,
+    -0.0
+   ],
+   "size": [
+    0.2,
+    0.2,
+    0.1
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "comfort": 1,
+  "beauty": 1
+ },
+ "glb": "/assets/game-glb/architecture/roster_terakota_silang.glb",
+ "thumb": "/assets/thumbnails/architecture/roster_terakota_silang.png",
+ "blend": "/assets/source-blender/architecture/roster_terakota_silang.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 772
+  }
+ ],
+ "version": 1,
+ "opening": {
+  "width": 0.2,
+  "height": 0.2,
+  "sill": 1.2,
+  "depth": 0.1
+ }
+}

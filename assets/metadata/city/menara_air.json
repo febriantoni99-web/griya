@@ -1,0 +1,83 @@
+{
+ "id": "menara_air",
+ "name": "Menara Air",
+ "pack": "city",
+ "category": "utilitas",
+ "placement": "ground",
+ "dims": [
+  15.6,
+  15.9425,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -7.8,
+   -0.1425,
+   -7.8
+  ],
+  "max": [
+   7.8,
+   15.8,
+   7.8
+  ]
+ },
+ "price": 620000000,
+ "styles": [
+  "kampung",
+  "industrial"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "air",
+  "desa"
+ ],
+ "materials": [
+  "batu_kali",
+  "rumput",
+  "beton_ekspos",
+  "paving",
+  "beton_halus",
+  "cat_putih",
+  "kayu_jati",
+  "plastik_biru",
+  "aluminium",
+  "genteng_tanah",
+  "kuningan",
+  "baja_hitam",
+  "cat_krem",
+  "kayu_putih",
+  "plastik_hitam",
+  "kaca_bening",
+  "ubin_mosaik_biru",
+  "air",
+  "plastik_merah",
+  "plastik_hijau",
+  "bunga_kuning",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_muda",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/menara_air.glb",
+ "thumb": "/assets/thumbnails/city/menara_air.png",
+ "blend": "/assets/source-blender/city/menara_air.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2299
+  },
+  {
+   "level": 1,
+   "tris": 1447
+  },
+  {
+   "level": 2,
+   "tris": 509
+  }
+ ],
+ "version": 1
+}

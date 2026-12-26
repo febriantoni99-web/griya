@@ -1,0 +1,74 @@
+{
+ "id": "jendela_kaca_mati",
+ "name": "Jendela Kaca Mati Jati",
+ "pack": "architecture",
+ "category": "jendela",
+ "placement": "opening",
+ "dims": [
+  0.8,
+  1.6,
+  0.205
+ ],
+ "bbox": {
+  "min": [
+   -0.4,
+   0.0,
+   -0.085
+  ],
+  "max": [
+   0.4,
+   1.6,
+   0.12
+  ]
+ },
+ "price": 1400000,
+ "styles": [
+  "tropis",
+  "minimalis"
+ ],
+ "tags": [
+  "jendela",
+  "kaca mati",
+  "jati"
+ ],
+ "materials": [
+  "kayu_jati",
+  "kaca_bening"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.8,
+    0.0175
+   ],
+   "size": [
+    0.8,
+    1.6,
+    0.205
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 3
+ },
+ "glb": "/assets/game-glb/architecture/jendela_kaca_mati.glb",
+ "thumb": "/assets/thumbnails/architecture/jendela_kaca_mati.png",
+ "blend": "/assets/source-blender/architecture/jendela_kaca_mati.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 548
+  }
+ ],
+ "version": 1,
+ "opening": {
+  "width": 0.8,
+  "height": 1.6,
+  "sill": 0.5,
+  "depth": 0.15
+ }
+}

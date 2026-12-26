@@ -1,0 +1,49 @@
+{
+ "id": "topi_safari",
+ "name": "Topi Safari",
+ "pack": "wearable",
+ "category": "kepala",
+ "placement": "ground",
+ "dims": [
+  0.32,
+  0.2935,
+  0.3682
+ ],
+ "bbox": {
+  "min": [
+   -0.16,
+   -0.2775,
+   -0.1841
+  ],
+  "max": [
+   0.16,
+   0.016,
+   0.1841
+  ]
+ },
+ "price": 110000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "kain_krem",
+  "kulit_coklat",
+  "kuningan",
+  "kayu_jati"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/topi_safari.glb",
+ "thumb": "/assets/thumbnails/wearable/topi_safari.png",
+ "blend": "/assets/source-blender/wearable/topi_safari.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 410
+  }
+ ],
+ "version": 1
+}

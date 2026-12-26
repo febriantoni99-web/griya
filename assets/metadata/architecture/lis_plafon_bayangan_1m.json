@@ -1,0 +1,58 @@
+{
+ "id": "lis_plafon_bayangan_1m",
+ "name": "Lis Plafon Lampu Tersembunyi 1 m",
+ "pack": "architecture",
+ "category": "lis",
+ "placement": "wall",
+ "dims": [
+  1.0,
+  0.13,
+  0.13
+ ],
+ "bbox": {
+  "min": [
+   -0.5,
+   0.0,
+   -0.0
+  ],
+  "max": [
+   0.5,
+   0.13,
+   0.13
+  ]
+ },
+ "price": 210000,
+ "styles": [
+  "minimalis",
+  "scandinavian"
+ ],
+ "tags": [
+  "lis",
+  "modul",
+  "plafon",
+  "led",
+  "pasang:2.86"
+ ],
+ "materials": [
+  "plafon_gypsum",
+  "aluminium",
+  "lampu_hangat"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 1
+ },
+ "glb": "/assets/game-glb/architecture/lis_plafon_bayangan_1m.glb",
+ "thumb": "/assets/thumbnails/architecture/lis_plafon_bayangan_1m.png",
+ "blend": "/assets/source-blender/architecture/lis_plafon_bayangan_1m.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 184
+  }
+ ],
+ "version": 1
+}

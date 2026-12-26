@@ -1,0 +1,108 @@
+{
+ "id": "gitar_akustik",
+ "name": "Gitar Akustik dan Penyangga",
+ "pack": "living",
+ "category": "musik",
+ "placement": "floor",
+ "dims": [
+  0.3848,
+  1.0625,
+  0.4255
+ ],
+ "bbox": {
+  "min": [
+   -0.1924,
+   0.0,
+   -0.213
+  ],
+  "max": [
+   0.1924,
+   1.0625,
+   0.2125
+  ]
+ },
+ "price": 1250000,
+ "styles": [
+  "scandinavian",
+  "klasik",
+  "kampung"
+ ],
+ "tags": [
+  "gitar",
+  "musik",
+  "hiburan"
+ ],
+ "materials": [
+  "kayu_mahoni",
+  "kayu_pinus",
+  "karet_hitam",
+  "kayu_walnut",
+  "kayu_oak",
+  "kain_krem",
+  "kain_putih",
+  "krom",
+  "kuningan",
+  "baja_hitam"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.5,
+    0.018
+   ],
+   "size": [
+    0.4,
+    1.0,
+    0.42
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "main",
+   "actions": [
+    "play"
+   ],
+   "pos": [
+    0,
+    0,
+    0.65
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.65
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "hiburan": 16,
+  "beauty": 5
+ },
+ "clearance": {
+  "front": 0.5
+ },
+ "glb": "/assets/game-glb/living/gitar_akustik.glb",
+ "thumb": "/assets/thumbnails/living/gitar_akustik.png",
+ "blend": "/assets/source-blender/living/gitar_akustik.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 5680
+  },
+  {
+   "level": 1,
+   "tris": 2508
+  },
+  {
+   "level": 2,
+   "tris": 1546
+  }
+ ],
+ "version": 1
+}

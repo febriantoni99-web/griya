@@ -1,0 +1,84 @@
+{
+ "id": "studio_konten",
+ "name": "Studio Konten",
+ "pack": "city",
+ "category": "niaga",
+ "placement": "ground",
+ "dims": [
+  15.6,
+  14.5465,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -7.8,
+   0.0,
+   -7.8
+  ],
+  "max": [
+   7.8,
+   14.5465,
+   7.8
+  ]
+ },
+ "price": 5800000000,
+ "styles": [
+  "minimalis",
+  "industrial"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "influencer",
+  "media",
+  "studio"
+ ],
+ "materials": [
+  "beton_halus",
+  "ubin_abu_60",
+  "cat_putih",
+  "cat_kuning",
+  "plastik_biru",
+  "plastik_hitam",
+  "kain_terakota",
+  "kaca_bening",
+  "baja_hitam",
+  "stainless",
+  "kain_biru",
+  "layar",
+  "lampu_putih",
+  "plastik_merah",
+  "dek_kayu",
+  "baja_putih",
+  "kayu_oak",
+  "daun_hijau",
+  "cat_arang",
+  "bunga_kuning",
+  "plastik_hijau",
+  "aspal",
+  "rumput",
+  "kulit_pohon",
+  "daun_muda"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/studio_konten.glb",
+ "thumb": "/assets/thumbnails/city/studio_konten.png",
+ "blend": "/assets/source-blender/city/studio_konten.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1293
+  },
+  {
+   "level": 1,
+   "tris": 902
+  },
+  {
+   "level": 2,
+   "tris": 501
+  }
+ ],
+ "version": 1
+}

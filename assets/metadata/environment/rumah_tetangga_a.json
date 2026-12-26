@@ -1,0 +1,115 @@
+{
+ "id": "rumah_tetangga_a",
+ "name": "Rumah Tetangga Tropis Minimalis",
+ "pack": "environment",
+ "category": "rumah_tetangga",
+ "placement": "ground",
+ "dims": [
+  10.1847,
+  5.6883,
+  13.5253
+ ],
+ "bbox": {
+  "min": [
+   -5.0997,
+   0.0,
+   -7.0053
+  ],
+  "max": [
+   5.085,
+   5.6883,
+   6.52
+  ]
+ },
+ "price": 0,
+ "styles": [
+  "tropis",
+  "minimalis"
+ ],
+ "tags": [
+  "tetangga",
+  "rumah"
+ ],
+ "materials": [
+  "batu_alam",
+  "cat_putih",
+  "baja_hitam",
+  "plastik_hitam",
+  "kain_krem",
+  "kaca_bening",
+  "kayu_oak",
+  "kuningan",
+  "beton_halus",
+  "cat_arang",
+  "kayu_jati",
+  "stainless",
+  "genteng_tanah",
+  "kayu_putih",
+  "dek_kayu",
+  "baja_putih",
+  "plastik_putih",
+  "paving",
+  "daun_tua"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    1.7,
+    -2.2
+   ],
+   "size": [
+    9.5,
+    3.4,
+    9.0
+   ]
+  },
+  {
+   "center": [
+    -1.9,
+    0.8,
+    6.4
+   ],
+   "size": [
+    6.4,
+    1.6,
+    0.24
+   ]
+  },
+  {
+   "center": [
+    3.17,
+    0.8,
+    6.4
+   ],
+   "size": [
+    3.7,
+    1.6,
+    0.24
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/environment/rumah_tetangga_a.glb",
+ "thumb": "/assets/thumbnails/environment/rumah_tetangga_a.png",
+ "blend": "/assets/source-blender/environment/rumah_tetangga_a.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 6964
+  },
+  {
+   "level": 1,
+   "tris": 3186
+  }
+ ],
+ "version": 1,
+ "previews": [
+  "/assets/previews/environment/rumah_tetangga_a_depan.png",
+  "/assets/previews/environment/rumah_tetangga_a_samping.png",
+  "/assets/previews/environment/rumah_tetangga_a_belakang.png",
+  "/assets/previews/environment/rumah_tetangga_a_atas.png"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "pesawat_penumpang",
+ "name": "Pesawat Penumpang",
+ "pack": "vehicle",
+ "category": "udara_air",
+ "placement": "ground",
+ "dims": [
+  35.1,
+  10.9,
+  36.006
+ ],
+ "bbox": {
+  "min": [
+   -17.55,
+   0.0,
+   -18.0
+  ],
+  "max": [
+   17.55,
+   10.9,
+   18.006
+  ]
+ },
+ "price": 640000000000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "udara",
+  "umum"
+ ],
+ "materials": [
+  "cat_putih",
+  "plastik_hitam",
+  "plastik_biru",
+  "plastik_merah",
+  "cat_abu",
+  "aluminium",
+  "karet_hitam",
+  "plastik_hijau"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/pesawat_penumpang.glb",
+ "thumb": "/assets/thumbnails/vehicle/pesawat_penumpang.png",
+ "blend": "/assets/source-blender/vehicle/pesawat_penumpang.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3136
+  },
+  {
+   "level": 1,
+   "tris": 1468
+  },
+  {
+   "level": 2,
+   "tris": 280
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,156 @@
+{
+ "id": "ranjang_susun",
+ "name": "Ranjang Susun Oak",
+ "pack": "bedroom",
+ "category": "ranjang",
+ "placement": "floor",
+ "dims": [
+  1.2232,
+  1.801,
+  2.042
+ ],
+ "bbox": {
+  "min": [
+   -0.519,
+   -0.001,
+   -1.021
+  ],
+  "max": [
+   0.7042,
+   1.8,
+   1.021
+  ]
+ },
+ "price": 4900000,
+ "styles": [
+  "scandinavian",
+  "minimalis"
+ ],
+ "tags": [
+  "tidur",
+  "anak",
+  "susun"
+ ],
+ "materials": [
+  "kayu_oak",
+  "stainless",
+  "kayu_pinus",
+  "kain_putih",
+  "kain_hijau",
+  "kain_biru",
+  "kain_krem"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.9,
+    -0.0
+   ],
+   "size": [
+    1.04,
+    1.8,
+    2.06
+   ]
+  },
+  {
+   "center": [
+    0.615,
+    0.75,
+    0.71
+   ],
+   "size": [
+    0.22,
+    1.5,
+    0.44
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "kepala",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -1.021
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "tidur_bawah",
+   "actions": [
+    "sleep",
+    "nap",
+    "relax"
+   ],
+   "pos": [
+    0.0,
+    0.475,
+    -0.05
+   ],
+   "facing": 0.0,
+   "pose": "lie",
+   "approach": [
+    0.82,
+    0,
+    -0.2
+   ]
+  },
+  {
+   "id": "tidur_atas",
+   "actions": [
+    "sleep",
+    "nap",
+    "relax"
+   ],
+   "pos": [
+    0.0,
+    1.455,
+    -0.05
+   ],
+   "facing": 0.0,
+   "pose": "lie",
+   "approach": [
+    1.02,
+    0,
+    0.71
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "energi": 52,
+  "kenyamanan": 16,
+  "comfort": 6,
+  "beauty": 5
+ },
+ "clearance": {
+  "front": 0.4,
+  "right": 0.6
+ },
+ "glb": "/assets/game-glb/bedroom/ranjang_susun.glb",
+ "thumb": "/assets/thumbnails/bedroom/ranjang_susun.png",
+ "blend": "/assets/source-blender/bedroom/ranjang_susun.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 6704
+  },
+  {
+   "level": 1,
+   "tris": 2902
+  },
+  {
+   "level": 2,
+   "tris": 1327
+  }
+ ],
+ "version": 1
+}

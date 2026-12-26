@@ -1,0 +1,102 @@
+{
+ "id": "kipas_berdiri",
+ "name": "Kipas Angin Berdiri",
+ "pack": "living",
+ "category": "kipas",
+ "placement": "floor",
+ "dims": [
+  0.408,
+  1.324,
+  0.413
+ ],
+ "bbox": {
+  "min": [
+   -0.204,
+   0.0,
+   -0.213
+  ],
+  "max": [
+   0.204,
+   1.324,
+   0.2
+  ]
+ },
+ "price": 385000,
+ "styles": [
+  "minimalis",
+  "kampung"
+ ],
+ "tags": [
+  "kipas",
+  "pendingin",
+  "elektronik"
+ ],
+ "materials": [
+  "plastik_putih",
+  "stainless",
+  "plastik_hitam",
+  "plastik_merah",
+  "krom",
+  "plastik_biru",
+  "karet_hitam"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.66,
+    -0.0
+   ],
+   "size": [
+    0.4,
+    1.32,
+    0.4
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [
+  {
+   "node": "MOVE_baling",
+   "type": "hinge",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "range": [
+    0.0,
+    6.2832
+   ]
+  }
+ ],
+ "utilities": {
+  "watts": 45,
+  "cooling": 1
+ },
+ "effects": {
+  "comfort": 5
+ },
+ "clearance": {
+  "front": 0.3
+ },
+ "glb": "/assets/game-glb/living/kipas_berdiri.glb",
+ "thumb": "/assets/thumbnails/living/kipas_berdiri.png",
+ "blend": "/assets/source-blender/living/kipas_berdiri.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 5090
+  },
+  {
+   "level": 1,
+   "tris": 1950
+  },
+  {
+   "level": 2,
+   "tris": 1026
+  }
+ ],
+ "version": 1
+}

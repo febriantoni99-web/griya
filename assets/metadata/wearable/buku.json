@@ -1,0 +1,50 @@
+{
+ "id": "buku",
+ "name": "Buku",
+ "pack": "wearable",
+ "category": "tangan",
+ "placement": "ground",
+ "dims": [
+  0.0555,
+  0.268,
+  0.167
+ ],
+ "bbox": {
+  "min": [
+   -0.0105,
+   -0.045,
+   -0.0805
+  ],
+  "max": [
+   0.045,
+   0.223,
+   0.0865
+  ]
+ },
+ "price": 85000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "kertas",
+  "plastik_merah",
+  "plastik_biru",
+  "bunga_kuning",
+  "plastik_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/buku.glb",
+ "thumb": "/assets/thumbnails/wearable/buku.png",
+ "blend": "/assets/source-blender/wearable/buku.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 324
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,73 @@
+{
+ "id": "menara_bts",
+ "name": "Menara BTS",
+ "pack": "city",
+ "category": "utilitas",
+ "placement": "ground",
+ "dims": [
+  15.6,
+  41.9846,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -7.8,
+   -0.1846,
+   -7.8
+  ],
+  "max": [
+   7.8,
+   41.8,
+   7.8
+  ]
+ },
+ "price": 1800000000,
+ "styles": [
+  "industrial"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "sinyal",
+  "telekomunikasi"
+ ],
+ "materials": [
+  "beton_halus",
+  "koral",
+  "plastik_merah",
+  "cat_putih",
+  "baja_hitam",
+  "baja_putih",
+  "cat_abu",
+  "kayu_putih",
+  "plastik_biru",
+  "aluminium",
+  "bunga_kuning",
+  "plastik_hitam",
+  "rumput",
+  "paving",
+  "daun_hijau",
+  "daun_muda"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/menara_bts.glb",
+ "thumb": "/assets/thumbnails/city/menara_bts.png",
+ "blend": "/assets/source-blender/city/menara_bts.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4888
+  },
+  {
+   "level": 1,
+   "tris": 2659
+  },
+  {
+   "level": 2,
+   "tris": 1015
+  }
+ ],
+ "version": 1
+}

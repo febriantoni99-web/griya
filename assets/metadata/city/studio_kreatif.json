@@ -1,0 +1,79 @@
+{
+ "id": "studio_kreatif",
+ "name": "Studio Kreatif",
+ "pack": "city",
+ "category": "kantor",
+ "placement": "ground",
+ "dims": [
+  15.6,
+  8.54,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -7.8,
+   0.0,
+   -7.8
+  ],
+  "max": [
+   7.8,
+   8.54,
+   7.8
+  ]
+ },
+ "price": 2900000000,
+ "styles": [
+  "industrial"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "kantor",
+  "desain",
+  "freelance"
+ ],
+ "materials": [
+  "beton_halus",
+  "beton_ekspos",
+  "plastik_merah",
+  "plastik_hitam",
+  "kaca_bening",
+  "baja_hitam",
+  "cat_abu",
+  "plastik_biru",
+  "cat_arang",
+  "bunga_kuning",
+  "plastik_hijau",
+  "cat_terakota",
+  "dek_kayu",
+  "baja_putih",
+  "kayu_oak",
+  "kain_krem",
+  "kain_terakota",
+  "kayu_pinus",
+  "daun_hijau",
+  "kulit_pohon",
+  "daun_muda"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/studio_kreatif.glb",
+ "thumb": "/assets/thumbnails/city/studio_kreatif.png",
+ "blend": "/assets/source-blender/city/studio_kreatif.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2427
+  },
+  {
+   "level": 1,
+   "tris": 1158
+  },
+  {
+   "level": 2,
+   "tris": 478
+  }
+ ],
+ "version": 1
+}

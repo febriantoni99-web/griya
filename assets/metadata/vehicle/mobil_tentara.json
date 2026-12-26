@@ -1,0 +1,65 @@
+{
+ "id": "mobil_tentara",
+ "name": "Truk Tentara",
+ "pack": "vehicle",
+ "category": "layanan",
+ "placement": "ground",
+ "dims": [
+  2.514,
+  2.9141,
+  6.68
+ ],
+ "bbox": {
+  "min": [
+   -1.257,
+   0.0,
+   -3.24
+  ],
+  "max": [
+   1.257,
+   2.9141,
+   3.44
+  ]
+ },
+ "price": 1350000000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "jalan",
+  "pertahanan"
+ ],
+ "materials": [
+  "daun_tua",
+  "plastik_hitam",
+  "karet_hitam",
+  "baja_hitam",
+  "lampu_putih",
+  "kain_hijau",
+  "plastik_merah",
+  "plastik_putih",
+  "cermin",
+  "bunga_kuning"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/mobil_tentara.glb",
+ "thumb": "/assets/thumbnails/vehicle/mobil_tentara.png",
+ "blend": "/assets/source-blender/vehicle/mobil_tentara.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3713
+  },
+  {
+   "level": 1,
+   "tris": 1208
+  },
+  {
+   "level": 2,
+   "tris": 346
+  }
+ ],
+ "version": 1
+}

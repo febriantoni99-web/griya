@@ -1,0 +1,145 @@
+{
+ "id": "warga_remaja_pria",
+ "name": "Warga Remaja Pria",
+ "pack": "character",
+ "category": "warga",
+ "placement": "floor",
+ "dims": [
+  0.4459,
+  1.7545,
+  0.3581
+ ],
+ "bbox": {
+  "min": [
+   -0.223,
+   -0.0,
+   -0.1509
+  ],
+  "max": [
+   0.2229,
+   1.7545,
+   0.2072
+  ]
+ },
+ "price": 0,
+ "styles": [],
+ "tags": [
+  "pria",
+  "remaja"
+ ],
+ "materials": [],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.87,
+    0
+   ],
+   "size": [
+    0.44,
+    1.74,
+    0.44
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/character/warga_remaja_pria.glb",
+ "thumb": "/assets/thumbnails/character/warga_remaja_pria.png",
+ "previews": [
+  "/assets/previews/character/warga_remaja_pria_depan.png",
+  "/assets/previews/character/warga_remaja_pria_samping.png",
+  "/assets/previews/character/warga_remaja_pria_belakang.png",
+  "/assets/previews/character/warga_remaja_pria_wajah.png"
+ ],
+ "blend": "/assets/source-blender/character/warga_remaja_pria.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 14180
+  },
+  {
+   "level": 1,
+   "tris": 4516
+  }
+ ],
+ "rig": {
+  "skeleton": "griya_humanoid_v1",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "sit",
+   "sit_idle",
+   "sleep",
+   "cook",
+   "eat",
+   "shower",
+   "open_door",
+   "work",
+   "use",
+   "talk",
+   "sweep",
+   "pray",
+   "squat"
+  ],
+  "speeds": {
+   "walk": 1.35,
+   "run": 3.0
+  },
+  "durations": {
+   "idle": 4.0,
+   "walk": 0.9333,
+   "run": 0.7,
+   "sit": 4.0,
+   "sit_idle": 6.0,
+   "sleep": 5.0,
+   "cook": 3.0,
+   "eat": 3.0,
+   "shower": 4.0,
+   "open_door": 2.0,
+   "work": 3.0,
+   "use": 2.5,
+   "talk": 4.0,
+   "sweep": 1.8,
+   "pray": 4.0,
+   "squat": 4.0
+  },
+  "lod1": "/assets/game-glb/character/warga_remaja_pria_lod1.glb",
+  "seatHeight": 0.45,
+  "soleHeight": 0.012,
+  "styles": {
+   "hair": [
+    "poni",
+    "pendek"
+   ],
+   "top": [
+    "kaos",
+    "kemeja"
+   ],
+   "bottom": [
+    "celana_panjang",
+    "celana_pendek",
+    "sarung"
+   ],
+   "shoes": [
+    "sepatu",
+    "sandal_jepit"
+   ]
+  },
+  "defaults": {
+   "hair": "poni",
+   "top": "kaos",
+   "bottom": "celana_panjang",
+   "shoes": "sepatu",
+   "skin": "#b98a64",
+   "hairColor": "#1f1a19",
+   "topColor": "#c98f3a",
+   "bottomColor": "#34435c",
+   "shoesColor": "#2f3236",
+   "headwear": "#19181d"
+  }
+ },
+ "version": 1
+}

@@ -1,0 +1,80 @@
+{
+ "id": "pusat_data",
+ "name": "Pusat Data",
+ "pack": "city",
+ "category": "kantor",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  12.82,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   0.0,
+   -7.8
+  ],
+  "max": [
+   15.8,
+   12.82,
+   7.8
+  ]
+ },
+ "price": 140000000000,
+ "styles": [
+  "industrial",
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:2x1",
+  "kantor",
+  "teknologi",
+  "server"
+ ],
+ "materials": [
+  "beton_halus",
+  "beton_ekspos",
+  "cat_abu",
+  "cat_arang",
+  "lampu_putih",
+  "aluminium",
+  "cat_putih",
+  "layar",
+  "kaca_bening",
+  "plastik_hijau",
+  "plastik_biru",
+  "baja_putih",
+  "plastik_hitam",
+  "stainless",
+  "bunga_kuning",
+  "cat_hijau_sage",
+  "baja_hitam",
+  "aspal",
+  "daun_hijau",
+  "kulit_pohon",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/pusat_data.glb",
+ "thumb": "/assets/thumbnails/city/pusat_data.png",
+ "blend": "/assets/source-blender/city/pusat_data.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1466
+  },
+  {
+   "level": 1,
+   "tris": 1155
+  },
+  {
+   "level": 2,
+   "tris": 825
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,160 @@
+{
+ "id": "bathtub_berdiri",
+ "name": "Bathtub Berdiri Oval",
+ "pack": "bathroom",
+ "category": "bathtub",
+ "placement": "floor",
+ "dims": [
+  1.632,
+  1.0152,
+  0.9244
+ ],
+ "bbox": {
+  "min": [
+   -0.816,
+   0.0,
+   -0.5244
+  ],
+  "max": [
+   0.816,
+   1.0152,
+   0.4
+  ]
+ },
+ "price": 11500000,
+ "styles": [
+  "minimalis",
+  "klasik"
+ ],
+ "tags": [
+  "mandi",
+  "berendam"
+ ],
+ "materials": [
+  "keramik_putih",
+  "air",
+  "krom",
+  "plastik_putih",
+  "stainless",
+  "bambu",
+  "bunga_kuning",
+  "teraso",
+  "karet_hitam",
+  "kain_krem"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.31,
+    -0.0
+   ],
+   "size": [
+    1.62,
+    0.62,
+    0.74
+   ]
+  },
+  {
+   "center": [
+    0.36,
+    0.5,
+    -0.45
+   ],
+   "size": [
+    0.16,
+    1.0,
+    0.12
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "buang",
+   "type": "drain",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "air",
+   "type": "water",
+   "pos": [
+    0.36,
+    0,
+    -0.47
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "berendam",
+   "actions": [
+    "bathe",
+    "relax"
+   ],
+   "pos": [
+    -0.42,
+    0.42,
+    0
+   ],
+   "facing": 1.5708,
+   "pose": "sit",
+   "approach": [
+    -0.35,
+    0,
+    0.72
+   ]
+  }
+ ],
+ "movingParts": [],
+ "utilities": {
+  "water": true,
+  "drain": true
+ },
+ "effects": {
+  "kebersihan": 75,
+  "kenyamanan": 35,
+  "comfort": 9,
+  "beauty": 9
+ },
+ "clearance": {
+  "front": 0.6
+ },
+ "glb": "/assets/game-glb/bathroom/bathtub_berdiri.glb",
+ "thumb": "/assets/thumbnails/bathroom/bathtub_berdiri.png",
+ "blend": "/assets/source-blender/bathroom/bathtub_berdiri.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4550
+  },
+  {
+   "level": 1,
+   "tris": 2018
+  },
+  {
+   "level": 2,
+   "tris": 711
+  }
+ ],
+ "version": 1,
+ "previews": [
+  "/assets/previews/bathroom/bathtub_berdiri_depan.png",
+  "/assets/previews/bathroom/bathtub_berdiri_samping.png",
+  "/assets/previews/bathroom/bathtub_berdiri_belakang.png",
+  "/assets/previews/bathroom/bathtub_berdiri_atas.png"
+ ]
+}

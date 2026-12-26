@@ -1,0 +1,80 @@
+{
+ "id": "terminal_bus",
+ "name": "Terminal Bus",
+ "pack": "city",
+ "category": "transportasi",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  13.158,
+  31.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   0.0,
+   -15.8
+  ],
+  "max": [
+   15.8,
+   13.158,
+   15.8
+  ]
+ },
+ "price": 34000000000,
+ "styles": [
+  "tropis",
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "bus",
+  "terminal"
+ ],
+ "materials": [
+  "beton_halus",
+  "aspal",
+  "cat_putih",
+  "plastik_hitam",
+  "kaca_bening",
+  "kayu_jati",
+  "genteng_tanah",
+  "kayu_oak",
+  "kayu_putih",
+  "plastik_biru",
+  "bunga_kuning",
+  "cat_biru_langit",
+  "plastik_merah",
+  "plastik_hijau",
+  "cat_terakota",
+  "layar",
+  "lampu_hangat",
+  "rumput",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua",
+  "baja_hitam"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/terminal_bus.glb",
+ "thumb": "/assets/thumbnails/city/terminal_bus.png",
+ "blend": "/assets/source-blender/city/terminal_bus.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2427
+  },
+  {
+   "level": 1,
+   "tris": 1920
+  },
+  {
+   "level": 2,
+   "tris": 606
+  }
+ ],
+ "version": 1
+}

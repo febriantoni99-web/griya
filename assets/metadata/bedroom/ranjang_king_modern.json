@@ -1,0 +1,149 @@
+{
+ "id": "ranjang_king_modern",
+ "name": "Ranjang King Berlapis Kain",
+ "pack": "bedroom",
+ "category": "ranjang",
+ "placement": "floor",
+ "dims": [
+  2.0746,
+  1.113,
+  2.2486
+ ],
+ "bbox": {
+  "min": [
+   -1.0377,
+   0.0,
+   -1.12
+  ],
+  "max": [
+   1.0369,
+   1.113,
+   1.1286
+  ]
+ },
+ "price": 9750000,
+ "styles": [
+  "minimalis",
+  "scandinavian"
+ ],
+ "tags": [
+  "tidur",
+  "king"
+ ],
+ "materials": [
+  "baja_hitam",
+  "kain_abu",
+  "kayu_walnut",
+  "kain_putih",
+  "kain_krem",
+  "kain_terakota"
+ ],
+ "colliders": [
+  {
+   "center": [
+    -0.0004,
+    0.5565,
+    0.0043
+   ],
+   "size": [
+    2.0746,
+    1.113,
+    2.2486
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "kepala",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -1.12
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "tidur_kiri",
+   "actions": [
+    "sleep",
+    "nap",
+    "relax"
+   ],
+   "pos": [
+    -0.46,
+    0.535,
+    -0.05
+   ],
+   "facing": 0.0,
+   "pose": "lie",
+   "approach": [
+    -1.27,
+    0,
+    -0.05
+   ]
+  },
+  {
+   "id": "tidur_kanan",
+   "actions": [
+    "sleep",
+    "nap",
+    "relax"
+   ],
+   "pos": [
+    0.46,
+    0.535,
+    -0.05
+   ],
+   "facing": 0.0,
+   "pose": "lie",
+   "approach": [
+    1.27,
+    0,
+    -0.05
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "energi": 64,
+  "kenyamanan": 32,
+  "comfort": 10,
+  "beauty": 8
+ },
+ "clearance": {
+  "front": 0.6,
+  "left": 0.6,
+  "right": 0.6
+ },
+ "glb": "/assets/game-glb/bedroom/ranjang_king_modern.glb",
+ "thumb": "/assets/thumbnails/bedroom/ranjang_king_modern.png",
+ "blend": "/assets/source-blender/bedroom/ranjang_king_modern.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 11636
+  },
+  {
+   "level": 1,
+   "tris": 5244
+  },
+  {
+   "level": 2,
+   "tris": 1890
+  }
+ ],
+ "version": 1,
+ "previews": [
+  "/assets/previews/bedroom/ranjang_king_modern_depan.png",
+  "/assets/previews/bedroom/ranjang_king_modern_samping.png",
+  "/assets/previews/bedroom/ranjang_king_modern_belakang.png",
+  "/assets/previews/bedroom/ranjang_king_modern_atas.png"
+ ]
+}

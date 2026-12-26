@@ -1,0 +1,72 @@
+{
+ "id": "plts",
+ "name": "Pembangkit Surya",
+ "pack": "city",
+ "category": "utilitas",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  6.0315,
+  31.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   -0.2941,
+   -15.8
+  ],
+  "max": [
+   15.8,
+   5.7374,
+   15.8
+  ]
+ },
+ "price": 24000000000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "listrik",
+  "surya",
+  "hijau"
+ ],
+ "materials": [
+  "beton_halus",
+  "rumput",
+  "kain_biru",
+  "aluminium",
+  "koral",
+  "cat_putih",
+  "genteng_beton",
+  "kayu_putih",
+  "plastik_hijau",
+  "plastik_hitam",
+  "kaca_bening",
+  "cat_abu",
+  "bunga_kuning",
+  "baja_hitam",
+  "daun_hijau",
+  "daun_tua",
+  "daun_muda",
+  "bunga_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/plts.glb",
+ "thumb": "/assets/thumbnails/city/plts.png",
+ "blend": "/assets/source-blender/city/plts.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4888
+  },
+  {
+   "level": 1,
+   "tris": 780
+  }
+ ],
+ "version": 1
+}

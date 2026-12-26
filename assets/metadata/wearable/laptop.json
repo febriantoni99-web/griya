@@ -1,0 +1,50 @@
+{
+ "id": "laptop",
+ "name": "Laptop",
+ "pack": "wearable",
+ "category": "tangan",
+ "placement": "ground",
+ "dims": [
+  0.024,
+  0.236,
+  0.33
+ ],
+ "bbox": {
+  "min": [
+   0.0065,
+   -0.013,
+   -0.16
+  ],
+  "max": [
+   0.0305,
+   0.223,
+   0.17
+  ]
+ },
+ "price": 7800000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "aluminium",
+  "cat_arang",
+  "plastik_hitam",
+  "karet_hitam",
+  "krom"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/laptop.glb",
+ "thumb": "/assets/thumbnails/wearable/laptop.png",
+ "blend": "/assets/source-blender/wearable/laptop.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 296
+  }
+ ],
+ "version": 1
+}

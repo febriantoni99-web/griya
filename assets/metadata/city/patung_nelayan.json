@@ -1,0 +1,70 @@
+{
+ "id": "patung_nelayan",
+ "name": "Patung Nelayan",
+ "pack": "city",
+ "category": "landmark",
+ "placement": "ground",
+ "dims": [
+  15.5,
+  12.25,
+  15.5
+ ],
+ "bbox": {
+  "min": [
+   -7.75,
+   0.0,
+   -7.75
+  ],
+  "max": [
+   7.75,
+   12.25,
+   7.75
+  ]
+ },
+ "price": 4200000000,
+ "styles": [
+  "tropis",
+  "klasik"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "monumen",
+  "era:kampung",
+  "era:kota_kecil"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "granit_abu",
+  "air",
+  "marmer_putih",
+  "kuningan",
+  "kayu_mahoni",
+  "aluminium",
+  "rumput",
+  "kulit_pohon",
+  "daun_hijau"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/patung_nelayan.glb",
+ "thumb": "/assets/thumbnails/city/patung_nelayan.png",
+ "blend": "/assets/source-blender/city/patung_nelayan.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1368
+  },
+  {
+   "level": 1,
+   "tris": 766
+  },
+  {
+   "level": 2,
+   "tris": 485
+  }
+ ],
+ "version": 1
+}

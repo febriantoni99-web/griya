@@ -1,0 +1,77 @@
+{
+ "id": "kolom_besi_h",
+ "name": "Kolom Baja H",
+ "pack": "architecture",
+ "category": "kolom",
+ "placement": "floor",
+ "dims": [
+  0.34,
+  3.0,
+  0.34
+ ],
+ "bbox": {
+  "min": [
+   -0.17,
+   0.0,
+   -0.17
+  ],
+  "max": [
+   0.17,
+   3.0,
+   0.17
+  ]
+ },
+ "price": 2600000,
+ "styles": [
+  "industrial",
+  "minimalis"
+ ],
+ "tags": [
+  "kolom",
+  "baja",
+  "struktur"
+ ],
+ "materials": [
+  "baja_hitam",
+  "beton_halus",
+  "stainless"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    1.5,
+    -0.0
+   ],
+   "size": [
+    0.24,
+    3.0,
+    0.24
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 4
+ },
+ "glb": "/assets/game-glb/architecture/kolom_besi_h.glb",
+ "thumb": "/assets/thumbnails/architecture/kolom_besi_h.png",
+ "blend": "/assets/source-blender/architecture/kolom_besi_h.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2352
+  },
+  {
+   "level": 1,
+   "tris": 1020
+  },
+  {
+   "level": 2,
+   "tris": 392
+  }
+ ],
+ "version": 1
+}

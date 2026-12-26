@@ -1,0 +1,73 @@
+{
+ "id": "kelenteng",
+ "name": "Kelenteng",
+ "pack": "city",
+ "category": "ibadah",
+ "placement": "ground",
+ "dims": [
+  15.5,
+  9.9458,
+  15.5
+ ],
+ "bbox": {
+  "min": [
+   -7.75,
+   0.0,
+   -7.75
+  ],
+  "max": [
+   7.75,
+   9.9458,
+   7.75
+  ]
+ },
+ "price": 2400000000,
+ "styles": [
+  "klasik"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "era:kota_kecil",
+  "era:kota"
+ ],
+ "materials": [
+  "beton_halus",
+  "batu_alam",
+  "granit_abu",
+  "ubin_tegel_merah",
+  "plastik_merah",
+  "plastik_biru",
+  "kuningan",
+  "kayu_mahoni",
+  "kayu_walnut",
+  "plastik_hijau",
+  "kaca_bening",
+  "genteng_tanah",
+  "lampu_hangat",
+  "genteng_beton",
+  "kulit_pohon",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/kelenteng.glb",
+ "thumb": "/assets/thumbnails/city/kelenteng.png",
+ "blend": "/assets/source-blender/city/kelenteng.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1324
+  },
+  {
+   "level": 1,
+   "tris": 652
+  },
+  {
+   "level": 2,
+   "tris": 499
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,52 @@
+{
+ "id": "perancah_gedung",
+ "name": "Perancah Baja Modul",
+ "pack": "city",
+ "category": "perlengkapan",
+ "placement": "ground",
+ "dims": [
+  14.0,
+  12.0,
+  14.007
+ ],
+ "bbox": {
+  "min": [
+   -7.0,
+   0.0,
+   -7.007
+  ],
+  "max": [
+   7.0,
+   12.0,
+   7.0
+  ]
+ },
+ "price": 28000000,
+ "styles": [
+  "industrial"
+ ],
+ "tags": [
+  "kota",
+  "proyek"
+ ],
+ "materials": [
+  "stainless",
+  "kayu_pinus",
+  "aluminium",
+  "plastik_hijau"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/perancah_gedung.glb",
+ "thumb": "/assets/thumbnails/city/perancah_gedung.png",
+ "blend": "/assets/source-blender/city/perancah_gedung.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 832
+  }
+ ],
+ "version": 1
+}

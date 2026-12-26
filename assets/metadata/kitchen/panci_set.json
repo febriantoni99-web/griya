@@ -1,0 +1,75 @@
+{
+ "id": "panci_set",
+ "name": "Set Panci 3 Ukuran",
+ "pack": "kitchen",
+ "category": "alat_masak",
+ "placement": "surface",
+ "dims": [
+  0.5464,
+  0.185,
+  0.3353
+ ],
+ "bbox": {
+  "min": [
+   -0.2822,
+   0.0,
+   -0.151
+  ],
+  "max": [
+   0.2642,
+   0.185,
+   0.1843
+  ]
+ },
+ "price": 475000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "dapur",
+  "memasak"
+ ],
+ "materials": [
+  "stainless",
+  "kaca_buram",
+  "plastik_hitam"
+ ],
+ "colliders": [
+  {
+   "center": [
+    -0.009,
+    0.0925,
+    0.0166
+   ],
+   "size": [
+    0.5464,
+    0.185,
+    0.3353
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 1
+ },
+ "glb": "/assets/game-glb/kitchen/panci_set.glb",
+ "thumb": "/assets/thumbnails/kitchen/panci_set.png",
+ "blend": "/assets/source-blender/kitchen/panci_set.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1444
+  },
+  {
+   "level": 1,
+   "tris": 642
+  },
+  {
+   "level": 2,
+   "tris": 342
+  }
+ ],
+ "version": 1
+}

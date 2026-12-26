@@ -1,0 +1,78 @@
+{
+ "id": "lampu_dinding_luar",
+ "name": "Lampu Dinding Leher Angsa",
+ "pack": "outdoor",
+ "category": "lampu_luar",
+ "placement": "wall",
+ "dims": [
+  0.33,
+  0.3018,
+  0.465
+ ],
+ "bbox": {
+  "min": [
+   -0.165,
+   0.008,
+   -0.0
+  ],
+  "max": [
+   0.165,
+   0.3098,
+   0.465
+  ]
+ },
+ "price": 295000,
+ "styles": [
+  "industrial",
+  "kampung"
+ ],
+ "tags": [
+  "lampu",
+  "pasang:2.1"
+ ],
+ "materials": [
+  "baja_hitam",
+  "kuningan",
+  "plastik_hijau",
+  "lampu_hangat"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "utilities": {
+  "watts": 9
+ },
+ "effects": {
+  "beauty": 4
+ },
+ "glb": "/assets/game-glb/outdoor/lampu_dinding_luar.glb",
+ "thumb": "/assets/thumbnails/outdoor/lampu_dinding_luar.png",
+ "blend": "/assets/source-blender/outdoor/lampu_dinding_luar.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1968
+  },
+  {
+   "level": 1,
+   "tris": 876
+  },
+  {
+   "level": 2,
+   "tris": 312
+  }
+ ],
+ "version": 1,
+ "light": {
+  "type": "point",
+  "color": "#ffcf8a",
+  "lumens": 620,
+  "pos": [
+   0,
+   0.0,
+   0.3
+  ],
+  "range": 6
+ }
+}

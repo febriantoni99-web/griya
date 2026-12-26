@@ -1,0 +1,48 @@
+{
+ "id": "selempang_pemimpin",
+ "name": "Selempang Pemimpin",
+ "pack": "wearable",
+ "category": "dada",
+ "placement": "ground",
+ "dims": [
+  0.3313,
+  0.5429,
+  0.2995
+ ],
+ "bbox": {
+  "min": [
+   -0.1555,
+   -0.33,
+   -0.2695
+  ],
+  "max": [
+   0.1758,
+   0.2129,
+   0.03
+  ]
+ },
+ "price": 650000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "plastik_merah",
+  "plastik_putih",
+  "kuningan"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/selempang_pemimpin.glb",
+ "thumb": "/assets/thumbnails/wearable/selempang_pemimpin.png",
+ "blend": "/assets/source-blender/wearable/selempang_pemimpin.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 304
+  }
+ ],
+ "version": 1
+}

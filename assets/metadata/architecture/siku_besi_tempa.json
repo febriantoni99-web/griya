@@ -1,0 +1,53 @@
+{
+ "id": "siku_besi_tempa",
+ "name": "Siku Rak Besi Tempa",
+ "pack": "architecture",
+ "category": "konsol",
+ "placement": "wall",
+ "dims": [
+  0.032,
+  0.3,
+  0.26
+ ],
+ "bbox": {
+  "min": [
+   -0.016,
+   0.0,
+   -0.0
+  ],
+  "max": [
+   0.016,
+   0.3,
+   0.26
+  ]
+ },
+ "price": 185000,
+ "styles": [
+  "industrial",
+  "klasik",
+  "kampung"
+ ],
+ "tags": [
+  "konsol",
+  "besi",
+  "pasang:1.5"
+ ],
+ "materials": [
+  "baja_hitam",
+  "stainless"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/architecture/siku_besi_tempa.glb",
+ "thumb": "/assets/thumbnails/architecture/siku_besi_tempa.png",
+ "blend": "/assets/source-blender/architecture/siku_besi_tempa.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 960
+  }
+ ],
+ "version": 1
+}

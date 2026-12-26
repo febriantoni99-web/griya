@@ -1,0 +1,47 @@
+{
+ "id": "topi_wisuda",
+ "name": "Topi Wisuda",
+ "pack": "wearable",
+ "category": "kepala",
+ "placement": "ground",
+ "dims": [
+  0.3776,
+  0.138,
+  0.3776
+ ],
+ "bbox": {
+  "min": [
+   -0.1888,
+   -0.106,
+   -0.1888
+  ],
+  "max": [
+   0.1888,
+   0.032,
+   0.1888
+  ]
+ },
+ "price": 125000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "kulit_hitam",
+  "bunga_kuning"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/topi_wisuda.glb",
+ "thumb": "/assets/thumbnails/wearable/topi_wisuda.png",
+ "blend": "/assets/source-blender/wearable/topi_wisuda.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 300
+  }
+ ],
+ "version": 1
+}

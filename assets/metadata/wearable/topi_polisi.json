@@ -1,0 +1,48 @@
+{
+ "id": "topi_polisi",
+ "name": "Topi Polisi",
+ "pack": "wearable",
+ "category": "kepala",
+ "placement": "ground",
+ "dims": [
+  0.2808,
+  0.155,
+  0.3296
+ ],
+ "bbox": {
+  "min": [
+   -0.1404,
+   -0.108,
+   -0.1536
+  ],
+  "max": [
+   0.1404,
+   0.047,
+   0.176
+  ]
+ },
+ "price": 185000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "kain_biru",
+  "kuningan"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/topi_polisi.glb",
+ "thumb": "/assets/thumbnails/wearable/topi_polisi.png",
+ "blend": "/assets/source-blender/wearable/topi_polisi.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 526
+  }
+ ],
+ "version": 1
+}

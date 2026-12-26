@@ -1,0 +1,105 @@
+{
+ "id": "sangkar_perkutut",
+ "name": "Sangkar Perkutut & Tiang",
+ "pack": "outdoor",
+ "category": "dekorasi_taman",
+ "placement": "ground",
+ "dims": [
+  0.414,
+  2.3183,
+  0.727
+ ],
+ "bbox": {
+  "min": [
+   -0.207,
+   0.0,
+   -0.205
+  ],
+  "max": [
+   0.207,
+   2.3183,
+   0.522
+  ]
+ },
+ "price": 650000,
+ "styles": [
+  "klasik",
+  "kampung"
+ ],
+ "tags": [
+  "taman",
+  "burung",
+  "hewan"
+ ],
+ "materials": [
+  "beton_halus",
+  "baja_hitam",
+  "kayu_mahoni",
+  "bambu",
+  "kuningan",
+  "kayu_oak",
+  "keramik_putih",
+  "kain_abu",
+  "kulit_coklat",
+  "plastik_hitam",
+  "bunga_merah"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "size": [
+    0.42,
+    2.0,
+    0.42
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "dengar",
+   "actions": [
+    "relax"
+   ],
+   "pos": [
+    0,
+    0,
+    0.95
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.95
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "hiburan": 8,
+  "beauty": 5
+ },
+ "glb": "/assets/game-glb/outdoor/sangkar_perkutut.glb",
+ "thumb": "/assets/thumbnails/outdoor/sangkar_perkutut.png",
+ "blend": "/assets/source-blender/outdoor/sangkar_perkutut.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4019
+  },
+  {
+   "level": 1,
+   "tris": 2105
+  },
+  {
+   "level": 2,
+   "tris": 1237
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,163 @@
+{
+ "id": "tiang_listrik",
+ "name": "Tiang Listrik Beton",
+ "pack": "environment",
+ "category": "jalan",
+ "placement": "ground",
+ "dims": [
+  0.67,
+  9.2,
+  1.9
+ ],
+ "bbox": {
+  "min": [
+   -0.335,
+   0.0,
+   -0.95
+  ],
+  "max": [
+   0.335,
+   9.2,
+   0.95
+  ]
+ },
+ "price": 0,
+ "styles": [],
+ "tags": [
+  "jalan",
+  "listrik"
+ ],
+ "materials": [
+  "beton_halus",
+  "beton_ekspos",
+  "baja_putih",
+  "kayu_mahoni",
+  "keramik_putih",
+  "baja_hitam",
+  "aluminium",
+  "karet_hitam",
+  "plastik_merah",
+  "kertas",
+  "plastik_hitam"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    4.6,
+    -0.0
+   ],
+   "size": [
+    0.36,
+    9.2,
+    0.36
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "tm0",
+   "type": "kabel",
+   "pos": [
+    0.13,
+    9.04,
+    0.85
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "tm1",
+   "type": "kabel",
+   "pos": [
+    0.13,
+    9.04,
+    -0.32
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "tm2",
+   "type": "kabel",
+   "pos": [
+    0.13,
+    9.04,
+    -0.85
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "tr0",
+   "type": "kabel",
+   "pos": [
+    0.27,
+    6.895,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "tr1",
+   "type": "kabel",
+   "pos": [
+    0.27,
+    7.155,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "tr2",
+   "type": "kabel",
+   "pos": [
+    0.27,
+    7.415,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ]
+  }
+ ],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/environment/tiang_listrik.glb",
+ "thumb": "/assets/thumbnails/environment/tiang_listrik.png",
+ "blend": "/assets/source-blender/environment/tiang_listrik.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3352
+  },
+  {
+   "level": 1,
+   "tris": 1485
+  },
+  {
+   "level": 2,
+   "tris": 974
+  }
+ ],
+ "version": 1
+}

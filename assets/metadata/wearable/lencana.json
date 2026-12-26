@@ -1,0 +1,47 @@
+{
+ "id": "lencana",
+ "name": "Lencana",
+ "pack": "wearable",
+ "category": "dada",
+ "placement": "ground",
+ "dims": [
+  0.038,
+  0.053,
+  0.01
+ ],
+ "bbox": {
+  "min": [
+   0.029,
+   0.004,
+   -0.0038
+  ],
+  "max": [
+   0.067,
+   0.057,
+   0.0062
+  ]
+ },
+ "price": 95000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "kuningan",
+  "plastik_merah"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/lencana.glb",
+ "thumb": "/assets/thumbnails/wearable/lencana.png",
+ "blend": "/assets/source-blender/wearable/lencana.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 124
+  }
+ ],
+ "version": 1
+}

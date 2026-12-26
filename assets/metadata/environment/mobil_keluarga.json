@@ -1,0 +1,137 @@
+{
+ "id": "mobil_keluarga",
+ "name": "Mobil Keluarga",
+ "pack": "environment",
+ "category": "kendaraan",
+ "placement": "ground",
+ "dims": [
+  2.11,
+  1.8848,
+  4.339
+ ],
+ "bbox": {
+  "min": [
+   -1.055,
+   -0.052,
+   -2.161
+  ],
+  "max": [
+   1.055,
+   1.8328,
+   2.178
+  ]
+ },
+ "price": 215000000,
+ "styles": [],
+ "tags": [
+  "jalan",
+  "kendaraan"
+ ],
+ "materials": [
+  "keramik_putih",
+  "plastik_hitam",
+  "baja_hitam",
+  "layar",
+  "cermin",
+  "aluminium",
+  "lampu_putih",
+  "plastik_merah",
+  "krom",
+  "plastik_putih",
+  "karet_hitam"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.84,
+    -0.0
+   ],
+   "size": [
+    1.72,
+    1.68,
+    4.3
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [
+  {
+   "node": "MOVE_roda_depan_kiri",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    6.2832
+   ]
+  },
+  {
+   "node": "MOVE_roda_depan_kanan",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    6.2832
+   ]
+  },
+  {
+   "node": "MOVE_roda_belakang_kiri",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    6.2832
+   ]
+  },
+  {
+   "node": "MOVE_roda_belakang_kanan",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    6.2832
+   ]
+  }
+ ],
+ "glb": "/assets/game-glb/environment/mobil_keluarga.glb",
+ "thumb": "/assets/thumbnails/environment/mobil_keluarga.png",
+ "blend": "/assets/source-blender/environment/mobil_keluarga.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 12706
+  },
+  {
+   "level": 1,
+   "tris": 3206
+  },
+  {
+   "level": 2,
+   "tris": 1317
+  }
+ ],
+ "version": 1,
+ "previews": [
+  "/assets/previews/environment/mobil_keluarga_depan.png",
+  "/assets/previews/environment/mobil_keluarga_samping.png",
+  "/assets/previews/environment/mobil_keluarga_belakang.png",
+  "/assets/previews/environment/mobil_keluarga_atas.png"
+ ]
+}

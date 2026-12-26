@@ -1,0 +1,67 @@
+{
+ "id": "gorden_panjang",
+ "name": "Gorden Panjang Dua Sisi",
+ "pack": "living",
+ "category": "gorden",
+ "placement": "wall",
+ "dims": [
+  2.256,
+  2.374,
+  0.1546
+ ],
+ "bbox": {
+  "min": [
+   -1.128,
+   0.012,
+   -0.0006
+  ],
+  "max": [
+   1.128,
+   2.386,
+   0.154
+  ]
+ },
+ "price": 590000,
+ "styles": [
+  "klasik",
+  "minimalis",
+  "tropis"
+ ],
+ "tags": [
+  "gorden",
+  "tirai",
+  "jendela",
+  "pasang:0.05"
+ ],
+ "materials": [
+  "kuningan",
+  "kain_krem",
+  "kain_terakota"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "comfort": 3,
+  "beauty": 8
+ },
+ "glb": "/assets/game-glb/living/gorden_panjang.glb",
+ "thumb": "/assets/thumbnails/living/gorden_panjang.png",
+ "blend": "/assets/source-blender/living/gorden_panjang.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 10076
+  },
+  {
+   "level": 1,
+   "tris": 4488
+  },
+  {
+   "level": 2,
+   "tris": 2188
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,71 @@
+{
+ "id": "menara_pandang",
+ "name": "Menara Pandang",
+ "pack": "city",
+ "category": "landmark",
+ "placement": "ground",
+ "dims": [
+  31.5,
+  134.8,
+  31.5
+ ],
+ "bbox": {
+  "min": [
+   -15.75,
+   0.0,
+   -15.75
+  ],
+  "max": [
+   15.75,
+   134.8,
+   15.75
+  ]
+ },
+ "price": 380000000000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "wisata",
+  "era:metropolitan"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "rumput",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua",
+  "granit_abu",
+  "plastik_hitam",
+  "kaca_bening",
+  "cat_putih",
+  "atap_sirap",
+  "plastik_merah",
+  "baja_putih",
+  "kuningan"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/menara_pandang.glb",
+ "thumb": "/assets/thumbnails/city/menara_pandang.png",
+ "blend": "/assets/source-blender/city/menara_pandang.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3806
+  },
+  {
+   "level": 1,
+   "tris": 1745
+  },
+  {
+   "level": 2,
+   "tris": 888
+  }
+ ],
+ "version": 1
+}

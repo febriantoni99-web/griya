@@ -1,0 +1,76 @@
+{
+ "id": "supermarket",
+ "name": "Supermarket",
+ "pack": "city",
+ "category": "niaga",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  12.9,
+  31.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   0.0,
+   -15.8
+  ],
+  "max": [
+   15.8,
+   12.9,
+   15.8
+  ]
+ },
+ "price": 28000000000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "belanja",
+  "toko"
+ ],
+ "materials": [
+  "beton_halus",
+  "aspal",
+  "cat_putih",
+  "atap_spandek",
+  "kaca_bening",
+  "plastik_hitam",
+  "kain_krem",
+  "aluminium",
+  "plastik_merah",
+  "plastik_hijau",
+  "bunga_kuning",
+  "plastik_biru",
+  "cat_abu",
+  "baja_hitam",
+  "cat_arang",
+  "paving",
+  "rumput",
+  "kulit_pohon",
+  "daun_hijau"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/supermarket.glb",
+ "thumb": "/assets/thumbnails/city/supermarket.png",
+ "blend": "/assets/source-blender/city/supermarket.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1248
+  },
+  {
+   "level": 1,
+   "tris": 901
+  },
+  {
+   "level": 2,
+   "tris": 643
+  }
+ ],
+ "version": 1
+}

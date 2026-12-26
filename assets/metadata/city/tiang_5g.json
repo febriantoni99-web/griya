@@ -1,0 +1,57 @@
+{
+ "id": "tiang_5g",
+ "name": "Tiang Seluler 5G",
+ "pack": "city",
+ "category": "perlengkapan",
+ "placement": "ground",
+ "dims": [
+  1.1,
+  12.34,
+  2.45
+ ],
+ "bbox": {
+  "min": [
+   -0.55,
+   0.0,
+   -0.55
+  ],
+  "max": [
+   0.55,
+   12.34,
+   1.9
+  ]
+ },
+ "price": 320000000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "kota",
+  "jaringan"
+ ],
+ "materials": [
+  "beton_halus",
+  "aluminium",
+  "baja_putih",
+  "plastik_putih",
+  "baja_hitam",
+  "plastik_hitam",
+  "lampu_putih",
+  "plastik_merah",
+  "plastik_biru"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/tiang_5g.glb",
+ "thumb": "/assets/thumbnails/city/tiang_5g.png",
+ "blend": "/assets/source-blender/city/tiang_5g.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 338
+  }
+ ],
+ "version": 1
+}

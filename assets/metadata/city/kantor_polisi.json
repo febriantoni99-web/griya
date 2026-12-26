@@ -1,0 +1,76 @@
+{
+ "id": "kantor_polisi",
+ "name": "Kantor Polisi",
+ "pack": "city",
+ "category": "layanan",
+ "placement": "ground",
+ "dims": [
+  31.5,
+  17.0064,
+  15.5
+ ],
+ "bbox": {
+  "min": [
+   -15.75,
+   0.0,
+   -7.75
+  ],
+  "max": [
+   15.75,
+   17.0064,
+   7.75
+  ]
+ },
+ "price": 12000000000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:2x1",
+  "keamanan",
+  "era:kota"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "rumput",
+  "cat_putih",
+  "baja_hitam",
+  "kaca_bening",
+  "plastik_biru",
+  "kuningan",
+  "kayu_putih",
+  "atap_spandek",
+  "plastik_merah",
+  "lampu_putih",
+  "aspal",
+  "aluminium",
+  "plastik_hitam",
+  "kain_putih",
+  "kulit_pohon",
+  "daun_tua",
+  "daun_hijau"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/kantor_polisi.glb",
+ "thumb": "/assets/thumbnails/city/kantor_polisi.png",
+ "blend": "/assets/source-blender/city/kantor_polisi.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1310
+  },
+  {
+   "level": 1,
+   "tris": 584
+  },
+  {
+   "level": 2,
+   "tris": 436
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,105 @@
+{
+ "id": "pohon_mangga",
+ "name": "Pohon Mangga",
+ "pack": "outdoor",
+ "category": "pohon",
+ "placement": "ground",
+ "dims": [
+  3.9484,
+  4.5119,
+  4.0755
+ ],
+ "bbox": {
+  "min": [
+   -2.0191,
+   -0.0569,
+   -1.9965
+  ],
+  "max": [
+   1.9293,
+   4.455,
+   2.079
+  ]
+ },
+ "price": 1850000,
+ "styles": [
+  "tropis",
+  "kampung"
+ ],
+ "tags": [
+  "tanaman",
+  "peneduh",
+  "buah"
+ ],
+ "materials": [
+  "kulit_pohon",
+  "daun_tua",
+  "daun_hijau",
+  "daun_muda",
+  "bunga_kuning"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "size": [
+    0.4,
+    2.0,
+    0.4
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "rawat",
+   "actions": [
+    "garden"
+   ],
+   "pos": [
+    0,
+    0,
+    0.85
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.85
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "beauty": 9,
+  "comfort": 3
+ },
+ "glb": "/assets/game-glb/outdoor/pohon_mangga.glb",
+ "thumb": "/assets/thumbnails/outdoor/pohon_mangga.png",
+ "blend": "/assets/source-blender/outdoor/pohon_mangga.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 8278
+  },
+  {
+   "level": 1,
+   "tris": 3724
+  },
+  {
+   "level": 2,
+   "tris": 1408
+  }
+ ],
+ "version": 1,
+ "previews": [
+  "/assets/previews/outdoor/pohon_mangga_depan.png",
+  "/assets/previews/outdoor/pohon_mangga_samping.png",
+  "/assets/previews/outdoor/pohon_mangga_belakang.png",
+  "/assets/previews/outdoor/pohon_mangga_atas.png"
+ ]
+}

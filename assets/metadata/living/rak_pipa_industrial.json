@@ -1,0 +1,143 @@
+{
+ "id": "rak_pipa_industrial",
+ "name": "Rak Pipa Besi Industrial",
+ "pack": "living",
+ "category": "rak",
+ "placement": "floor",
+ "dims": [
+  1.15,
+  2.0131,
+  0.3631
+ ],
+ "bbox": {
+  "min": [
+   -0.575,
+   0.0,
+   -0.1861
+  ],
+  "max": [
+   0.575,
+   2.0131,
+   0.177
+  ]
+ },
+ "price": 2850000,
+ "styles": [
+  "industrial"
+ ],
+ "tags": [
+  "rak",
+  "buku",
+  "besi",
+  "penyimpanan"
+ ],
+ "materials": [
+  "baja_hitam",
+  "kayu_walnut",
+  "kayu_pinus",
+  "plastik_merah",
+  "kertas",
+  "cat_kuning",
+  "cat_arang",
+  "plastik_biru",
+  "kuningan",
+  "kulit_hitam",
+  "kain_hijau",
+  "cat_terakota",
+  "kain_biru",
+  "plastik_hijau",
+  "kain_terakota",
+  "kain_putih",
+  "kain_krem",
+  "aluminium",
+  "beton_halus",
+  "daun_tua",
+  "daun_hijau"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.93,
+    -0.0
+   ],
+   "size": [
+    1.15,
+    1.86,
+    0.34
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.175
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "baca",
+   "actions": [
+    "read"
+   ],
+   "pos": [
+    0,
+    0,
+    0.57
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.57
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "hiburan": 6,
+  "comfort": 1,
+  "beauty": 8
+ },
+ "clearance": {
+  "front": 0.55
+ },
+ "glb": "/assets/game-glb/living/rak_pipa_industrial.glb",
+ "thumb": "/assets/thumbnails/living/rak_pipa_industrial.png",
+ "blend": "/assets/source-blender/living/rak_pipa_industrial.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 9460
+  },
+  {
+   "level": 1,
+   "tris": 4000
+  },
+  {
+   "level": 2,
+   "tris": 2026
+  }
+ ],
+ "version": 1,
+ "surfaces": [
+  [
+   -0.455,
+   -0.14,
+   0.455,
+   0.15,
+   0.984
+  ]
+ ]
+}

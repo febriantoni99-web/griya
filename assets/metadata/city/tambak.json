@@ -1,0 +1,69 @@
+{
+ "id": "tambak",
+ "name": "Tambak",
+ "pack": "city",
+ "category": "tani",
+ "placement": "ground",
+ "dims": [
+  15.5069,
+  7.2576,
+  15.5077
+ ],
+ "bbox": {
+  "min": [
+   -7.7569,
+   0.0,
+   -7.75
+  ],
+  "max": [
+   7.75,
+   7.2576,
+   7.7577
+  ]
+ },
+ "price": 260000000,
+ "styles": [
+  "kampung"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "era:kampung"
+ ],
+ "materials": [
+  "tanah",
+  "air",
+  "rumput",
+  "plastik_biru",
+  "aluminium",
+  "plastik_merah",
+  "baja_hitam",
+  "plastik_putih",
+  "bambu",
+  "kain_putih",
+  "kayu_jati",
+  "atap_sirap",
+  "kayu_mahoni",
+  "kaca_bening",
+  "kayu_pinus",
+  "kulit_pohon",
+  "daun_hijau"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/tambak.glb",
+ "thumb": "/assets/thumbnails/city/tambak.png",
+ "blend": "/assets/source-blender/city/tambak.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1216
+  },
+  {
+   "level": 1,
+   "tris": 456
+  }
+ ],
+ "version": 1
+}

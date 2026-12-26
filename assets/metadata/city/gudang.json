@@ -1,0 +1,78 @@
+{
+ "id": "gudang",
+ "name": "Gudang",
+ "pack": "city",
+ "category": "industri",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  9.2,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   0.0,
+   -7.8
+  ],
+  "max": [
+   15.8,
+   9.2,
+   7.8
+  ]
+ },
+ "price": 7200000000,
+ "styles": [
+  "industrial"
+ ],
+ "tags": [
+  "tapak:2x1",
+  "logistik",
+  "gudang"
+ ],
+ "materials": [
+  "beton_halus",
+  "beton_ekspos",
+  "cat_biru_langit",
+  "cat_putih",
+  "cat_arang",
+  "atap_spandek",
+  "aluminium",
+  "bunga_kuning",
+  "plastik_merah",
+  "plastik_hitam",
+  "kaca_bening",
+  "kayu_putih",
+  "baja_putih",
+  "kayu_pinus",
+  "kayu_oak",
+  "kertas",
+  "baja_hitam",
+  "aspal",
+  "daun_hijau",
+  "kulit_pohon",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/gudang.glb",
+ "thumb": "/assets/thumbnails/city/gudang.png",
+ "blend": "/assets/source-blender/city/gudang.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1636
+  },
+  {
+   "level": 1,
+   "tris": 1305
+  },
+  {
+   "level": 2,
+   "tris": 523
+  }
+ ],
+ "version": 1
+}

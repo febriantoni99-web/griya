@@ -1,0 +1,56 @@
+{
+ "id": "molen_proyek",
+ "name": "Molen Proyek",
+ "pack": "city",
+ "category": "perlengkapan",
+ "placement": "ground",
+ "dims": [
+  5.2467,
+  2.0751,
+  2.7934
+ ],
+ "bbox": {
+  "min": [
+   -2.85,
+   0.0,
+   -1.5035
+  ],
+  "max": [
+   2.3967,
+   2.0751,
+   1.2899
+  ]
+ },
+ "price": 14500000,
+ "styles": [
+  "industrial"
+ ],
+ "tags": [
+  "kota",
+  "proyek"
+ ],
+ "materials": [
+  "plastik_merah",
+  "baja_hitam",
+  "beton_halus",
+  "karet_hitam",
+  "aluminium",
+  "bunga_kuning",
+  "kertas",
+  "plastik_hitam"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/molen_proyek.glb",
+ "thumb": "/assets/thumbnails/city/molen_proyek.png",
+ "blend": "/assets/source-blender/city/molen_proyek.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 701
+  }
+ ],
+ "version": 1
+}

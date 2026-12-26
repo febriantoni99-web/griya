@@ -1,0 +1,83 @@
+{
+ "id": "pltu",
+ "name": "Pembangkit Listrik Uap",
+ "pack": "city",
+ "category": "utilitas",
+ "placement": "ground",
+ "dims": [
+  47.6,
+  44.03,
+  31.6
+ ],
+ "bbox": {
+  "min": [
+   -23.8,
+   0.0,
+   -15.8
+  ],
+  "max": [
+   23.8,
+   44.03,
+   15.8
+  ]
+ },
+ "price": 260000000000,
+ "styles": [
+  "industrial"
+ ],
+ "tags": [
+  "tapak:3x2",
+  "listrik",
+  "uap",
+  "industri"
+ ],
+ "materials": [
+  "beton_halus",
+  "beton_ekspos",
+  "cat_abu",
+  "cat_arang",
+  "atap_spandek",
+  "kayu_putih",
+  "plastik_hitam",
+  "kaca_bening",
+  "bunga_kuning",
+  "aluminium",
+  "plastik_biru",
+  "cat_putih",
+  "baja_hitam",
+  "plastik_merah",
+  "baja_putih",
+  "air",
+  "bunga_putih",
+  "marmer_hitam",
+  "cat_hijau_sage",
+  "genteng_tanah",
+  "genteng_beton",
+  "aspal",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/pltu.glb",
+ "thumb": "/assets/thumbnails/city/pltu.png",
+ "blend": "/assets/source-blender/city/pltu.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4148
+  },
+  {
+   "level": 1,
+   "tris": 2698
+  },
+  {
+   "level": 2,
+   "tris": 1006
+  }
+ ],
+ "version": 1
+}

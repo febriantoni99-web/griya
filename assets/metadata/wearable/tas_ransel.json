@@ -1,0 +1,51 @@
+{
+ "id": "tas_ransel",
+ "name": "Tas Ransel",
+ "pack": "wearable",
+ "category": "punggung",
+ "placement": "ground",
+ "dims": [
+  0.3838,
+  0.472,
+  0.4496
+ ],
+ "bbox": {
+  "min": [
+   -0.1814,
+   -0.215,
+   -0.2
+  ],
+  "max": [
+   0.2024,
+   0.257,
+   0.2496
+  ]
+ },
+ "price": 245000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "kulit_hitam",
+  "kain_biru",
+  "kulit_coklat",
+  "kuningan",
+  "stainless",
+  "plastik_hitam"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/tas_ransel.glb",
+ "thumb": "/assets/thumbnails/wearable/tas_ransel.png",
+ "blend": "/assets/source-blender/wearable/tas_ransel.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 624
+  }
+ ],
+ "version": 1
+}

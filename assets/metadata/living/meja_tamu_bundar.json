@@ -1,0 +1,110 @@
+{
+ "id": "meja_tamu_bundar",
+ "name": "Meja Tamu Bundar Susun",
+ "pack": "living",
+ "category": "meja",
+ "placement": "floor",
+ "dims": [
+  1.12,
+  0.4309,
+  0.81
+ ],
+ "bbox": {
+  "min": [
+   -0.55,
+   -0.0009,
+   -0.44
+  ],
+  "max": [
+   0.57,
+   0.43,
+   0.37
+  ]
+ },
+ "price": 1750000,
+ "styles": [
+  "minimalis",
+  "scandinavian"
+ ],
+ "tags": [
+  "meja",
+  "marmer",
+  "bundar"
+ ],
+ "materials": [
+  "marmer_putih",
+  "baja_hitam",
+  "kayu_walnut"
+ ],
+ "colliders": [
+  {
+   "center": [
+    -0.17,
+    0.215,
+    -0.06
+   ],
+   "size": [
+    0.6536,
+    0.43,
+    0.6536
+   ]
+  },
+  {
+   "center": [
+    0.32,
+    0.17,
+    0.12
+   ],
+   "size": [
+    0.43,
+    0.34,
+    0.43
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "comfort": 2,
+  "beauty": 6
+ },
+ "clearance": {
+  "front": 0.35,
+  "back": 0.35
+ },
+ "glb": "/assets/game-glb/living/meja_tamu_bundar.glb",
+ "thumb": "/assets/thumbnails/living/meja_tamu_bundar.png",
+ "blend": "/assets/source-blender/living/meja_tamu_bundar.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4084
+  },
+  {
+   "level": 1,
+   "tris": 1812
+  },
+  {
+   "level": 2,
+   "tris": 632
+  }
+ ],
+ "version": 1,
+ "surfaces": [
+  [
+   -0.43,
+   -0.32,
+   0.09,
+   0.2,
+   0.43
+  ],
+  [
+   0.16,
+   0.07,
+   0.48,
+   0.28,
+   0.34
+  ]
+ ]
+}

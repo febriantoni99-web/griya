@@ -1,0 +1,57 @@
+{
+ "id": "lampu_lalu_lintas",
+ "name": "Lampu Lalu Lintas",
+ "pack": "city",
+ "category": "perlengkapan",
+ "placement": "ground",
+ "dims": [
+  4.9516,
+  5.82,
+  0.97
+ ],
+ "bbox": {
+  "min": [
+   -2.2008,
+   0.0,
+   -0.37
+  ],
+  "max": [
+   2.7508,
+   5.82,
+   0.6
+  ]
+ },
+ "price": 38000000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "kota",
+  "jalan"
+ ],
+ "materials": [
+  "beton_halus",
+  "baja_hitam",
+  "bunga_kuning",
+  "plastik_hitam",
+  "plastik_hijau",
+  "plastik_merah",
+  "cat_putih",
+  "aluminium",
+  "layar"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/lampu_lalu_lintas.glb",
+ "thumb": "/assets/thumbnails/city/lampu_lalu_lintas.png",
+ "blend": "/assets/source-blender/city/lampu_lalu_lintas.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 332
+  }
+ ],
+ "version": 1
+}

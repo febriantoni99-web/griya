@@ -1,0 +1,81 @@
+{
+ "id": "studio_tv",
+ "name": "Studio Televisi",
+ "pack": "city",
+ "category": "kantor",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  54.0,
+  31.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   0.0,
+   -15.8
+  ],
+  "max": [
+   15.8,
+   54.0,
+   15.8
+  ]
+ },
+ "price": 120000000000,
+ "styles": [
+  "industrial",
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "kantor",
+  "media",
+  "televisi"
+ ],
+ "materials": [
+  "beton_halus",
+  "ubin_abu_60",
+  "cat_arang",
+  "plastik_merah",
+  "bunga_kuning",
+  "plastik_hijau",
+  "plastik_biru",
+  "aluminium",
+  "baja_putih",
+  "baja_hitam",
+  "plastik_hitam",
+  "kaca_bening",
+  "cat_putih",
+  "granit_abu",
+  "layar",
+  "cat_biru_langit",
+  "lampu_hangat",
+  "aspal",
+  "rumput",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/studio_tv.glb",
+ "thumb": "/assets/thumbnails/city/studio_tv.png",
+ "blend": "/assets/source-blender/city/studio_tv.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2299
+  },
+  {
+   "level": 1,
+   "tris": 1061
+  },
+  {
+   "level": 2,
+   "tris": 900
+  }
+ ],
+ "version": 1
+}

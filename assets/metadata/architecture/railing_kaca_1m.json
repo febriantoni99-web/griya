@@ -1,0 +1,99 @@
+{
+ "id": "railing_kaca_1m",
+ "name": "Railing Kaca Tanpa Rangka 1 m",
+ "pack": "architecture",
+ "category": "railing",
+ "placement": "floor",
+ "dims": [
+  1.0,
+  1.0,
+  0.076
+ ],
+ "bbox": {
+  "min": [
+   -0.5,
+   0.0,
+   -0.038
+  ],
+  "max": [
+   0.5,
+   1.0,
+   0.038
+  ]
+ },
+ "price": 1850000,
+ "styles": [
+  "minimalis",
+  "scandinavian"
+ ],
+ "tags": [
+  "railing",
+  "modul",
+  "kaca"
+ ],
+ "materials": [
+  "aluminium",
+  "kaca_bening",
+  "karet_hitam",
+  "stainless"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.5,
+    -0.0
+   ],
+   "size": [
+    1.0,
+    1.0,
+    0.08
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "ujung_kiri",
+   "type": "railing",
+   "pos": [
+    -0.5,
+    0,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "ujung_kanan",
+   "type": "railing",
+   "pos": [
+    0.5,
+    0,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ]
+  }
+ ],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 2
+ },
+ "glb": "/assets/game-glb/architecture/railing_kaca_1m.glb",
+ "thumb": "/assets/thumbnails/architecture/railing_kaca_1m.png",
+ "blend": "/assets/source-blender/architecture/railing_kaca_1m.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 188
+  }
+ ],
+ "version": 1
+}

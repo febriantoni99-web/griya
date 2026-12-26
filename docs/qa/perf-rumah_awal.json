@@ -1,0 +1,60 @@
+{
+ "template": "rumah_awal",
+ "waktu": "2026-12-25T07:31:53.168Z",
+ "resolusi": "1920x1080",
+ "bebanCpuSebelum": 0.12,
+ "ramBebasMB": 890,
+ "hasil": [
+  {
+   "mutu": "medium",
+   "tampilan": "potongan",
+   "fps": 53.8,
+   "p95Ms": 33.3,
+   "cpuMs": 16.6,
+   "gpuMs": 12.1,
+   "drawCall": 431,
+   "segitiga": 1436948,
+   "tekstur": 322,
+   "bebanCpuMesin": 0.72
+  },
+  {
+   "mutu": "medium",
+   "tampilan": "utuh",
+   "fps": 48,
+   "p95Ms": 33.4,
+   "cpuMs": 21.6,
+   "gpuMs": 12.6,
+   "drawCall": 448,
+   "segitiga": 1507390,
+   "tekstur": 324,
+   "bebanCpuMesin": 0.74
+  },
+  {
+   "mutu": "high",
+   "tampilan": "potongan",
+   "fps": 25.3,
+   "p95Ms": 50,
+   "cpuMs": 29.6,
+   "gpuMs": 18.8,
+   "drawCall": 460,
+   "segitiga": 1554303,
+   "tekstur": 327,
+   "bebanCpuMesin": 0.48
+  },
+  {
+   "mutu": "high",
+   "tampilan": "utuh",
+   "fps": 30.2,
+   "p95Ms": 50,
+   "cpuMs": 33.2,
+   "gpuMs": 23.4,
+   "drawCall": 455,
+   "segitiga": 1616267,
+   "tekstur": 327,
+   "bebanCpuMesin": 0.98
+  }
+ ],
+ "gpu": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1050 (0x00001C8D) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+ "heapMB": 274,
+ "error": []
+}

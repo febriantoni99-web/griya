@@ -1,0 +1,82 @@
+{
+ "id": "terminal_angkot",
+ "name": "Terminal Angkot",
+ "pack": "city",
+ "category": "transportasi",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  7.2008,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   -0.0908,
+   -7.8
+  ],
+  "max": [
+   15.8,
+   7.11,
+   7.8
+  ]
+ },
+ "price": 3600000000,
+ "styles": [
+  "kampung",
+  "tropis"
+ ],
+ "tags": [
+  "tapak:2x1",
+  "angkot",
+  "terminal"
+ ],
+ "materials": [
+  "beton_halus",
+  "aspal",
+  "bunga_kuning",
+  "plastik_hijau",
+  "genteng_tanah",
+  "kayu_putih",
+  "kayu_jati",
+  "kayu_oak",
+  "plastik_hitam",
+  "plastik_biru",
+  "plastik_merah",
+  "cat_kuning",
+  "kaca_bening",
+  "cat_putih",
+  "cat_hijau_sage",
+  "atap_spandek",
+  "kain_putih",
+  "kain_terakota",
+  "cat_krem",
+  "rumput",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua",
+  "daun_muda"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/terminal_angkot.glb",
+ "thumb": "/assets/thumbnails/city/terminal_angkot.png",
+ "blend": "/assets/source-blender/city/terminal_angkot.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1906
+  },
+  {
+   "level": 1,
+   "tris": 1352
+  },
+  {
+   "level": 2,
+   "tris": 614
+  }
+ ],
+ "version": 1
+}

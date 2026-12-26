@@ -1,0 +1,77 @@
+{
+ "id": "railing_tangga_besi",
+ "name": "Railing Tangga Besi Miring",
+ "pack": "architecture",
+ "category": "railing",
+ "placement": "floor",
+ "dims": [
+  1.0,
+  1.642,
+  0.08
+ ],
+ "bbox": {
+  "min": [
+   -0.5,
+   0.0,
+   -0.04
+  ],
+  "max": [
+   0.5,
+   1.642,
+   0.04
+  ]
+ },
+ "price": 1350000,
+ "styles": [
+  "industrial",
+  "minimalis",
+  "klasik"
+ ],
+ "tags": [
+  "railing",
+  "tangga",
+  "besi"
+ ],
+ "materials": [
+  "kayu_jati",
+  "baja_hitam"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.85,
+    -0.0
+   ],
+   "size": [
+    1.0,
+    1.7,
+    0.08
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 2
+ },
+ "glb": "/assets/game-glb/architecture/railing_tangga_besi.glb",
+ "thumb": "/assets/thumbnails/architecture/railing_tangga_besi.png",
+ "blend": "/assets/source-blender/architecture/railing_tangga_besi.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1628
+  },
+  {
+   "level": 1,
+   "tris": 718
+  },
+  {
+   "level": 2,
+   "tris": 390
+  }
+ ],
+ "version": 1
+}

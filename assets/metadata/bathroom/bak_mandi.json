@@ -1,0 +1,157 @@
+{
+ "id": "bak_mandi",
+ "name": "Bak Mandi Keramik & Gayung",
+ "pack": "bathroom",
+ "category": "bak_mandi",
+ "placement": "floor",
+ "dims": [
+  0.924,
+  1.065,
+  0.747
+ ],
+ "bbox": {
+  "min": [
+   -0.462,
+   0.0,
+   -0.362
+  ],
+  "max": [
+   0.462,
+   1.065,
+   0.385
+  ]
+ },
+ "price": 1600000,
+ "styles": [
+  "kampung",
+  "tropis"
+ ],
+ "tags": [
+  "mandi",
+  "gayung",
+  "air"
+ ],
+ "materials": [
+  "ubin_mosaik_biru",
+  "keramik_putih",
+  "air",
+  "stainless",
+  "krom",
+  "plastik_putih",
+  "karet_hitam",
+  "plastik_merah",
+  "bunga_kuning"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.36,
+    -0.0
+   ],
+   "size": [
+    0.9,
+    0.72,
+    0.7
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.35
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "air",
+   "type": "water",
+   "pos": [
+    0.17,
+    0.72,
+    -0.32
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "buang",
+   "type": "drain",
+   "pos": [
+    -0.28,
+    0,
+    0.35
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "mandi",
+   "actions": [
+    "shower",
+    "bathe",
+    "wash_hands"
+   ],
+   "pos": [
+    0,
+    0,
+    0.66
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.72
+   ]
+  }
+ ],
+ "movingParts": [],
+ "utilities": {
+  "water": true,
+  "drain": true
+ },
+ "effects": {
+  "kebersihan": 60,
+  "kenyamanan": 4,
+  "comfort": 2,
+  "beauty": 3
+ },
+ "clearance": {
+  "front": 0.8
+ },
+ "glb": "/assets/game-glb/bathroom/bak_mandi.glb",
+ "thumb": "/assets/thumbnails/bathroom/bak_mandi.png",
+ "blend": "/assets/source-blender/bathroom/bak_mandi.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 7244
+  },
+  {
+   "level": 1,
+   "tris": 3197
+  },
+  {
+   "level": 2,
+   "tris": 1130
+  }
+ ],
+ "version": 1
+}

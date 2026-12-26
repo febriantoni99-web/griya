@@ -1,0 +1,214 @@
+{
+ "id": "kabinet_tinggi_60",
+ "name": "Kabinet Tinggi Pantry 60 cm",
+ "pack": "kitchen",
+ "category": "kabinet_dapur",
+ "placement": "floor",
+ "dims": [
+  0.6,
+  2.15,
+  0.599
+ ],
+ "bbox": {
+  "min": [
+   -0.3,
+   0.0,
+   -0.3
+  ],
+  "max": [
+   0.3,
+   2.15,
+   0.299
+  ]
+ },
+ "price": 4850000,
+ "styles": [
+  "minimalis",
+  "scandinavian"
+ ],
+ "tags": [
+  "dapur",
+  "modular",
+  "penyimpanan",
+  "pantry"
+ ],
+ "materials": [
+  "baja_hitam",
+  "kayu_putih",
+  "kaca_bening",
+  "pasir",
+  "kayu_jati",
+  "kertas",
+  "tanah",
+  "bunga_kuning",
+  "plastik_merah",
+  "kain_terakota",
+  "kain_hijau",
+  "kaca_buram",
+  "plastik_biru",
+  "plastik_hijau",
+  "aluminium",
+  "plastik_hitam",
+  "kain_krem",
+  "plastik_putih",
+  "kayu_oak"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    1.075,
+    -0.0
+   ],
+   "size": [
+    0.6,
+    2.15,
+    0.6
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "kiri",
+   "type": "kabinet",
+   "pos": [
+    -0.3,
+    0,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "kanan",
+   "type": "kabinet",
+   "pos": [
+    0.3,
+    0,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "ambil",
+   "actions": [
+    "get_food"
+   ],
+   "pos": [
+    0,
+    0,
+    0.62
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.62
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_bawah_1",
+   "type": "hinge",
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.7453
+   ]
+  },
+  {
+   "node": "MOVE_bawah_2",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.7453
+   ]
+  },
+  {
+   "node": "MOVE_atas_1",
+   "type": "hinge",
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.7453
+   ]
+  },
+  {
+   "node": "MOVE_atas_2",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.7453
+   ]
+  }
+ ],
+ "effects": {
+  "comfort": 2,
+  "beauty": 2,
+  "lapar": 2
+ },
+ "clearance": {
+  "front": 0.7
+ },
+ "glb": "/assets/game-glb/kitchen/kabinet_tinggi_60.glb",
+ "thumb": "/assets/thumbnails/kitchen/kabinet_tinggi_60.png",
+ "blend": "/assets/source-blender/kitchen/kabinet_tinggi_60.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 6340
+  },
+  {
+   "level": 1,
+   "tris": 1726
+  },
+  {
+   "level": 2,
+   "tris": 580
+  }
+ ],
+ "version": 1
+}

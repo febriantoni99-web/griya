@@ -1,0 +1,104 @@
+{
+ "id": "air_mancur_gentong",
+ "name": "Air Mancur Gentong",
+ "pack": "outdoor",
+ "category": "kolam",
+ "placement": "ground",
+ "dims": [
+  1.06,
+  0.9511,
+  1.1501
+ ],
+ "bbox": {
+  "min": [
+   -0.53,
+   0.0,
+   -0.53
+  ],
+  "max": [
+   0.53,
+   0.9511,
+   0.6201
+  ]
+ },
+ "price": 1950000,
+ "styles": [
+  "tropis",
+  "klasik"
+ ],
+ "tags": [
+  "taman",
+  "dekorasi"
+ ],
+ "materials": [
+  "batu_alam",
+  "air",
+  "koral",
+  "batu_kali",
+  "kertas",
+  "cat_terakota",
+  "daun_muda",
+  "daun_hijau"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.4,
+    -0.0
+   ],
+   "size": [
+    1.0,
+    0.8,
+    1.0
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "nikmati",
+   "actions": [
+    "relax"
+   ],
+   "pos": [
+    0,
+    0,
+    0.95
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.95
+   ]
+  }
+ ],
+ "movingParts": [],
+ "utilities": {
+  "watts": 25
+ },
+ "effects": {
+  "hiburan": 4,
+  "beauty": 9
+ },
+ "glb": "/assets/game-glb/outdoor/air_mancur_gentong.glb",
+ "thumb": "/assets/thumbnails/outdoor/air_mancur_gentong.png",
+ "blend": "/assets/source-blender/outdoor/air_mancur_gentong.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 5331
+  },
+  {
+   "level": 1,
+   "tris": 2364
+  },
+  {
+   "level": 2,
+   "tris": 897
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,194 @@
+[
+ {
+  "era": 0,
+  "mode": "city",
+  "mutu": "medium",
+  "fps": 60,
+  "p95": 16.8,
+  "gpuMs": 12,
+  "cpuMs": 2.8,
+  "skala": 1,
+  "draw": 47,
+  "segitigaRb": 482,
+  "bangunan": 48,
+  "kendaraan": 6,
+  "pejalan": 34,
+  "gpuSebelum": {
+   "suhu": 77,
+   "mhz": 139
+  },
+  "gpuSaat": {
+   "suhu": 93,
+   "mhz": 1417
+  },
+  "waktu": "2026-12-26T02:51:05.195Z"
+ },
+ {
+  "era": 0,
+  "mode": "live",
+  "mutu": "medium",
+  "fps": 58.4,
+  "p95": 16.8,
+  "gpuMs": 14.2,
+  "cpuMs": 10.5,
+  "skala": 1,
+  "draw": 324,
+  "segitigaRb": 197,
+  "bangunan": 48,
+  "kendaraan": 5,
+  "pejalan": 0,
+  "gpuSebelum": {
+   "suhu": 76,
+   "mhz": 139
+  },
+  "gpuSaat": {
+   "suhu": 92,
+   "mhz": 1265
+  },
+  "waktu": "2026-12-26T02:54:40.905Z"
+ },
+ {
+  "era": 2,
+  "mode": "city",
+  "mutu": "medium",
+  "fps": 56.7,
+  "p95": 16.8,
+  "gpuMs": 17.3,
+  "cpuMs": 2.8,
+  "skala": 1,
+  "draw": 56,
+  "segitigaRb": 626,
+  "bangunan": 221,
+  "kendaraan": 52,
+  "pejalan": 104,
+  "gpuSebelum": {
+   "suhu": 76,
+   "mhz": 139
+  },
+  "gpuSaat": {
+   "suhu": 93,
+   "mhz": 1392
+  },
+  "waktu": "2026-12-26T02:58:30.192Z"
+ },
+ {
+  "era": 2,
+  "mode": "live",
+  "mutu": "medium",
+  "fps": 59.4,
+  "p95": 16.8,
+  "gpuMs": 15.2,
+  "cpuMs": 12.1,
+  "skala": 1,
+  "draw": 382,
+  "segitigaRb": 178,
+  "bangunan": 221,
+  "kendaraan": 33,
+  "pejalan": 1,
+  "gpuSebelum": {
+   "suhu": 76,
+   "mhz": 139
+  },
+  "gpuSaat": {
+   "suhu": 92,
+   "mhz": 1252
+  },
+  "waktu": "2026-12-26T03:01:25.368Z"
+ },
+ {
+  "era": 4,
+  "mode": "city",
+  "mutu": "medium",
+  "fps": 52.9,
+  "p95": 33.3,
+  "gpuMs": 18,
+  "cpuMs": 3.9,
+  "skala": 0.6,
+  "draw": 80,
+  "segitigaRb": 927,
+  "bangunan": 583,
+  "kendaraan": 220,
+  "pejalan": 55,
+  "gpuSebelum": {
+   "suhu": 76,
+   "mhz": 139
+  },
+  "gpuSaat": {
+   "suhu": 93,
+   "mhz": 1468
+  },
+  "waktu": "2026-12-26T03:04:13.443Z"
+ },
+ {
+  "era": 4,
+  "mode": "live",
+  "mutu": "medium",
+  "fps": 44.7,
+  "p95": 49.9,
+  "gpuMs": 11.6,
+  "cpuMs": 12.4,
+  "skala": 0.75,
+  "draw": 381,
+  "segitigaRb": 229,
+  "bangunan": 583,
+  "kendaraan": 116,
+  "pejalan": 4,
+  "gpuSebelum": {
+   "suhu": 76,
+   "mhz": 139
+  },
+  "gpuSaat": {
+   "suhu": 93,
+   "mhz": 1594
+  },
+  "waktu": "2026-12-26T03:07:08.719Z"
+ },
+ {
+  "era": 4,
+  "mode": "city",
+  "mutu": "medium",
+  "fps": 49.9,
+  "p95": 33.4,
+  "gpuMs": 18.6,
+  "cpuMs": 4.2,
+  "skala": 0.65,
+  "draw": 63,
+  "segitigaRb": 782,
+  "bangunan": 536,
+  "kendaraan": 220,
+  "pejalan": 55,
+  "gpuSebelum": {
+   "suhu": 76,
+   "mhz": 139
+  },
+  "gpuSaat": {
+   "suhu": 93,
+   "mhz": 1341
+  },
+  "waktu": "2026-12-26T04:43:18.693Z"
+ },
+ {
+  "era": 4,
+  "mode": "live",
+  "mutu": "medium",
+  "fps": 53.5,
+  "p95": 33.3,
+  "gpuMs": 21.6,
+  "cpuMs": 48.7,
+  "skala": 0.7,
+  "draw": 377,
+  "segitigaRb": 237,
+  "bangunan": 536,
+  "kendaraan": 74,
+  "pejalan": 1,
+  "gpuSebelum": {
+   "suhu": 76,
+   "mhz": 139
+  },
+  "gpuSaat": {
+   "suhu": 93,
+   "mhz": 1493
+  },
+  "waktu": "2026-12-26T04:47:13.600Z"
+ }
+]

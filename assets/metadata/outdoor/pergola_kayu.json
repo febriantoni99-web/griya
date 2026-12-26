@@ -1,0 +1,140 @@
+{
+ "id": "pergola_kayu",
+ "name": "Pergola Kayu Rambat",
+ "pack": "outdoor",
+ "category": "gazebo",
+ "placement": "ground",
+ "dims": [
+  3.4,
+  2.5765,
+  2.75
+ ],
+ "bbox": {
+  "min": [
+   -1.7,
+   0.0,
+   -1.375
+  ],
+  "max": [
+   1.7,
+   2.5765,
+   1.375
+  ]
+ },
+ "price": 7200000,
+ "styles": [
+  "minimalis",
+  "klasik",
+  "tropis"
+ ],
+ "tags": [
+  "taman",
+  "peneduh",
+  "tanaman"
+ ],
+ "materials": [
+  "beton_ekspos",
+  "kayu_jati",
+  "stainless",
+  "kulit_pohon",
+  "daun_tua",
+  "daun_hijau",
+  "daun_muda",
+  "bunga_merah"
+ ],
+ "colliders": [
+  {
+   "center": [
+    -1.35,
+    1.1,
+    1.0
+   ],
+   "size": [
+    0.2,
+    2.2,
+    0.2
+   ]
+  },
+  {
+   "center": [
+    -1.35,
+    1.1,
+    -1.0
+   ],
+   "size": [
+    0.2,
+    2.2,
+    0.2
+   ]
+  },
+  {
+   "center": [
+    1.35,
+    1.1,
+    1.0
+   ],
+   "size": [
+    0.2,
+    2.2,
+    0.2
+   ]
+  },
+  {
+   "center": [
+    1.35,
+    1.1,
+    -1.0
+   ],
+   "size": [
+    0.2,
+    2.2,
+    0.2
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "teduh",
+   "actions": [
+    "relax",
+    "chat"
+   ],
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "facing": 0.0,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "beauty": 9,
+  "comfort": 4
+ },
+ "glb": "/assets/game-glb/outdoor/pergola_kayu.glb",
+ "thumb": "/assets/thumbnails/outdoor/pergola_kayu.png",
+ "blend": "/assets/source-blender/outdoor/pergola_kayu.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 5962
+  },
+  {
+   "level": 1,
+   "tris": 2683
+  },
+  {
+   "level": 2,
+   "tris": 1013
+  }
+ ],
+ "version": 1
+}

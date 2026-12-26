@@ -1,0 +1,240 @@
+{
+ "id": "kabinet_wastafel_2bak_120",
+ "name": "Kabinet Wastafel 2 Bak 120 cm",
+ "pack": "kitchen",
+ "category": "bak_cuci",
+ "placement": "floor",
+ "dims": [
+  1.2,
+  1.2256,
+  0.6
+ ],
+ "bbox": {
+  "min": [
+   -0.6,
+   0.0,
+   -0.3
+  ],
+  "max": [
+   0.6,
+   1.2256,
+   0.3
+  ]
+ },
+ "price": 5650000,
+ "styles": [
+  "minimalis",
+  "scandinavian"
+ ],
+ "tags": [
+  "dapur",
+  "modular",
+  "cuci_piring"
+ ],
+ "materials": [
+  "stainless",
+  "krom",
+  "plastik_hitam",
+  "baja_hitam",
+  "kayu_putih",
+  "granit_abu",
+  "plastik_putih",
+  "kayu_oak",
+  "plastik_hijau",
+  "plastik_biru"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.425,
+    -0.0
+   ],
+   "size": [
+    1.2,
+    0.85,
+    0.6
+   ]
+  },
+  {
+   "center": [
+    0,
+    1.04,
+    -0.22
+   ],
+   "size": [
+    0.7,
+    0.38,
+    0.12
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "kiri",
+   "type": "kabinet",
+   "pos": [
+    -0.6,
+    0,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "kanan",
+   "type": "kabinet",
+   "pos": [
+    0.6,
+    0,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "cuci_kiri",
+   "actions": [
+    "wash_dishes",
+    "wash_hands"
+   ],
+   "pos": [
+    -0.262,
+    0,
+    0.57
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    -0.262,
+    0,
+    0.57
+   ]
+  },
+  {
+   "id": "cuci_kanan",
+   "actions": [
+    "wash_dishes",
+    "wash_hands"
+   ],
+   "pos": [
+    0.32,
+    0,
+    0.57
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0.32,
+    0,
+    0.57
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_kiri_1",
+   "type": "hinge",
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.3963
+   ]
+  },
+  {
+   "node": "MOVE_kiri_2",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.3963
+   ]
+  },
+  {
+   "node": "MOVE_kanan_1",
+   "type": "hinge",
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.3963
+   ]
+  },
+  {
+   "node": "MOVE_kanan_2",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.3963
+   ]
+  }
+ ],
+ "utilities": {
+  "water": true,
+  "drain": true
+ },
+ "effects": {
+  "kebersihan": 10,
+  "comfort": 3,
+  "beauty": 3
+ },
+ "clearance": {
+  "front": 0.7
+ },
+ "glb": "/assets/game-glb/kitchen/kabinet_wastafel_2bak_120.glb",
+ "thumb": "/assets/thumbnails/kitchen/kabinet_wastafel_2bak_120.png",
+ "blend": "/assets/source-blender/kitchen/kabinet_wastafel_2bak_120.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 8976
+  },
+  {
+   "level": 1,
+   "tris": 2908
+  },
+  {
+   "level": 2,
+   "tris": 1084
+  }
+ ],
+ "version": 1
+}

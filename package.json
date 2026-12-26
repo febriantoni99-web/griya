@@ -1,0 +1,28 @@
+{
+  "name": "griya",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "description": "Griya - simulator kehidupan 3D dan pembangun rumah bernuansa Indonesia",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run manifest && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "manifest": "node scripts/build-manifest.mjs",
+    "assets:validate": "node scripts/validate-assets.mjs",
+    "server:build": "vite build --config vite.server.config.ts",
+    "server": "node dist-server/server.mjs"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.188.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

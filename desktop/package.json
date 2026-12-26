@@ -1,0 +1,71 @@
+{
+  "name": "griya-pc",
+  "version": "0.4.0",
+  "private": true,
+  "description": "Griya untuk Windows",
+  "author": "Griya",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win --publish never"
+  },
+  "build": {
+    "appId": "id.griya.game",
+    "productName": "Griya",
+    "directories": {
+      "output": "keluaran",
+      "buildResources": "ikon"
+    },
+    "files": [
+      "main.cjs"
+    ],
+    "extraResources": [
+      {
+        "from": "../dist",
+        "to": "game",
+        "filter": [
+          "**/*",
+          "!sw.js",
+          "!luring.json"
+        ]
+      }
+    ],
+    "electronLanguages": [
+      "id",
+      "en-US"
+    ],
+    "compression": "normal",
+    "win": {
+      "icon": "ikon/icon.png",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "Griya-Pasang-${version}.exe",
+      "shortcutName": "Griya",
+      "deleteAppDataOnUninstall": false
+    },
+    "portable": {
+      "artifactName": "Griya-Portabel-${version}.exe"
+    }
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0"
+  }
+}

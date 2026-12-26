@@ -1,0 +1,138 @@
+{
+ "id": "pintu_papan_kampung",
+ "name": "Pintu Papan Palang Kayu",
+ "pack": "architecture",
+ "category": "pintu",
+ "placement": "opening",
+ "dims": [
+  0.8,
+  2.0,
+  0.25
+ ],
+ "bbox": {
+  "min": [
+   -0.4,
+   0.0,
+   -0.165
+  ],
+  "max": [
+   0.4,
+   2.0,
+   0.085
+  ]
+ },
+ "price": 890000,
+ "styles": [
+  "kampung",
+  "tropis"
+ ],
+ "tags": [
+  "pintu",
+  "papan",
+  "palang"
+ ],
+ "materials": [
+  "kayu_jati",
+  "baja_hitam",
+  "kayu_pinus"
+ ],
+ "colliders": [
+  {
+   "center": [
+    -0.37,
+    1.0,
+    0
+   ],
+   "size": [
+    0.06,
+    2.0,
+    0.17
+   ]
+  },
+  {
+   "center": [
+    0.37,
+    1.0,
+    0
+   ],
+   "size": [
+    0.06,
+    2.0,
+    0.17
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "lewat",
+   "actions": [
+    "open_door"
+   ],
+   "pos": [
+    0,
+    0,
+    0.6
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.6
+   ]
+  },
+  {
+   "id": "lewat_dalam",
+   "actions": [
+    "open_door"
+   ],
+   "pos": [
+    0,
+    0,
+    -0.6
+   ],
+   "facing": 0.0,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    -0.6
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_daun",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.6581
+   ]
+  }
+ ],
+ "effects": {
+  "beauty": 2
+ },
+ "glb": "/assets/game-glb/architecture/pintu_papan_kampung.glb",
+ "thumb": "/assets/thumbnails/architecture/pintu_papan_kampung.png",
+ "blend": "/assets/source-blender/architecture/pintu_papan_kampung.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2984
+  }
+ ],
+ "version": 1,
+ "opening": {
+  "width": 0.8,
+  "height": 2.0,
+  "sill": 0,
+  "depth": 0.15
+ }
+}

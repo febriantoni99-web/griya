@@ -1,0 +1,79 @@
+{
+ "id": "pabrik_makanan",
+ "name": "Pabrik Makanan",
+ "pack": "city",
+ "category": "industri",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  12.9,
+  31.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   0.0,
+   -15.8
+  ],
+  "max": [
+   15.8,
+   12.9,
+   15.8
+  ]
+ },
+ "price": 58000000000,
+ "styles": [
+  "industrial",
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "makanan",
+  "pabrik"
+ ],
+ "materials": [
+  "beton_halus",
+  "beton_ekspos",
+  "cat_putih",
+  "plastik_hijau",
+  "bunga_kuning",
+  "plastik_hitam",
+  "kaca_bening",
+  "aluminium",
+  "baja_putih",
+  "stainless",
+  "baja_hitam",
+  "plastik_biru",
+  "batu_alam",
+  "daun_hijau",
+  "aspal",
+  "kayu_putih",
+  "cat_arang",
+  "plastik_merah",
+  "rumput",
+  "kulit_pohon",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/pabrik_makanan.glb",
+ "thumb": "/assets/thumbnails/city/pabrik_makanan.png",
+ "blend": "/assets/source-blender/city/pabrik_makanan.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3593
+  },
+  {
+   "level": 1,
+   "tris": 2775
+  },
+  {
+   "level": 2,
+   "tris": 785
+  }
+ ],
+ "version": 1
+}

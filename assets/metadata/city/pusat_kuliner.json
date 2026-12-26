@@ -1,0 +1,83 @@
+{
+ "id": "pusat_kuliner",
+ "name": "Pusat Kuliner",
+ "pack": "city",
+ "category": "niaga",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  6.0101,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   0.0,
+   -7.8
+  ],
+  "max": [
+   15.8,
+   6.0101,
+   7.8
+  ]
+ },
+ "price": 3200000000,
+ "styles": [
+  "tropis",
+  "kampung"
+ ],
+ "tags": [
+  "tapak:2x1",
+  "makan",
+  "kuliner"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "cat_krem",
+  "cat_terakota",
+  "plastik_hitam",
+  "lampu_hangat",
+  "plastik_merah",
+  "kayu_oak",
+  "kain_putih",
+  "plastik_hijau",
+  "kain_krem",
+  "bunga_kuning",
+  "plastik_biru",
+  "kain_terakota",
+  "cat_putih",
+  "kayu_jati",
+  "ubin_tegel_merah",
+  "genteng_tanah",
+  "kayu_putih",
+  "baja_putih",
+  "bata_merah",
+  "cat_arang",
+  "baja_hitam",
+  "kulit_pohon",
+  "daun_hijau"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/pusat_kuliner.glb",
+ "thumb": "/assets/thumbnails/city/pusat_kuliner.png",
+ "blend": "/assets/source-blender/city/pusat_kuliner.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3447
+  },
+  {
+   "level": 1,
+   "tris": 2401
+  },
+  {
+   "level": 2,
+   "tris": 784
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,135 @@
+{
+ "id": "mini_bar_120",
+ "name": "Mini Bar 120 cm",
+ "pack": "kitchen",
+ "category": "meja_bar",
+ "placement": "floor",
+ "dims": [
+  1.24,
+  1.05,
+  0.578
+ ],
+ "bbox": {
+  "min": [
+   -0.62,
+   0.0,
+   -0.26
+  ],
+  "max": [
+   0.62,
+   1.05,
+   0.318
+  ]
+ },
+ "price": 5200000,
+ "styles": [
+  "industrial",
+  "minimalis"
+ ],
+ "tags": [
+  "bar",
+  "minum",
+  "penyimpanan"
+ ],
+ "materials": [
+  "kayu_walnut",
+  "baja_hitam",
+  "marmer_hitam",
+  "kuningan",
+  "daun_tua",
+  "kayu_mahoni",
+  "plastik_hitam",
+  "kaca_buram",
+  "plastik_biru",
+  "daun_hijau",
+  "plastik_merah",
+  "kayu_oak",
+  "keramik_putih",
+  "aluminium"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.5,
+    -0.0
+   ],
+   "size": [
+    1.2,
+    1.0,
+    0.42
+   ]
+  },
+  {
+   "center": [
+    0,
+    1.025,
+    0
+   ],
+   "size": [
+    1.24,
+    0.05,
+    0.52
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "minum",
+   "actions": [
+    "drink",
+    "relax"
+   ],
+   "pos": [
+    0.0,
+    0,
+    -0.52
+   ],
+   "facing": 0.0,
+   "pose": "stand",
+   "approach": [
+    0.0,
+    0,
+    -0.52
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "hiburan": 6,
+  "comfort": 3,
+  "beauty": 6
+ },
+ "clearance": {
+  "front": 0.7,
+  "back": 0.6
+ },
+ "glb": "/assets/game-glb/kitchen/mini_bar_120.glb",
+ "thumb": "/assets/thumbnails/kitchen/mini_bar_120.png",
+ "blend": "/assets/source-blender/kitchen/mini_bar_120.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 6680
+  },
+  {
+   "level": 1,
+   "tris": 2968
+  },
+  {
+   "level": 2,
+   "tris": 1102
+  }
+ ],
+ "version": 1,
+ "surfaces": [
+  [
+   -0.58,
+   -0.24,
+   0.58,
+   0.24,
+   1.05
+  ]
+ ]
+}

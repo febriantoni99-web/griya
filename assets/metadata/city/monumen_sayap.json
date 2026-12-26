@@ -1,0 +1,71 @@
+{
+ "id": "monumen_sayap",
+ "name": "Monumen Sayap",
+ "pack": "city",
+ "category": "landmark",
+ "placement": "ground",
+ "dims": [
+  31.5,
+  26.161,
+  31.5
+ ],
+ "bbox": {
+  "min": [
+   -15.75,
+   0.0,
+   -15.75
+  ],
+  "max": [
+   15.75,
+   26.161,
+   15.75
+  ]
+ },
+ "price": 22000000000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "monumen",
+  "era:kota",
+  "era:metropolitan"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "granit_abu",
+  "air",
+  "marmer_putih",
+  "kuningan",
+  "cat_putih",
+  "cat_biru_langit",
+  "rumput",
+  "kulit_pohon",
+  "daun_tua",
+  "daun_hijau",
+  "kayu_jati"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/monumen_sayap.glb",
+ "thumb": "/assets/thumbnails/city/monumen_sayap.png",
+ "blend": "/assets/source-blender/city/monumen_sayap.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3230
+  },
+  {
+   "level": 1,
+   "tris": 1409
+  },
+  {
+   "level": 2,
+   "tris": 591
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,82 @@
+{
+ "id": "toko_bangunan",
+ "name": "Toko Bangunan",
+ "pack": "city",
+ "category": "niaga",
+ "placement": "ground",
+ "dims": [
+  15.6,
+  8.0503,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -7.8,
+   0.0,
+   -7.8
+  ],
+  "max": [
+   7.8,
+   8.0503,
+   7.8
+  ]
+ },
+ "price": 1700000000,
+ "styles": [
+  "industrial",
+  "kampung"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "toko",
+  "material"
+ ],
+ "materials": [
+  "beton_halus",
+  "beton_ekspos",
+  "cat_kuning",
+  "cat_arang",
+  "plastik_hitam",
+  "aluminium",
+  "plastik_merah",
+  "cat_putih",
+  "kaca_bening",
+  "atap_spandek",
+  "kayu_putih",
+  "baja_hitam",
+  "bata_putih",
+  "kayu_pinus",
+  "plastik_putih",
+  "kayu_oak",
+  "kertas",
+  "pasir",
+  "koral",
+  "tanah",
+  "bata_merah",
+  "plastik_biru",
+  "kulit_pohon",
+  "daun_hijau"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/toko_bangunan.glb",
+ "thumb": "/assets/thumbnails/city/toko_bangunan.png",
+ "blend": "/assets/source-blender/city/toko_bangunan.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1380
+  },
+  {
+   "level": 1,
+   "tris": 669
+  },
+  {
+   "level": 2,
+   "tris": 498
+  }
+ ],
+ "version": 1
+}

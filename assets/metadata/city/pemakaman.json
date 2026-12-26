@@ -1,0 +1,70 @@
+{
+ "id": "pemakaman",
+ "name": "Pemakaman Umum",
+ "pack": "city",
+ "category": "taman",
+ "placement": "ground",
+ "dims": [
+  15.5,
+  6.6191,
+  15.5
+ ],
+ "bbox": {
+  "min": [
+   -7.75,
+   0.0,
+   -7.75
+  ],
+  "max": [
+   7.75,
+   6.6191,
+   7.75
+  ]
+ },
+ "price": 160000000,
+ "styles": [
+  "kampung"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "era:kampung"
+ ],
+ "materials": [
+  "beton_halus",
+  "rumput",
+  "paving",
+  "batu_alam",
+  "cat_putih",
+  "ubin_abu_60",
+  "bata_putih",
+  "genteng_tanah",
+  "kayu_putih",
+  "kayu_jati",
+  "kulit_pohon",
+  "daun_hijau",
+  "bunga_putih",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/pemakaman.glb",
+ "thumb": "/assets/thumbnails/city/pemakaman.png",
+ "blend": "/assets/source-blender/city/pemakaman.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1354
+  },
+  {
+   "level": 1,
+   "tris": 888
+  },
+  {
+   "level": 2,
+   "tris": 498
+  }
+ ],
+ "version": 1
+}

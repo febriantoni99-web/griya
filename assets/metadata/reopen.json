@@ -1,0 +1,2629 @@
+{
+ "files": {
+  "assets/source-blender/architecture/jendela_bouven.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:33:53"
+  },
+  "assets/source-blender/architecture/jendela_geser_alu.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:33:54"
+  },
+  "assets/source-blender/architecture/jendela_jungkit_2.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:33:55"
+  },
+  "assets/source-blender/architecture/jendela_kaca_mati.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:33:56"
+  },
+  "assets/source-blender/architecture/jendela_nako.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:33:57"
+  },
+  "assets/source-blender/architecture/kolom_beton_dekor.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:07"
+  },
+  "assets/source-blender/architecture/pintu_garasi_lipat.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:18"
+  },
+  "assets/source-blender/architecture/pintu_geser_kaca.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:19"
+  },
+  "assets/source-blender/architecture/pintu_kamar_mandi.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:22"
+  },
+  "assets/source-blender/architecture/pintu_panel_jati.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:23"
+  },
+  "assets/source-blender/architecture/pintu_utama_ganda.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:25"
+  },
+  "assets/source-blender/architecture/railing_besi_1m.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:26"
+  },
+  "assets/source-blender/architecture/roster_kawung.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:29"
+  },
+  "assets/source-blender/bathroom/bak_mandi.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:03"
+  },
+  "assets/source-blender/bathroom/cermin_dinding.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:07"
+  },
+  "assets/source-blender/bathroom/kloset_duduk.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:13"
+  },
+  "assets/source-blender/bathroom/shower_set.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:19"
+  },
+  "assets/source-blender/bathroom/wastafel_dinding.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:21"
+  },
+  "assets/source-blender/bedroom/kursi_kerja.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:25"
+  },
+  "assets/source-blender/bedroom/lemari_2pintu.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:26"
+  },
+  "assets/source-blender/bedroom/meja_kerja.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:27"
+  },
+  "assets/source-blender/bedroom/nakas_jati.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:28"
+  },
+  "assets/source-blender/bedroom/ranjang_queen_jati.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:31"
+  },
+  "assets/source-blender/bedroom/ranjang_single.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:32"
+  },
+  "assets/source-blender/character/warga_dewasa_pria.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T15:42:55"
+  },
+  "assets/source-blender/environment/gerobak_bakso.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:33"
+  },
+  "assets/source-blender/environment/lampu_jalan.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:33"
+  },
+  "assets/source-blender/environment/mobil_keluarga.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:34"
+  },
+  "assets/source-blender/environment/motor_bebek.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:34"
+  },
+  "assets/source-blender/environment/pos_ronda.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:34"
+  },
+  "assets/source-blender/environment/rumah_tetangga_a.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:35"
+  },
+  "assets/source-blender/environment/rumah_tetangga_b.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:35"
+  },
+  "assets/source-blender/environment/rumah_tetangga_c.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:35"
+  },
+  "assets/source-blender/environment/tiang_listrik.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:36"
+  },
+  "assets/source-blender/environment/warung_kelontong.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:36"
+  },
+  "assets/source-blender/kitchen/dispenser_galon.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:37"
+  },
+  "assets/source-blender/kitchen/kabinet_atas_60.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:38"
+  },
+  "assets/source-blender/kitchen/kabinet_bawah_60.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:38"
+  },
+  "assets/source-blender/kitchen/kabinet_kompor_80.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:39"
+  },
+  "assets/source-blender/kitchen/kabinet_wastafel_80.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:41"
+  },
+  "assets/source-blender/kitchen/kulkas_2pintu.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:42"
+  },
+  "assets/source-blender/kitchen/kursi_makan_jati.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:43"
+  },
+  "assets/source-blender/kitchen/meja_makan_4.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:44"
+  },
+  "assets/source-blender/kitchen/rice_cooker.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:48"
+  },
+  "assets/source-blender/kitchen/tabung_gas_kompor.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:49"
+  },
+  "assets/source-blender/kitchen/wajan_spatula.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:52"
+  },
+  "assets/source-blender/living/karpet_anyam.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:40"
+  },
+  "assets/source-blender/living/kursi_rotan.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:43"
+  },
+  "assets/source-blender/living/lampu_gantung_rotan.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:45"
+  },
+  "assets/source-blender/living/lampu_lantai.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:45"
+  },
+  "assets/source-blender/living/meja_tamu_jati.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:48"
+  },
+  "assets/source-blender/living/rak_buku.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:49"
+  },
+  "assets/source-blender/living/rak_tv_oak.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:50"
+  },
+  "assets/source-blender/living/sofa_jati_3.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:51"
+  },
+  "assets/source-blender/living/sofa_minimalis_2.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:51"
+  },
+  "assets/source-blender/living/tv_layar_43.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:53"
+  },
+  "assets/source-blender/outdoor/ac_split.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:54"
+  },
+  "assets/source-blender/outdoor/bangku_taman.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:56"
+  },
+  "assets/source-blender/outdoor/gerbang_geser_3m.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:58"
+  },
+  "assets/source-blender/outdoor/lampu_taman.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:59"
+  },
+  "assets/source-blender/outdoor/meteran_listrik.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:59"
+  },
+  "assets/source-blender/outdoor/pagar_besi_2m.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:59"
+  },
+  "assets/source-blender/outdoor/palem_kuning.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:59"
+  },
+  "assets/source-blender/outdoor/perdu_pucuk_merah.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:35:00"
+  },
+  "assets/source-blender/outdoor/pohon_mangga.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:35:01"
+  },
+  "assets/source-blender/outdoor/pohon_pisang.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:35:01"
+  },
+  "assets/source-blender/outdoor/pot_monstera.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:35:01"
+  },
+  "assets/source-blender/outdoor/septic_tank.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:35:02"
+  },
+  "assets/source-blender/outdoor/tandon_air.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:35:02"
+  },
+  "assets/source-blender/architecture/balok_kayu_ekspos_2m.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:33:52"
+  },
+  "assets/source-blender/architecture/balustrade_tembok_1m.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:33:52"
+  },
+  "assets/source-blender/architecture/gebyok_jawa.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:33:53"
+  },
+  "assets/source-blender/architecture/jendela_bay.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:33:53"
+  },
+  "assets/source-blender/architecture/jendela_boven_panjang.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:33:54"
+  },
+  "assets/source-blender/architecture/jendela_bulat.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:33:54"
+  },
+  "assets/source-blender/architecture/jendela_jalusi_sirip.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:33:55"
+  },
+  "assets/source-blender/architecture/jendela_krepyak_ganda.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:33:56"
+  },
+  "assets/source-blender/architecture/jendela_lengkung.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:33:57"
+  },
+  "assets/source-blender/architecture/jendela_papan_kampung.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:33:58"
+  },
+  "assets/source-blender/architecture/jendela_patri.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:33:59"
+  },
+  "assets/source-blender/architecture/jendela_poros_industri.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:00"
+  },
+  "assets/source-blender/architecture/jendela_prancis.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:00"
+  },
+  "assets/source-blender/architecture/jendela_sorong_tegak.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:01"
+  },
+  "assets/source-blender/architecture/jendela_sudut.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:02"
+  },
+  "assets/source-blender/architecture/jendela_teralis_tempa.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:02"
+  },
+  "assets/source-blender/architecture/kanopi_kaca_gantung.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:03"
+  },
+  "assets/source-blender/architecture/kanopi_polikarbonat.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:04"
+  },
+  "assets/source-blender/architecture/kanopi_teritisan_genteng.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:04"
+  },
+  "assets/source-blender/architecture/kolom_batu_alam.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:05"
+  },
+  "assets/source-blender/architecture/kolom_besi_h.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:06"
+  },
+  "assets/source-blender/architecture/kolom_bulat_halus.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:08"
+  },
+  "assets/source-blender/architecture/kolom_kayu_ukir.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:08"
+  },
+  "assets/source-blender/architecture/kolom_persegi_umpak.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:09"
+  },
+  "assets/source-blender/architecture/konsol_ukir.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:10"
+  },
+  "assets/source-blender/architecture/lis_dinding_1m.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:10"
+  },
+  "assets/source-blender/architecture/lis_plafon_bayangan_1m.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:11"
+  },
+  "assets/source-blender/architecture/lis_plafon_klasik_1m.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:12"
+  },
+  "assets/source-blender/architecture/listplang_ukir_1m.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:12"
+  },
+  "assets/source-blender/architecture/lubang_angin_ukir.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:13"
+  },
+  "assets/source-blender/architecture/medali_plafon.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:14"
+  },
+  "assets/source-blender/architecture/partisi_kaca_lipat.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:14"
+  },
+  "assets/source-blender/architecture/partisi_kaca_loteng.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:15"
+  },
+  "assets/source-blender/architecture/partisi_kisi_kayu.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:16"
+  },
+  "assets/source-blender/architecture/partisi_rak_pemisah.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:17"
+  },
+  "assets/source-blender/architecture/penyekat_anyam.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:17"
+  },
+  "assets/source-blender/architecture/pintu_belah_dua.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:18"
+  },
+  "assets/source-blender/architecture/pintu_bovenlicht.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:18"
+  },
+  "assets/source-blender/architecture/pintu_geser_teleskopik.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:19"
+  },
+  "assets/source-blender/architecture/pintu_gudang_geser.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:20"
+  },
+  "assets/source-blender/architecture/pintu_jati_ukir.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:21"
+  },
+  "assets/source-blender/architecture/pintu_kaca_dorong_ganda.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:21"
+  },
+  "assets/source-blender/architecture/pintu_kasa.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:22"
+  },
+  "assets/source-blender/architecture/pintu_koboi.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:22"
+  },
+  "assets/source-blender/architecture/pintu_krepyak_ganda.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:23"
+  },
+  "assets/source-blender/architecture/pintu_minimalis_alur.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:23"
+  },
+  "assets/source-blender/architecture/pintu_papan_kampung.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:24"
+  },
+  "assets/source-blender/architecture/pintu_pivot_besar.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:24"
+  },
+  "assets/source-blender/architecture/pintu_rolling.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:24"
+  },
+  "assets/source-blender/architecture/pintu_teralis_besi.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:25"
+  },
+  "assets/source-blender/architecture/railing_bambu_1m.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:26"
+  },
+  "assets/source-blender/architecture/railing_kabel_1m.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:27"
+  },
+  "assets/source-blender/architecture/railing_kaca_1m.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:27"
+  },
+  "assets/source-blender/architecture/railing_kayu_1m.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:27"
+  },
+  "assets/source-blender/architecture/railing_stainless_1m.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:27"
+  },
+  "assets/source-blender/architecture/railing_tangga_besi.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:28"
+  },
+  "assets/source-blender/architecture/roster_cincin.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:28"
+  },
+  "assets/source-blender/architecture/roster_kincir.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:29"
+  },
+  "assets/source-blender/architecture/roster_ombak.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:29"
+  },
+  "assets/source-blender/architecture/roster_sarang.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:30"
+  },
+  "assets/source-blender/architecture/roster_sirip.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:30"
+  },
+  "assets/source-blender/architecture/roster_terakota_silang.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:30"
+  },
+  "assets/source-blender/architecture/roster_wajik.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:31"
+  },
+  "assets/source-blender/architecture/siku_besi_tempa.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:31"
+  },
+  "assets/source-blender/architecture/skylight_kubah.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:31"
+  },
+  "assets/source-blender/architecture/skylight_pelana.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:32"
+  },
+  "assets/source-blender/architecture/talang_air_1m.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:32"
+  },
+  "assets/source-blender/architecture/talang_tegak_3m.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:33"
+  },
+  "assets/source-blender/architecture/tangga_loteng_lipat.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:33"
+  },
+  "assets/source-blender/architecture/tangga_monyet_besi.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:33"
+  },
+  "assets/source-blender/architecture/tangga_panggung_kayu.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:34"
+  },
+  "assets/source-blender/architecture/tangga_putar_besi.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:34"
+  },
+  "assets/source-blender/architecture/ventilasi_kipas_buang.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:34"
+  },
+  "assets/source-blender/architecture/ventilasi_slot_beton.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:35"
+  },
+  "assets/source-blender/architecture/ventilasi_turbin.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:35"
+  },
+  "assets/source-blender/kitchen/anglo_arang.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:35"
+  },
+  "assets/source-blender/kitchen/bangku_makan_120.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:36"
+  },
+  "assets/source-blender/kitchen/blender_dapur.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:36"
+  },
+  "assets/source-blender/kitchen/cobek_ulekan.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:36"
+  },
+  "assets/source-blender/kitchen/cooker_hood_80.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:36"
+  },
+  "assets/source-blender/kitchen/grobogan_jati.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:37"
+  },
+  "assets/source-blender/kitchen/kabinet_atas_kaca_80.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:38"
+  },
+  "assets/source-blender/kitchen/kabinet_laci_60.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:39"
+  },
+  "assets/source-blender/kitchen/kabinet_oven_60.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:39"
+  },
+  "assets/source-blender/kitchen/kabinet_sudut_90.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:40"
+  },
+  "assets/source-blender/kitchen/kabinet_tinggi_60.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:40"
+  },
+  "assets/source-blender/kitchen/kabinet_wastafel_2bak_120.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:40"
+  },
+  "assets/source-blender/kitchen/kompor_gas_2tungku.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:41"
+  },
+  "assets/source-blender/kitchen/kompor_tanam_3tungku.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:41"
+  },
+  "assets/source-blender/kitchen/kulkas_1pintu.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:42"
+  },
+  "assets/source-blender/kitchen/kursi_bar.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:43"
+  },
+  "assets/source-blender/kitchen/kursi_makan_modern.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:43"
+  },
+  "assets/source-blender/kitchen/meja_island_150.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:44"
+  },
+  "assets/source-blender/kitchen/meja_makan_6.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:45"
+  },
+  "assets/source-blender/kitchen/meja_makan_bundar.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:45"
+  },
+  "assets/source-blender/kitchen/mesin_cuci_depan.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:46"
+  },
+  "assets/source-blender/kitchen/microwave.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:46"
+  },
+  "assets/source-blender/kitchen/mini_bar_120.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:46"
+  },
+  "assets/source-blender/kitchen/panci_set.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:47"
+  },
+  "assets/source-blender/kitchen/rak_bumbu.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:47"
+  },
+  "assets/source-blender/kitchen/rak_dinding_80.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:47"
+  },
+  "assets/source-blender/kitchen/rak_piring_baja.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:48"
+  },
+  "assets/source-blender/kitchen/set_gelas.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:48"
+  },
+  "assets/source-blender/kitchen/set_piring.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:49"
+  },
+  "assets/source-blender/kitchen/talenan_pisau.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:50"
+  },
+  "assets/source-blender/kitchen/teko_listrik.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:50"
+  },
+  "assets/source-blender/kitchen/tempat_sampah_injak.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:50"
+  },
+  "assets/source-blender/kitchen/termos_air.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:51"
+  },
+  "assets/source-blender/kitchen/toples_kerupuk.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:51"
+  },
+  "assets/source-blender/kitchen/tudung_saji.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:51"
+  },
+  "assets/source-blender/kitchen/wajan_gantung.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:52"
+  },
+  "assets/source-blender/bathroom/bak_teraso.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:04"
+  },
+  "assets/source-blender/bathroom/bathtub_berdiri.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:05"
+  },
+  "assets/source-blender/bathroom/bilik_shower.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:05"
+  },
+  "assets/source-blender/bathroom/cermin_bulat.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:06"
+  },
+  "assets/source-blender/bathroom/ember_gayung.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:08"
+  },
+  "assets/source-blender/bathroom/gantungan_handuk.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:09"
+  },
+  "assets/source-blender/bathroom/gentong_air.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:10"
+  },
+  "assets/source-blender/bathroom/jemuran_handuk.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:10"
+  },
+  "assets/source-blender/bathroom/keranjang_cucian.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:11"
+  },
+  "assets/source-blender/bathroom/keset_anyam.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:12"
+  },
+  "assets/source-blender/bathroom/kipas_isap_plafon.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:13"
+  },
+  "assets/source-blender/bathroom/kloset_gantung.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:14"
+  },
+  "assets/source-blender/bathroom/kloset_jongkok.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:14"
+  },
+  "assets/source-blender/bathroom/lemari_cermin.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:16"
+  },
+  "assets/source-blender/bathroom/mesin_cuci_2tabung.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:16"
+  },
+  "assets/source-blender/bathroom/pemanas_air.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:17"
+  },
+  "assets/source-blender/bathroom/rak_handuk.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:17"
+  },
+  "assets/source-blender/bathroom/rak_sudut.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:18"
+  },
+  "assets/source-blender/bathroom/saringan_lantai.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:18"
+  },
+  "assets/source-blender/bathroom/tempat_sikat_gigi.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:19"
+  },
+  "assets/source-blender/bathroom/tempat_tisu.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:20"
+  },
+  "assets/source-blender/bathroom/wastafel_batu.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:20"
+  },
+  "assets/source-blender/bathroom/wastafel_kabinet.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:21"
+  },
+  "assets/source-blender/bathroom/wastafel_pedestal.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:22"
+  },
+  "assets/source-blender/bedroom/bangku_rias.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:22"
+  },
+  "assets/source-blender/bedroom/boks_bayi.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:23"
+  },
+  "assets/source-blender/bedroom/cermin_berdiri.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:23"
+  },
+  "assets/source-blender/bedroom/dipan_laci.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:23"
+  },
+  "assets/source-blender/bedroom/kasur_lantai.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:24"
+  },
+  "assets/source-blender/bedroom/kelambu_gantung.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:24"
+  },
+  "assets/source-blender/bedroom/komputer_meja.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:24"
+  },
+  "assets/source-blender/bedroom/laci_tinggi.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:25"
+  },
+  "assets/source-blender/bedroom/lemari_geser_cermin.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:26"
+  },
+  "assets/source-blender/bedroom/lemari_ukir_3pintu.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:27"
+  },
+  "assets/source-blender/bedroom/meja_belajar_anak.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:27"
+  },
+  "assets/source-blender/bedroom/meja_rias.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:28"
+  },
+  "assets/source-blender/bedroom/nakas_modern.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:28"
+  },
+  "assets/source-blender/bedroom/peti_kayu.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:29"
+  },
+  "assets/source-blender/bedroom/rak_baju_industrial.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:29"
+  },
+  "assets/source-blender/bedroom/ranjang_besi_klasik.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:30"
+  },
+  "assets/source-blender/bedroom/ranjang_kelambu.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:30"
+  },
+  "assets/source-blender/bedroom/ranjang_king_modern.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:31"
+  },
+  "assets/source-blender/bedroom/ranjang_rotan.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:32"
+  },
+  "assets/source-blender/bedroom/ranjang_susun.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:33"
+  },
+  "assets/source-blender/living/akuarium.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:36"
+  },
+  "assets/source-blender/living/angklung_gantung.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:37"
+  },
+  "assets/source-blender/living/bangku_ukir_jati.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:37"
+  },
+  "assets/source-blender/living/bean_bag.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:37"
+  },
+  "assets/source-blender/living/bufet_tv_klasik.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:38"
+  },
+  "assets/source-blender/living/congklak_kayu.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:38"
+  },
+  "assets/source-blender/living/galeri_pigura.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:39"
+  },
+  "assets/source-blender/living/gitar_akustik.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:39"
+  },
+  "assets/source-blender/living/gorden_panjang.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:39"
+  },
+  "assets/source-blender/living/gunungan_dinding.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:40"
+  },
+  "assets/source-blender/living/jam_bandul.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:40"
+  },
+  "assets/source-blender/living/karpet_bundar.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:41"
+  },
+  "assets/source-blender/living/kipas_berdiri.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:41"
+  },
+  "assets/source-blender/living/kipas_plafon.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:41"
+  },
+  "assets/source-blender/living/konsol_game.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:42"
+  },
+  "assets/source-blender/living/kursi_goyang_jati.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:42"
+  },
+  "assets/source-blender/living/kursi_kulit_industrial.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:42"
+  },
+  "assets/source-blender/living/kursi_santai_skandi.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:43"
+  },
+  "assets/source-blender/living/lampu_dinding_kuningan.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:44"
+  },
+  "assets/source-blender/living/lampu_gantung_industrial.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:44"
+  },
+  "assets/source-blender/living/lampu_meja_gerabah.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:46"
+  },
+  "assets/source-blender/living/lampu_plafon_datar.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:46"
+  },
+  "assets/source-blender/living/lukisan_sawah.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:46"
+  },
+  "assets/source-blender/living/meja_konsol_klasik.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:47"
+  },
+  "assets/source-blender/living/meja_sudut_besi.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:47"
+  },
+  "assets/source-blender/living/meja_tamu_bundar.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:47"
+  },
+  "assets/source-blender/living/puf_rajut.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:48"
+  },
+  "assets/source-blender/living/rak_gantung_heksagon.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:49"
+  },
+  "assets/source-blender/living/rak_pipa_industrial.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:50"
+  },
+  "assets/source-blender/living/sofa_sudut_l.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:51"
+  },
+  "assets/source-blender/living/speaker_menara.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:52"
+  },
+  "assets/source-blender/living/tikar_pandan.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:52"
+  },
+  "assets/source-blender/living/tv_dinding_65.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:52"
+  },
+  "assets/source-blender/living/vas_bunga.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:54"
+  },
+  "assets/source-blender/outdoor/air_mancur_gentong.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:54"
+  },
+  "assets/source-blender/outdoor/ayunan_anak.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:55"
+  },
+  "assets/source-blender/outdoor/ayunan_rotan_gantung.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:55"
+  },
+  "assets/source-blender/outdoor/bak_cuci_luar.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:56"
+  },
+  "assets/source-blender/outdoor/batu_pijak.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:57"
+  },
+  "assets/source-blender/outdoor/deret_pot_terakota.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:57"
+  },
+  "assets/source-blender/outdoor/gerobak_dorong.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:58"
+  },
+  "assets/source-blender/outdoor/jemuran_baju.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:58"
+  },
+  "assets/source-blender/outdoor/ketapang_kencana.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:59"
+  },
+  "assets/source-blender/outdoor/kolam_ikan.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:59"
+  },
+  "assets/source-blender/outdoor/kotak_surat.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:59"
+  },
+  "assets/source-blender/outdoor/kursi_berjemur.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:59"
+  },
+  "assets/source-blender/outdoor/lampu_dinding_luar.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:59"
+  },
+  "assets/source-blender/outdoor/pancuran_luar.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:34:59"
+  },
+  "assets/source-blender/outdoor/panggangan_sate.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:35:00"
+  },
+  "assets/source-blender/outdoor/payung_taman.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:35:00"
+  },
+  "assets/source-blender/outdoor/pergola_kayu.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:35:00"
+  },
+  "assets/source-blender/outdoor/perosotan_anak.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:35:00"
+  },
+  "assets/source-blender/outdoor/pohon_kamboja.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:35:00"
+  },
+  "assets/source-blender/outdoor/pohon_kelapa.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:35:00"
+  },
+  "assets/source-blender/outdoor/pot_lidah_mertua.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:35:01"
+  },
+  "assets/source-blender/outdoor/rak_tanaman_tingkat.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:35:01"
+  },
+  "assets/source-blender/outdoor/rumpun_alang_alang.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:35:01"
+  },
+  "assets/source-blender/outdoor/rumpun_bambu.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:35:01"
+  },
+  "assets/source-blender/outdoor/sangkar_perkutut.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:35:01"
+  },
+  "assets/source-blender/outdoor/saung_bambu.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:35:02"
+  },
+  "assets/source-blender/outdoor/selang_gulung.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:35:02"
+  },
+  "assets/source-blender/outdoor/semak_bougenville.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:35:02"
+  },
+  "assets/source-blender/outdoor/sepeda_jengki.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:35:02"
+  },
+  "assets/source-blender/outdoor/set_teras_rotan.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:35:02"
+  },
+  "assets/source-blender/outdoor/tanaman_gantung.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:35:02"
+  },
+  "assets/source-blender/outdoor/tangga_kolam.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:35:02"
+  },
+  "assets/source-blender/outdoor/tempat_sampah_roda.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:35:02"
+  },
+  "assets/source-blender/outdoor/tungku_api.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T14:35:03"
+  },
+  "assets/source-blender/character/warga_anak_pria.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T15:42:55"
+  },
+  "assets/source-blender/character/warga_anak_wanita.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T15:42:55"
+  },
+  "assets/source-blender/character/warga_dewasa_wanita.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T15:42:56"
+  },
+  "assets/source-blender/character/warga_lansia_pria.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T15:42:56"
+  },
+  "assets/source-blender/character/warga_lansia_wanita.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T15:42:56"
+  },
+  "assets/source-blender/character/warga_paruhbaya_pria.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T15:42:56"
+  },
+  "assets/source-blender/character/warga_paruhbaya_wanita.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T15:42:57"
+  },
+  "assets/source-blender/character/warga_remaja_pria.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T15:42:57"
+  },
+  "assets/source-blender/character/warga_remaja_wanita.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-25T15:42:57"
+  },
+  "assets/source-blender/city/alun_alun.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:37"
+  },
+  "assets/source-blender/city/apartemen_16lt.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:37"
+  },
+  "assets/source-blender/city/apartemen_8lt.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:37"
+  },
+  "assets/source-blender/city/apotek.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:37"
+  },
+  "assets/source-blender/city/balai_desa.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:37"
+  },
+  "assets/source-blender/city/balai_kota.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:37"
+  },
+  "assets/source-blender/city/bandara.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:37"
+  },
+  "assets/source-blender/city/bank_cabang.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:37"
+  },
+  "assets/source-blender/city/barbershop.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:38"
+  },
+  "assets/source-blender/city/bengkel_motor.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:38"
+  },
+  "assets/source-blender/city/bioskop.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:38"
+  },
+  "assets/source-blender/city/bursa_efek.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:38"
+  },
+  "assets/source-blender/city/candi_bata.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:38"
+  },
+  "assets/source-blender/city/dealer_mobil.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:38"
+  },
+  "assets/source-blender/city/derek_menara.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:38"
+  },
+  "assets/source-blender/city/gapura_kota.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:38"
+  },
+  "assets/source-blender/city/gardu_induk.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:38"
+  },
+  "assets/source-blender/city/gedung_dewan.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:39"
+  },
+  "assets/source-blender/city/gedung_kesenian.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:39"
+  },
+  "assets/source-blender/city/gedung_konser_mini.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:39"
+  },
+  "assets/source-blender/city/gedung_parkir.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:39"
+  },
+  "assets/source-blender/city/genset_desa.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:39"
+  },
+  "assets/source-blender/city/gereja.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:39"
+  },
+  "assets/source-blender/city/gor.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:39"
+  },
+  "assets/source-blender/city/gudang.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:39"
+  },
+  "assets/source-blender/city/halte_bus.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:39"
+  },
+  "assets/source-blender/city/hotel_bintang3.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:39"
+  },
+  "assets/source-blender/city/hotel_bintang5.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:39"
+  },
+  "assets/source-blender/city/hotel_melati.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:40"
+  },
+  "assets/source-blender/city/instalasi_air.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:40"
+  },
+  "assets/source-blender/city/ipal.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:40"
+  },
+  "assets/source-blender/city/istana_gubernur.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:40"
+  },
+  "assets/source-blender/city/jembatan_penyeberangan.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:40"
+  },
+  "assets/source-blender/city/kandang_ayam.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:40"
+  },
+  "assets/source-blender/city/kantor_12lt.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:40"
+  },
+  "assets/source-blender/city/kantor_3lt.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:40"
+  },
+  "assets/source-blender/city/kantor_7lt.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:40"
+  },
+  "assets/source-blender/city/kantor_kelurahan.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:40"
+  },
+  "assets/source-blender/city/kantor_koperasi.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:41"
+  },
+  "assets/source-blender/city/kantor_polisi.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:41"
+  },
+  "assets/source-blender/city/kantor_pusat_megah.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:41"
+  },
+  "assets/source-blender/city/kantor_startup.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:41"
+  },
+  "assets/source-blender/city/kebun_kelapa.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:41"
+  },
+  "assets/source-blender/city/kebun_raya.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:41"
+  },
+  "assets/source-blender/city/kebun_sayur.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:41"
+  },
+  "assets/source-blender/city/kedai_kopi.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:42"
+  },
+  "assets/source-blender/city/kelenteng.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:42"
+  },
+  "assets/source-blender/city/kincir_angin.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:42"
+  },
+  "assets/source-blender/city/kolam_renang.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:42"
+  },
+  "assets/source-blender/city/kondominium_26lt.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:42"
+  },
+  "assets/source-blender/city/lampu_lalu_lintas.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:42"
+  },
+  "assets/source-blender/city/lampu_led.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:42"
+  },
+  "assets/source-blender/city/lapangan_bola.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:42"
+  },
+  "assets/source-blender/city/lapangan_futsal.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:42"
+  },
+  "assets/source-blender/city/mal_kota.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:42"
+  },
+  "assets/source-blender/city/mal_megah.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:42"
+  },
+  "assets/source-blender/city/markas_tentara.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:42"
+  },
+  "assets/source-blender/city/masjid_agung.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:43"
+  },
+  "assets/source-blender/city/mebel_kayu.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:43"
+  },
+  "assets/source-blender/city/menara_air.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:43"
+  },
+  "assets/source-blender/city/menara_bts.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:43"
+  },
+  "assets/source-blender/city/menara_griya.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:43"
+  },
+  "assets/source-blender/city/menara_hunian_38.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:43"
+  },
+  "assets/source-blender/city/menara_kaca_36.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:43"
+  },
+  "assets/source-blender/city/menara_kantor_22.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:44"
+  },
+  "assets/source-blender/city/menara_kembar.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:44"
+  },
+  "assets/source-blender/city/menara_pandang.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:44"
+  },
+  "assets/source-blender/city/menara_pilin_48.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:44"
+  },
+  "assets/source-blender/city/minimarket.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:44"
+  },
+  "assets/source-blender/city/molen_proyek.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:44"
+  },
+  "assets/source-blender/city/monumen_sayap.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:44"
+  },
+  "assets/source-blender/city/musala.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:45"
+  },
+  "assets/source-blender/city/museum_nusantara.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:45"
+  },
+  "assets/source-blender/city/observatorium.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:45"
+  },
+  "assets/source-blender/city/pabrik_elektronik.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:45"
+  },
+  "assets/source-blender/city/pabrik_makanan.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:45"
+  },
+  "assets/source-blender/city/pabrik_otomotif.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:45"
+  },
+  "assets/source-blender/city/pabrik_robotik.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:45"
+  },
+  "assets/source-blender/city/pabrik_tahu.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:46"
+  },
+  "assets/source-blender/city/pabrik_tekstil.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:46"
+  },
+  "assets/source-blender/city/pagar_proyek.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:46"
+  },
+  "assets/source-blender/city/palem_raja.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:46"
+  },
+  "assets/source-blender/city/papan_reklame.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:46"
+  },
+  "assets/source-blender/city/pasar_tradisional.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:46"
+  },
+  "assets/source-blender/city/patung_nelayan.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:46"
+  },
+  "assets/source-blender/city/paud.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:46"
+  },
+  "assets/source-blender/city/pelabuhan.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:46"
+  },
+  "assets/source-blender/city/pemakaman.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:46"
+  },
+  "assets/source-blender/city/penggilingan_padi.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:47"
+  },
+  "assets/source-blender/city/perancah_gedung.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:47"
+  },
+  "assets/source-blender/city/perancah_rumah.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:47"
+  },
+  "assets/source-blender/city/perpustakaan.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:47"
+  },
+  "assets/source-blender/city/plts.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:47"
+  },
+  "assets/source-blender/city/pltu.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:47"
+  },
+  "assets/source-blender/city/pohon_kelapa_jalan.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:47"
+  },
+  "assets/source-blender/city/pohon_tabebuia.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:47"
+  },
+  "assets/source-blender/city/pohon_trembesi.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:47"
+  },
+  "assets/source-blender/city/pos_damkar.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:48"
+  },
+  "assets/source-blender/city/pos_polisi.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:48"
+  },
+  "assets/source-blender/city/pura.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:48"
+  },
+  "assets/source-blender/city/pusat_data.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:48"
+  },
+  "assets/source-blender/city/pusat_kebugaran.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:48"
+  },
+  "assets/source-blender/city/pusat_kuliner.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:48"
+  },
+  "assets/source-blender/city/pusat_vokasi.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:48"
+  },
+  "assets/source-blender/city/puskesmas.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:48"
+  },
+  "assets/source-blender/city/resor_tropis.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:48"
+  },
+  "assets/source-blender/city/ruko_2lt.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:48"
+  },
+  "assets/source-blender/city/ruko_3lt.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:48"
+  },
+  "assets/source-blender/city/rumah_kaca.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:49"
+  },
+  "assets/source-blender/city/rumah_makan.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:49"
+  },
+  "assets/source-blender/city/rumah_sakit.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:49"
+  },
+  "assets/source-blender/city/rumah_sakit_pusat.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:49"
+  },
+  "assets/source-blender/city/rusun_4lt.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:49"
+  },
+  "assets/source-blender/city/sawah.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:49"
+  },
+  "assets/source-blender/city/sekolah_dasar.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:49"
+  },
+  "assets/source-blender/city/sekolah_menengah.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:49"
+  },
+  "assets/source-blender/city/semak_taman.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:50"
+  },
+  "assets/source-blender/city/spbu.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:50"
+  },
+  "assets/source-blender/city/stadion.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:50"
+  },
+  "assets/source-blender/city/stasiun_kereta.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:50"
+  },
+  "assets/source-blender/city/stasiun_mrt.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:51"
+  },
+  "assets/source-blender/city/studio_konten.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:51"
+  },
+  "assets/source-blender/city/studio_kreatif.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:51"
+  },
+  "assets/source-blender/city/studio_tv.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:52"
+  },
+  "assets/source-blender/city/supermarket.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:52"
+  },
+  "assets/source-blender/city/taman_bermain.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:52"
+  },
+  "assets/source-blender/city/taman_hiburan.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:52"
+  },
+  "assets/source-blender/city/taman_kecil.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:52"
+  },
+  "assets/source-blender/city/taman_kota.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:53"
+  },
+  "assets/source-blender/city/tambak.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:53"
+  },
+  "assets/source-blender/city/tani_vertikal.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:53"
+  },
+  "assets/source-blender/city/terminal_angkot.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:53"
+  },
+  "assets/source-blender/city/terminal_bus.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:53"
+  },
+  "assets/source-blender/city/tiang_5g.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:54"
+  },
+  "assets/source-blender/city/toko_bangunan.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:54"
+  },
+  "assets/source-blender/city/toko_elektronik.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:54"
+  },
+  "assets/source-blender/city/tpa.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:54"
+  },
+  "assets/source-blender/city/tps3r.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:54"
+  },
+  "assets/source-blender/city/tugu_perjuangan.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:54"
+  },
+  "assets/source-blender/city/tumpukan_material.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:55"
+  },
+  "assets/source-blender/city/umbul_umbul.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:55"
+  },
+  "assets/source-blender/city/universitas.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:55"
+  },
+  "assets/source-blender/city/videotron_jalan.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:56"
+  },
+  "assets/source-blender/city/wihara.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:56"
+  },
+  "assets/source-blender/vehicle/ambulans.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:52"
+  },
+  "assets/source-blender/vehicle/angkot.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:52"
+  },
+  "assets/source-blender/vehicle/bajaj.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:52"
+  },
+  "assets/source-blender/vehicle/becak.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:52"
+  },
+  "assets/source-blender/vehicle/buldoser.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:53"
+  },
+  "assets/source-blender/vehicle/bus_gandeng.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:53"
+  },
+  "assets/source-blender/vehicle/bus_kota.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:53"
+  },
+  "assets/source-blender/vehicle/bus_sekolah.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:53"
+  },
+  "assets/source-blender/vehicle/bus_wisata.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:54"
+  },
+  "assets/source-blender/vehicle/ekskavator.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:54"
+  },
+  "assets/source-blender/vehicle/gerobak_sayur.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:54"
+  },
+  "assets/source-blender/vehicle/hatchback.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:54"
+  },
+  "assets/source-blender/vehicle/helikopter.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:55"
+  },
+  "assets/source-blender/vehicle/kapal_feri.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:55"
+  },
+  "assets/source-blender/vehicle/kereta_komuter.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:55"
+  },
+  "assets/source-blender/vehicle/kereta_mrt.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:55"
+  },
+  "assets/source-blender/vehicle/mobil_damkar.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:55"
+  },
+  "assets/source-blender/vehicle/mobil_dinas.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:56"
+  },
+  "assets/source-blender/vehicle/mobil_klasik.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:56"
+  },
+  "assets/source-blender/vehicle/mobil_listrik.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:56"
+  },
+  "assets/source-blender/vehicle/mobil_perpustakaan.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:56"
+  },
+  "assets/source-blender/vehicle/mobil_polisi.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:57"
+  },
+  "assets/source-blender/vehicle/mobil_siaran.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:57"
+  },
+  "assets/source-blender/vehicle/mobil_sport.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:57"
+  },
+  "assets/source-blender/vehicle/mobil_tentara.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:57"
+  },
+  "assets/source-blender/vehicle/motor_ojek.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:58"
+  },
+  "assets/source-blender/vehicle/motor_sport.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:58"
+  },
+  "assets/source-blender/vehicle/perahu_nelayan.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:58"
+  },
+  "assets/source-blender/vehicle/pesawat_penumpang.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:58"
+  },
+  "assets/source-blender/vehicle/pikap.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:58"
+  },
+  "assets/source-blender/vehicle/sedan.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:58"
+  },
+  "assets/source-blender/vehicle/sepeda.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:59"
+  },
+  "assets/source-blender/vehicle/sepeda_listrik.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:59"
+  },
+  "assets/source-blender/vehicle/skuter.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:59"
+  },
+  "assets/source-blender/vehicle/suv.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:59"
+  },
+  "assets/source-blender/vehicle/taksi.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:59"
+  },
+  "assets/source-blender/vehicle/truk_boks.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:24:59"
+  },
+  "assets/source-blender/vehicle/truk_kontainer.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:00"
+  },
+  "assets/source-blender/vehicle/truk_molen.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:00"
+  },
+  "assets/source-blender/vehicle/truk_pasir.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:00"
+  },
+  "assets/source-blender/vehicle/truk_sampah.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:00"
+  },
+  "assets/source-blender/vehicle/truk_tangki.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:00"
+  },
+  "assets/source-blender/vehicle/van.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:01"
+  },
+  "assets/source-blender/wearable/baret_tentara.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:01"
+  },
+  "assets/source-blender/wearable/blangkon.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:01"
+  },
+  "assets/source-blender/wearable/buku.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:01"
+  },
+  "assets/source-blender/wearable/dasi.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:01"
+  },
+  "assets/source-blender/wearable/headset.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:01"
+  },
+  "assets/source-blender/wearable/helm_damkar.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:02"
+  },
+  "assets/source-blender/wearable/helm_ojek.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:02"
+  },
+  "assets/source-blender/wearable/helm_proyek.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:02"
+  },
+  "assets/source-blender/wearable/kacamata.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:02"
+  },
+  "assets/source-blender/wearable/kacamata_hitam.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:02"
+  },
+  "assets/source-blender/wearable/kalung_id.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:02"
+  },
+  "assets/source-blender/wearable/kamera_vlog.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:03"
+  },
+  "assets/source-blender/wearable/kunci_inggris.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:03"
+  },
+  "assets/source-blender/wearable/laptop.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:03"
+  },
+  "assets/source-blender/wearable/lencana.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:03"
+  },
+  "assets/source-blender/wearable/masker_medis.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:03"
+  },
+  "assets/source-blender/wearable/mikrofon.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:03"
+  },
+  "assets/source-blender/wearable/palu.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:03"
+  },
+  "assets/source-blender/wearable/payung_lipat.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:04"
+  },
+  "assets/source-blender/wearable/selempang_pemimpin.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:04"
+  },
+  "assets/source-blender/wearable/spatula.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:04"
+  },
+  "assets/source-blender/wearable/stetoskop.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:04"
+  },
+  "assets/source-blender/wearable/tablet.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:04"
+  },
+  "assets/source-blender/wearable/tas_belanja.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:04"
+  },
+  "assets/source-blender/wearable/tas_kerja.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:04"
+  },
+  "assets/source-blender/wearable/tas_medis.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:05"
+  },
+  "assets/source-blender/wearable/tas_ojek_boks.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:05"
+  },
+  "assets/source-blender/wearable/tas_ransel.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:05"
+  },
+  "assets/source-blender/wearable/topi_bisbol.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:05"
+  },
+  "assets/source-blender/wearable/topi_caping.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:05"
+  },
+  "assets/source-blender/wearable/topi_koki.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:05"
+  },
+  "assets/source-blender/wearable/topi_perawat.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:06"
+  },
+  "assets/source-blender/wearable/topi_polisi.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:06"
+  },
+  "assets/source-blender/wearable/topi_safari.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:06"
+  },
+  "assets/source-blender/wearable/topi_wisuda.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T09:25:06"
+  },
+  "assets/source-blender/city/stasiun_kereta_jalur.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:51"
+  },
+  "assets/source-blender/city/stasiun_mrt_jalur.blend": {
+   "ok": true,
+   "masalah": [],
+   "dicek": "2026-12-26T11:06:51"
+  }
+ }
+}

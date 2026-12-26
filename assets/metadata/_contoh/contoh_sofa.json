@@ -1,0 +1,141 @@
+{
+ "id": "contoh_sofa",
+ "name": "Sofa Contoh",
+ "pack": "_contoh",
+ "category": "sofa",
+ "placement": "floor",
+ "dims": [
+  1.9,
+  0.8373,
+  0.85
+ ],
+ "bbox": {
+  "min": [
+   -0.95,
+   0.0,
+   -0.425
+  ],
+  "max": [
+   0.95,
+   0.8373,
+   0.425
+  ]
+ },
+ "price": 4500000,
+ "styles": [
+  "scandinavian"
+ ],
+ "tags": [
+  "duduk"
+ ],
+ "materials": [
+  "kayu_oak",
+  "kain_abu",
+  "kain_terakota"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.4186,
+    -0.0
+   ],
+   "size": [
+    1.9,
+    0.8373,
+    0.85
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.425
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "duduk-1",
+   "actions": [
+    "sit",
+    "watch_tv",
+    "nap"
+   ],
+   "pos": [
+    -0.385,
+    0.42,
+    0.05
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    -0.385,
+    0,
+    0.75
+   ]
+  },
+  {
+   "id": "duduk1",
+   "actions": [
+    "sit",
+    "watch_tv",
+    "nap"
+   ],
+   "pos": [
+    0.385,
+    0.42,
+    0.05
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    0.385,
+    0,
+    0.75
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "kenyamanan": 18,
+  "comfort": 6,
+  "beauty": 4
+ },
+ "clearance": {
+  "front": 0.6
+ },
+ "glb": "/assets/game-glb/_contoh/contoh_sofa.glb",
+ "thumb": "/assets/thumbnails/_contoh/contoh_sofa.png",
+ "blend": "/assets/source-blender/_contoh/contoh_sofa.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 11324
+  },
+  {
+   "level": 1,
+   "tris": 5094
+  },
+  {
+   "level": 2,
+   "tris": 1810
+  }
+ ],
+ "version": 1,
+ "previews": [
+  "/assets/previews/_contoh/contoh_sofa_depan.png",
+  "/assets/previews/_contoh/contoh_sofa_samping.png",
+  "/assets/previews/_contoh/contoh_sofa_belakang.png",
+  "/assets/previews/_contoh/contoh_sofa_atas.png"
+ ]
+}

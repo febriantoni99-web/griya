@@ -1,0 +1,55 @@
+# Mengemas Griya
+
+Ketiga versi memakai isi yang sama: folder `dist/` hasil `npm run build`.
+
+## Lewat GitHub
+
+`.github/workflows/kemas.yml` mengerjakan semuanya di server GitHub:
+
+- setiap unggahan ke `main` menjalankan tes lalu memperbarui versi web di GitHub Pages;
+- setiap tag `v*` juga membuat `.exe` dan `.apk`, lalu melampirkannya ke halaman Releases;
+- tombol **Run workflow** di tab Actions membuat keduanya tanpa rilis.
+
+## PC Windows
+
+```powershell
+npm run build
+```
+
+```powershell
+npm --prefix desktop ci
+```
+
+```powershell
+npm --prefix desktop run dist
+```
+
+Hasilnya di `desktop/keluaran/`: `Griya-Pasang-*.exe` (dipasang, membuat pintasan) dan `Griya-Portabel-*.exe` (langsung jalan). Game dibaca dari berkas lokal lewat alamat `griya://game`, jadi tidak butuh internet. `F11` untuk layar penuh.
+
+Berkas `.exe` ini belum ditandatangani dengan sertifikat berbayar, jadi Windows SmartScreen bisa menampilkan peringatan "penerbit tidak dikenal" saat pertama dibuka.
+
+## Android
+
+Butuh JDK 21 dan Android SDK (`ANDROID_HOME`).
+
+```powershell
+npm --prefix mobile ci
+```
+
+```powershell
+npm --prefix mobile run apk
+```
+
+Hasilnya `mobile/android/app/build/outputs/apk/release/app-release.apk`. Di ponsel, izinkan pemasangan dari sumber ini lalu buka berkasnya.
+
+**Kunci tanda tangan.** Android hanya mau memperbarui aplikasi yang ditandatangani kunci yang sama. Isi `GRIYA_KEYSTORE` (letak berkas `.jks`) dan `GRIYA_SANDI` sebelum membangun; tanpa keduanya APK memakai kunci uji. Di GitHub, simpan sebagai rahasia repositori `GRIYA_KEYSTORE` (isi berkas dalam base64) dan `GRIYA_SANDI`. Kunci tidak pernah masuk ke repositori, jadi simpan cadangannya sendiri.
+
+## Web
+
+Isi `dist/` bisa ditaruh di hosting statis mana pun yang memakai HTTPS. `sw.js` menyimpan berkas yang pernah dibuka; tombol **Simpan untuk main tanpa internet** di Pengaturan menyimpan seluruhnya.
+
+## Ikon
+
+```powershell
+node scripts/build-icons.mjs
+```

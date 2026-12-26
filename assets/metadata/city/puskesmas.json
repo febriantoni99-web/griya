@@ -1,0 +1,72 @@
+{
+ "id": "puskesmas",
+ "name": "Puskesmas",
+ "pack": "city",
+ "category": "layanan",
+ "placement": "ground",
+ "dims": [
+  15.5,
+  6.1677,
+  15.5
+ ],
+ "bbox": {
+  "min": [
+   -7.75,
+   0.0,
+   -7.75
+  ],
+  "max": [
+   7.75,
+   6.1677,
+   7.75
+  ]
+ },
+ "price": 2200000000,
+ "styles": [
+  "tropis",
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "kesehatan",
+  "era:kampung"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "rumput",
+  "cat_putih",
+  "plastik_hijau",
+  "genteng_tanah",
+  "kayu_putih",
+  "baja_hitam",
+  "kaca_bening",
+  "teraso",
+  "lampu_putih",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/puskesmas.glb",
+ "thumb": "/assets/thumbnails/city/puskesmas.png",
+ "blend": "/assets/source-blender/city/puskesmas.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1279
+  },
+  {
+   "level": 1,
+   "tris": 632
+  },
+  {
+   "level": 2,
+   "tris": 419
+  }
+ ],
+ "version": 1
+}

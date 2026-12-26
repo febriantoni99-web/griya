@@ -1,0 +1,146 @@
+{
+ "id": "warga_lansia_wanita",
+ "name": "Warga Lansia Wanita",
+ "pack": "character",
+ "category": "warga",
+ "placement": "floor",
+ "dims": [
+  0.5148,
+  1.4785,
+  0.3275
+ ],
+ "bbox": {
+  "min": [
+   -0.2574,
+   -0.0,
+   -0.1344
+  ],
+  "max": [
+   0.2574,
+   1.4785,
+   0.1931
+  ]
+ },
+ "price": 0,
+ "styles": [],
+ "tags": [
+  "wanita",
+  "lansia"
+ ],
+ "materials": [],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.745,
+    0
+   ],
+   "size": [
+    0.44,
+    1.49,
+    0.44
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/character/warga_lansia_wanita.glb",
+ "thumb": "/assets/thumbnails/character/warga_lansia_wanita.png",
+ "previews": [
+  "/assets/previews/character/warga_lansia_wanita_depan.png",
+  "/assets/previews/character/warga_lansia_wanita_samping.png",
+  "/assets/previews/character/warga_lansia_wanita_belakang.png",
+  "/assets/previews/character/warga_lansia_wanita_wajah.png"
+ ],
+ "blend": "/assets/source-blender/character/warga_lansia_wanita.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 13117
+  },
+  {
+   "level": 1,
+   "tris": 4488
+  }
+ ],
+ "rig": {
+  "skeleton": "griya_humanoid_v1",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "sit",
+   "sit_idle",
+   "sleep",
+   "cook",
+   "eat",
+   "shower",
+   "open_door",
+   "work",
+   "use",
+   "talk",
+   "sweep",
+   "pray",
+   "squat"
+  ],
+  "speeds": {
+   "walk": 0.8,
+   "run": 1.7
+  },
+  "durations": {
+   "idle": 4.0,
+   "walk": 0.9333,
+   "run": 0.6667,
+   "sit": 4.0,
+   "sit_idle": 6.0,
+   "sleep": 5.0,
+   "cook": 3.0,
+   "eat": 3.0,
+   "shower": 4.0,
+   "open_door": 2.0,
+   "work": 3.0,
+   "use": 2.5,
+   "talk": 4.0,
+   "sweep": 1.8,
+   "pray": 4.0,
+   "squat": 4.0
+  },
+  "lod1": "/assets/game-glb/character/warga_lansia_wanita_lod1.glb",
+  "seatHeight": 0.45,
+  "soleHeight": 0.012,
+  "styles": {
+   "hair": [
+    "sanggul",
+    "hijab"
+   ],
+   "top": [
+    "kebaya",
+    "blus",
+    "kaos"
+   ],
+   "bottom": [
+    "sarung",
+    "rok"
+   ],
+   "shoes": [
+    "sandal_jepit",
+    "sepatu"
+   ]
+  },
+  "defaults": {
+   "hair": "sanggul",
+   "top": "kebaya",
+   "bottom": "sarung",
+   "shoes": "sandal_jepit",
+   "skin": "#a97853",
+   "hairColor": "#a39d96",
+   "topColor": "#6d8a78",
+   "bottomColor": "#6b4a37",
+   "shoesColor": "#4a3426",
+   "headwear": "#d8cfc0",
+   "eye": "#3d281b"
+  }
+ },
+ "version": 1
+}

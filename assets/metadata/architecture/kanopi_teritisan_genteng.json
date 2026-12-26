@@ -1,0 +1,80 @@
+{
+ "id": "kanopi_teritisan_genteng",
+ "name": "Teritisan Genteng Kayu",
+ "pack": "architecture",
+ "category": "kanopi",
+ "placement": "wall",
+ "dims": [
+  2.012,
+  0.79,
+  0.9984
+ ],
+ "bbox": {
+  "min": [
+   -1.006,
+   0.0,
+   -0.0
+  ],
+  "max": [
+   1.006,
+   0.79,
+   0.9984
+  ]
+ },
+ "price": 3300000,
+ "styles": [
+  "tropis",
+  "kampung",
+  "klasik"
+ ],
+ "tags": [
+  "kanopi",
+  "genteng",
+  "teritisan",
+  "pasang:2.3"
+ ],
+ "materials": [
+  "kayu_jati",
+  "cat_terakota",
+  "beton_halus"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.515,
+    0.425
+   ],
+   "size": [
+    2.0,
+    0.45,
+    0.85
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 5,
+  "comfort": 1
+ },
+ "glb": "/assets/game-glb/architecture/kanopi_teritisan_genteng.glb",
+ "thumb": "/assets/thumbnails/architecture/kanopi_teritisan_genteng.png",
+ "blend": "/assets/source-blender/architecture/kanopi_teritisan_genteng.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3396
+  },
+  {
+   "level": 1,
+   "tris": 1450
+  },
+  {
+   "level": 2,
+   "tris": 802
+  }
+ ],
+ "version": 1
+}

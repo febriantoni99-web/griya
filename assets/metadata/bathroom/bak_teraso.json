@@ -1,0 +1,142 @@
+{
+ "id": "bak_teraso",
+ "name": "Bak Teraso Bundar & Gayung Batok",
+ "pack": "bathroom",
+ "category": "bak_mandi",
+ "placement": "floor",
+ "dims": [
+  0.9078,
+  1.02,
+  0.8551
+ ],
+ "bbox": {
+  "min": [
+   -0.4539,
+   0.0,
+   -0.4382
+  ],
+  "max": [
+   0.4539,
+   1.02,
+   0.4169
+  ]
+ },
+ "price": 1950000,
+ "styles": [
+  "kampung",
+  "tropis",
+  "industrial"
+ ],
+ "tags": [
+  "mandi",
+  "gayung",
+  "air"
+ ],
+ "materials": [
+  "teraso",
+  "air",
+  "kuningan",
+  "kayu_jati",
+  "bambu",
+  "kayu_walnut",
+  "rotan"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.36,
+    -0.0
+   ],
+   "size": [
+    0.9,
+    0.72,
+    0.82
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "air",
+   "type": "water",
+   "pos": [
+    -0.18,
+    0,
+    -0.4
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "buang",
+   "type": "drain",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "mandi",
+   "actions": [
+    "shower",
+    "bathe",
+    "wash_hands"
+   ],
+   "pos": [
+    -0.1,
+    0,
+    0.7
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    -0.1,
+    0,
+    0.76
+   ]
+  }
+ ],
+ "movingParts": [],
+ "utilities": {
+  "water": true,
+  "drain": true
+ },
+ "effects": {
+  "kebersihan": 58,
+  "kenyamanan": 5,
+  "comfort": 3,
+  "beauty": 5
+ },
+ "clearance": {
+  "front": 0.8
+ },
+ "glb": "/assets/game-glb/bathroom/bak_teraso.glb",
+ "thumb": "/assets/thumbnails/bathroom/bak_teraso.png",
+ "blend": "/assets/source-blender/bathroom/bak_teraso.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3936
+  },
+  {
+   "level": 1,
+   "tris": 1755
+  },
+  {
+   "level": 2,
+   "tris": 646
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,70 @@
+{
+ "id": "kebun_kelapa",
+ "name": "Kebun Kelapa",
+ "pack": "city",
+ "category": "tani",
+ "placement": "ground",
+ "dims": [
+  15.5,
+  10.07,
+  15.5
+ ],
+ "bbox": {
+  "min": [
+   -7.75,
+   0.0,
+   -7.75
+  ],
+  "max": [
+   7.75,
+   10.07,
+   7.75
+  ]
+ },
+ "price": 150000000,
+ "styles": [
+  "kampung",
+  "tropis"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "era:kampung"
+ ],
+ "materials": [
+  "rumput",
+  "tanah",
+  "kulit_pohon",
+  "daun_tua",
+  "daun_hijau",
+  "batu_kali",
+  "kayu_jati",
+  "bambu",
+  "atap_sirap",
+  "bata_merah",
+  "kayu_pinus",
+  "kayu_mahoni",
+  "daun_muda"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/kebun_kelapa.glb",
+ "thumb": "/assets/thumbnails/city/kebun_kelapa.png",
+ "blend": "/assets/source-blender/city/kebun_kelapa.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1478
+  },
+  {
+   "level": 1,
+   "tris": 1206
+  },
+  {
+   "level": 2,
+   "tris": 468
+  }
+ ],
+ "version": 1
+}

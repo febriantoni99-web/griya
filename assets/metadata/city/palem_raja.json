@@ -1,0 +1,54 @@
+{
+ "id": "palem_raja",
+ "name": "Palem Raja",
+ "pack": "city",
+ "category": "perlengkapan",
+ "placement": "ground",
+ "dims": [
+  5.2651,
+  9.603,
+  5.1759
+ ],
+ "bbox": {
+  "min": [
+   -2.6398,
+   -0.02,
+   -2.4862
+  ],
+  "max": [
+   2.6253,
+   9.583,
+   2.6897
+  ]
+ },
+ "price": 3200000,
+ "styles": [
+  "tropis",
+  "klasik"
+ ],
+ "tags": [
+  "kota",
+  "tanaman",
+  "palem"
+ ],
+ "materials": [
+  "beton_halus",
+  "daun_muda",
+  "daun_tua",
+  "daun_hijau"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/palem_raja.glb",
+ "thumb": "/assets/thumbnails/city/palem_raja.png",
+ "blend": "/assets/source-blender/city/palem_raja.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 408
+  }
+ ],
+ "version": 1
+}

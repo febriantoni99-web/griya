@@ -1,0 +1,79 @@
+{
+ "id": "lukisan_sawah",
+ "name": "Lukisan Relief Sawah dan Gunung",
+ "pack": "living",
+ "category": "hiasan_dinding",
+ "placement": "wall",
+ "dims": [
+  1.15,
+  0.75,
+  0.0374
+ ],
+ "bbox": {
+  "min": [
+   -0.575,
+   -0.0,
+   0.004
+  ],
+  "max": [
+   0.575,
+   0.75,
+   0.0414
+  ]
+ },
+ "price": 1100000,
+ "styles": [
+  "tropis",
+  "klasik",
+  "kampung"
+ ],
+ "tags": [
+  "lukisan",
+  "dinding",
+  "pasang:1.35"
+ ],
+ "materials": [
+  "kayu_jati",
+  "kertas",
+  "kuningan",
+  "cat_biru_langit",
+  "bunga_kuning",
+  "cat_kuning",
+  "bunga_putih",
+  "cat_abu",
+  "plastik_biru",
+  "daun_tua",
+  "daun_muda",
+  "kayu_walnut",
+  "daun_hijau",
+  "bambu",
+  "genteng_tanah",
+  "kulit_pohon",
+  "plastik_hitam"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 12
+ },
+ "glb": "/assets/game-glb/living/lukisan_sawah.glb",
+ "thumb": "/assets/thumbnails/living/lukisan_sawah.png",
+ "blend": "/assets/source-blender/living/lukisan_sawah.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 6086
+  },
+  {
+   "level": 1,
+   "tris": 2642
+  },
+  {
+   "level": 2,
+   "tris": 1070
+  }
+ ],
+ "version": 1
+}

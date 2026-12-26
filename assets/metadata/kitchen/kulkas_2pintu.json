@@ -1,0 +1,170 @@
+{
+ "id": "kulkas_2pintu",
+ "name": "Kulkas 2 Pintu",
+ "pack": "kitchen",
+ "category": "kulkas",
+ "placement": "floor",
+ "dims": [
+  0.62,
+  1.7,
+  0.685
+ ],
+ "bbox": {
+  "min": [
+   -0.31,
+   0.0,
+   -0.335
+  ],
+  "max": [
+   0.31,
+   1.7,
+   0.35
+  ]
+ },
+ "price": 4650000,
+ "styles": [
+  "minimalis",
+  "industrial"
+ ],
+ "tags": [
+  "dapur",
+  "elektronik",
+  "makanan"
+ ],
+ "materials": [
+  "aluminium",
+  "kayu_jati",
+  "plastik_putih",
+  "karet_hitam",
+  "plastik_hitam",
+  "baja_hitam",
+  "kaca_bening",
+  "kaca_buram",
+  "daun_hijau",
+  "daun_muda",
+  "plastik_merah",
+  "daun_tua",
+  "plastik_hijau",
+  "keramik_putih",
+  "bunga_kuning",
+  "plastik_biru",
+  "air",
+  "kayu_mahoni",
+  "kuningan",
+  "krom",
+  "kertas"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.85,
+    -0.0075
+   ],
+   "size": [
+    0.62,
+    1.7,
+    0.645
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.34
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "ambil",
+   "actions": [
+    "get_food"
+   ],
+   "pos": [
+    0,
+    0,
+    0.72
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.72
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_pintu_bawah",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.9199
+   ]
+  },
+  {
+   "node": "MOVE_pintu_atas",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.9199
+   ]
+  }
+ ],
+ "utilities": {
+  "watts": 120
+ },
+ "effects": {
+  "lapar": 8,
+  "comfort": 2,
+  "beauty": 1
+ },
+ "clearance": {
+  "front": 0.75
+ },
+ "glb": "/assets/game-glb/kitchen/kulkas_2pintu.glb",
+ "thumb": "/assets/thumbnails/kitchen/kulkas_2pintu.png",
+ "blend": "/assets/source-blender/kitchen/kulkas_2pintu.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 8580
+  },
+  {
+   "level": 1,
+   "tris": 2378
+  },
+  {
+   "level": 2,
+   "tris": 858
+  }
+ ],
+ "version": 1,
+ "previews": [
+  "/assets/previews/kitchen/kulkas_2pintu_depan.png",
+  "/assets/previews/kitchen/kulkas_2pintu_samping.png",
+  "/assets/previews/kitchen/kulkas_2pintu_belakang.png",
+  "/assets/previews/kitchen/kulkas_2pintu_atas.png"
+ ]
+}

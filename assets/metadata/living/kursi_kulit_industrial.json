@@ -1,0 +1,121 @@
+{
+ "id": "kursi_kulit_industrial",
+ "name": "Kursi Lounge Kulit Besi",
+ "pack": "living",
+ "category": "kursi",
+ "placement": "floor",
+ "dims": [
+  0.72,
+  0.8927,
+  0.8338
+ ],
+ "bbox": {
+  "min": [
+   -0.36,
+   -0.0095,
+   -0.4412
+  ],
+  "max": [
+   0.36,
+   0.8832,
+   0.3926
+  ]
+ },
+ "price": 3100000,
+ "styles": [
+  "industrial",
+  "minimalis"
+ ],
+ "tags": [
+  "duduk",
+  "kursi",
+  "kulit",
+  "besi"
+ ],
+ "materials": [
+  "baja_hitam",
+  "kayu_walnut",
+  "kuningan",
+  "kulit_coklat",
+  "kulit_hitam"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.22,
+    0.01
+   ],
+   "size": [
+    0.72,
+    0.44,
+    0.72
+   ]
+  },
+  {
+   "center": [
+    0,
+    0.64,
+    -0.34
+   ],
+   "size": [
+    0.6,
+    0.4,
+    0.2
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "duduk_1",
+   "actions": [
+    "sit",
+    "watch_tv",
+    "read",
+    "relax",
+    "chat"
+   ],
+   "pos": [
+    0,
+    0.44,
+    0.07
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    0,
+    0,
+    0.725
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "kenyamanan": 17,
+  "hiburan": 1,
+  "comfort": 6,
+  "beauty": 8
+ },
+ "clearance": {
+  "front": 0.55
+ },
+ "glb": "/assets/game-glb/living/kursi_kulit_industrial.glb",
+ "thumb": "/assets/thumbnails/living/kursi_kulit_industrial.png",
+ "blend": "/assets/source-blender/living/kursi_kulit_industrial.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3880
+  },
+  {
+   "level": 1,
+   "tris": 1728
+  },
+  {
+   "level": 2,
+   "tris": 828
+  }
+ ],
+ "version": 1
+}

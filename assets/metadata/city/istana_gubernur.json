@@ -1,0 +1,75 @@
+{
+ "id": "istana_gubernur",
+ "name": "Istana Gubernur",
+ "pack": "city",
+ "category": "pemerintahan",
+ "placement": "ground",
+ "dims": [
+  47.5,
+  17.5162,
+  47.5
+ ],
+ "bbox": {
+  "min": [
+   -23.75,
+   0.0,
+   -23.75
+  ],
+  "max": [
+   23.75,
+   17.5162,
+   23.75
+  ]
+ },
+ "price": 95000000000,
+ "styles": [
+  "klasik",
+  "tropis"
+ ],
+ "tags": [
+  "tapak:3x3",
+  "era:kota",
+  "era:metropolitan"
+ ],
+ "materials": [
+  "beton_halus",
+  "rumput",
+  "paving",
+  "batu_alam",
+  "air",
+  "cat_putih",
+  "genteng_tanah",
+  "kayu_putih",
+  "cat_krem",
+  "marmer_putih",
+  "kayu_mahoni",
+  "kayu_jati",
+  "kaca_bening",
+  "bunga_kuning",
+  "kulit_pohon",
+  "daun_tua",
+  "lampu_hangat",
+  "baja_hitam",
+  "aluminium",
+  "kain_putih",
+  "plastik_merah"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/istana_gubernur.glb",
+ "thumb": "/assets/thumbnails/city/istana_gubernur.png",
+ "blend": "/assets/source-blender/city/istana_gubernur.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1984
+  },
+  {
+   "level": 1,
+   "tris": 905
+  }
+ ],
+ "version": 1
+}

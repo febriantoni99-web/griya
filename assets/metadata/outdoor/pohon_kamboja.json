@@ -1,0 +1,97 @@
+{
+ "id": "pohon_kamboja",
+ "name": "Pohon Kamboja",
+ "pack": "outdoor",
+ "category": "pohon",
+ "placement": "ground",
+ "dims": [
+  2.7573,
+  2.5136,
+  2.8825
+ ],
+ "bbox": {
+  "min": [
+   -1.1469,
+   -0.0732,
+   -1.4078
+  ],
+  "max": [
+   1.6104,
+   2.4404,
+   1.4747
+  ]
+ },
+ "price": 1100000,
+ "styles": [
+  "tropis",
+  "klasik"
+ ],
+ "tags": [
+  "tanaman",
+  "bunga"
+ ],
+ "materials": [
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua",
+  "bunga_putih",
+  "bunga_kuning"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.6,
+    -0.0
+   ],
+   "size": [
+    0.26,
+    1.2,
+    0.26
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "rawat",
+   "actions": [
+    "garden"
+   ],
+   "pos": [
+    0,
+    0,
+    0.75
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.75
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "beauty": 9
+ },
+ "glb": "/assets/game-glb/outdoor/pohon_kamboja.glb",
+ "thumb": "/assets/thumbnails/outdoor/pohon_kamboja.png",
+ "blend": "/assets/source-blender/outdoor/pohon_kamboja.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 6960
+  },
+  {
+   "level": 1,
+   "tris": 3135
+  },
+  {
+   "level": 2,
+   "tris": 1182
+  }
+ ],
+ "version": 1
+}

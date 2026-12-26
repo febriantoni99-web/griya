@@ -1,0 +1,146 @@
+{
+ "id": "warga_remaja_wanita",
+ "name": "Warga Remaja Wanita",
+ "pack": "character",
+ "category": "warga",
+ "placement": "floor",
+ "dims": [
+  0.3988,
+  1.6087,
+  0.3409
+ ],
+ "bbox": {
+  "min": [
+   -0.1994,
+   -0.0,
+   -0.1619
+  ],
+  "max": [
+   0.1994,
+   1.6087,
+   0.179
+  ]
+ },
+ "price": 0,
+ "styles": [],
+ "tags": [
+  "wanita",
+  "remaja"
+ ],
+ "materials": [],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.8,
+    0
+   ],
+   "size": [
+    0.44,
+    1.6,
+    0.44
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/character/warga_remaja_wanita.glb",
+ "thumb": "/assets/thumbnails/character/warga_remaja_wanita.png",
+ "previews": [
+  "/assets/previews/character/warga_remaja_wanita_depan.png",
+  "/assets/previews/character/warga_remaja_wanita_samping.png",
+  "/assets/previews/character/warga_remaja_wanita_belakang.png",
+  "/assets/previews/character/warga_remaja_wanita_wajah.png"
+ ],
+ "blend": "/assets/source-blender/character/warga_remaja_wanita.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 13645
+  },
+  {
+   "level": 1,
+   "tris": 4521
+  }
+ ],
+ "rig": {
+  "skeleton": "griya_humanoid_v1",
+  "clips": [
+   "idle",
+   "walk",
+   "run",
+   "sit",
+   "sit_idle",
+   "sleep",
+   "cook",
+   "eat",
+   "shower",
+   "open_door",
+   "work",
+   "use",
+   "talk",
+   "sweep",
+   "pray",
+   "squat"
+  ],
+  "speeds": {
+   "walk": 1.3,
+   "run": 2.8
+  },
+  "durations": {
+   "idle": 4.0,
+   "walk": 0.9,
+   "run": 0.7,
+   "sit": 4.0,
+   "sit_idle": 6.0,
+   "sleep": 5.0,
+   "cook": 3.0,
+   "eat": 3.0,
+   "shower": 4.0,
+   "open_door": 2.0,
+   "work": 3.0,
+   "use": 2.5,
+   "talk": 4.0,
+   "sweep": 1.8,
+   "pray": 4.0,
+   "squat": 4.0
+  },
+  "lod1": "/assets/game-glb/character/warga_remaja_wanita_lod1.glb",
+  "seatHeight": 0.45,
+  "soleHeight": 0.012,
+  "styles": {
+   "hair": [
+    "ekor_kuda",
+    "sebahu",
+    "hijab"
+   ],
+   "top": [
+    "kaos",
+    "blus",
+    "tunik"
+   ],
+   "bottom": [
+    "celana_panjang",
+    "rok"
+   ],
+   "shoes": [
+    "sepatu",
+    "sandal_jepit"
+   ]
+  },
+  "defaults": {
+   "hair": "ekor_kuda",
+   "top": "kaos",
+   "bottom": "celana_panjang",
+   "shoes": "sepatu",
+   "skin": "#c79a74",
+   "hairColor": "#2a1d18",
+   "topColor": "#5f9ea0",
+   "bottomColor": "#3f4a63",
+   "shoesColor": "#d9d4cb",
+   "headwear": "#b7566b"
+  }
+ },
+ "version": 1
+}

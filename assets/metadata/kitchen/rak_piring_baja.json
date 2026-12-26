@@ -1,0 +1,79 @@
+{
+ "id": "rak_piring_baja",
+ "name": "Rak Piring Stainless",
+ "pack": "kitchen",
+ "category": "rak_dapur",
+ "placement": "surface",
+ "dims": [
+  0.4742,
+  0.3659,
+  0.2814
+ ],
+ "bbox": {
+  "min": [
+   -0.2371,
+   0.0,
+   -0.1409
+  ],
+  "max": [
+   0.2371,
+   0.3659,
+   0.1405
+  ]
+ },
+ "price": 235000,
+ "styles": [
+  "minimalis",
+  "kampung"
+ ],
+ "tags": [
+  "dapur",
+  "cuci_piring"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "krom",
+  "plastik_biru",
+  "keramik_putih",
+  "kaca_buram"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.183,
+    -0.0002
+   ],
+   "size": [
+    0.4741,
+    0.3659,
+    0.2814
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "kebersihan": 2,
+  "beauty": 1
+ },
+ "glb": "/assets/game-glb/kitchen/rak_piring_baja.glb",
+ "thumb": "/assets/thumbnails/kitchen/rak_piring_baja.png",
+ "blend": "/assets/source-blender/kitchen/rak_piring_baja.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2660
+  },
+  {
+   "level": 1,
+   "tris": 1126
+  },
+  {
+   "level": 2,
+   "tris": 880
+  }
+ ],
+ "version": 1
+}

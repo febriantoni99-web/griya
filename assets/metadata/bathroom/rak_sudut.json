@@ -1,0 +1,115 @@
+{
+ "id": "rak_sudut",
+ "name": "Rak Sudut Bambu Tiga Tingkat",
+ "pack": "bathroom",
+ "category": "rak",
+ "placement": "floor",
+ "dims": [
+  0.3625,
+  1.02,
+  0.3625
+ ],
+ "bbox": {
+  "min": [
+   -0.1825,
+   0.0,
+   -0.1825
+  ],
+  "max": [
+   0.18,
+   1.02,
+   0.18
+  ]
+ },
+ "price": 325000,
+ "styles": [
+  "tropis",
+  "kampung",
+  "scandinavian"
+ ],
+ "tags": [
+  "simpan",
+  "sudut",
+  "bambu"
+ ],
+ "materials": [
+  "bambu",
+  "plastik_hijau",
+  "kertas",
+  "plastik_putih",
+  "plastik_biru",
+  "bunga_putih",
+  "kuningan",
+  "kain_putih",
+  "kain_krem",
+  "kain_hijau",
+  "rotan",
+  "kain_terakota"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.51,
+    -0.0
+   ],
+   "size": [
+    0.36,
+    1.02,
+    0.36
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "sudut",
+   "type": "corner",
+   "pos": [
+    -0.18,
+    0,
+    -0.18
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "comfort": 2,
+  "beauty": 3
+ },
+ "clearance": {
+  "front": 0.3
+ },
+ "glb": "/assets/game-glb/bathroom/rak_sudut.glb",
+ "thumb": "/assets/thumbnails/bathroom/rak_sudut.png",
+ "blend": "/assets/source-blender/bathroom/rak_sudut.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 5208
+  },
+  {
+   "level": 1,
+   "tris": 2319
+  },
+  {
+   "level": 2,
+   "tris": 824
+  }
+ ],
+ "version": 1,
+ "surfaces": [
+  [
+   -0.16,
+   -0.16,
+   0.05,
+   0.05,
+   0.796
+  ]
+ ]
+}

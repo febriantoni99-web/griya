@@ -1,0 +1,80 @@
+{
+ "id": "vas_bunga",
+ "name": "Vas Bunga Krisan",
+ "pack": "living",
+ "category": "hiasan",
+ "placement": "surface",
+ "dims": [
+  0.1912,
+  0.4227,
+  0.2157
+ ],
+ "bbox": {
+  "min": [
+   -0.0967,
+   0.0,
+   -0.1135
+  ],
+  "max": [
+   0.0945,
+   0.4227,
+   0.1022
+  ]
+ },
+ "price": 165000,
+ "styles": [
+  "minimalis",
+  "scandinavian",
+  "tropis"
+ ],
+ "tags": [
+  "vas",
+  "bunga",
+  "hiasan"
+ ],
+ "materials": [
+  "keramik_putih",
+  "plastik_biru",
+  "daun_tua",
+  "bunga_kuning",
+  "kayu_jati",
+  "daun_hijau",
+  "bunga_putih",
+  "kain_terakota",
+  "daun_muda"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.2,
+    -0.0
+   ],
+   "size": [
+    0.13,
+    0.4,
+    0.13
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 6
+ },
+ "glb": "/assets/game-glb/living/vas_bunga.glb",
+ "thumb": "/assets/thumbnails/living/vas_bunga.png",
+ "blend": "/assets/source-blender/living/vas_bunga.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2404
+  },
+  {
+   "level": 1,
+   "tris": 1188
+  }
+ ],
+ "version": 1
+}

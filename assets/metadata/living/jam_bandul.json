@@ -1,0 +1,69 @@
+{
+ "id": "jam_bandul",
+ "name": "Jam Dinding Bandul",
+ "pack": "living",
+ "category": "jam",
+ "placement": "wall",
+ "dims": [
+  0.328,
+  0.812,
+  0.137
+ ],
+ "bbox": {
+  "min": [
+   -0.164,
+   0.002,
+   -0.0
+  ],
+  "max": [
+   0.164,
+   0.814,
+   0.137
+  ]
+ },
+ "price": 780000,
+ "styles": [
+  "klasik",
+  "kampung"
+ ],
+ "tags": [
+  "jam",
+  "dinding",
+  "jati",
+  "pasang:1.25"
+ ],
+ "materials": [
+  "kayu_jati",
+  "kertas",
+  "kuningan",
+  "plastik_hitam",
+  "baja_hitam",
+  "stainless",
+  "kaca_bening"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 8
+ },
+ "glb": "/assets/game-glb/living/jam_bandul.glb",
+ "thumb": "/assets/thumbnails/living/jam_bandul.png",
+ "blend": "/assets/source-blender/living/jam_bandul.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 5292
+  },
+  {
+   "level": 1,
+   "tris": 2350
+  },
+  {
+   "level": 2,
+   "tris": 1278
+  }
+ ],
+ "version": 1
+}

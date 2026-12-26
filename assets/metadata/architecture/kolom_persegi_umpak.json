@@ -1,0 +1,70 @@
+{
+ "id": "kolom_persegi_umpak",
+ "name": "Saka Persegi Umpak Batu",
+ "pack": "architecture",
+ "category": "kolom",
+ "placement": "floor",
+ "dims": [
+  0.92,
+  3.0,
+  0.92
+ ],
+ "bbox": {
+  "min": [
+   -0.46,
+   0.0,
+   -0.46
+  ],
+  "max": [
+   0.46,
+   3.0,
+   0.46
+  ]
+ },
+ "price": 1950000,
+ "styles": [
+  "tropis",
+  "kampung",
+  "klasik"
+ ],
+ "tags": [
+  "kolom",
+  "kayu",
+  "umpak",
+  "saka"
+ ],
+ "materials": [
+  "beton_ekspos",
+  "kayu_jati"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    1.5,
+    -0.0
+   ],
+   "size": [
+    0.24,
+    3.0,
+    0.24
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 5
+ },
+ "glb": "/assets/game-glb/architecture/kolom_persegi_umpak.glb",
+ "thumb": "/assets/thumbnails/architecture/kolom_persegi_umpak.png",
+ "blend": "/assets/source-blender/architecture/kolom_persegi_umpak.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 972
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,81 @@
+{
+ "id": "kantor_startup",
+ "name": "Kantor Rintisan",
+ "pack": "city",
+ "category": "kantor",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  15.6967,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   -0.0255,
+   -7.8
+  ],
+  "max": [
+   15.8,
+   15.6712,
+   7.8
+  ]
+ },
+ "price": 22000000000,
+ "styles": [
+  "minimalis",
+  "industrial"
+ ],
+ "tags": [
+  "tapak:2x1",
+  "kantor",
+  "teknologi"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "kain_biru",
+  "kaca_bening",
+  "cat_putih",
+  "cat_abu",
+  "kayu_oak",
+  "daun_hijau",
+  "dek_kayu",
+  "plastik_merah",
+  "baja_putih",
+  "rumput",
+  "bunga_kuning",
+  "plastik_hitam",
+  "aluminium",
+  "kulit_pohon",
+  "kain_terakota",
+  "kain_krem",
+  "cat_arang",
+  "plastik_hijau",
+  "baja_hitam",
+  "aspal",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/kantor_startup.glb",
+ "thumb": "/assets/thumbnails/city/kantor_startup.png",
+ "blend": "/assets/source-blender/city/kantor_startup.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1779
+  },
+  {
+   "level": 1,
+   "tris": 1197
+  },
+  {
+   "level": 2,
+   "tris": 848
+  }
+ ],
+ "version": 1
+}

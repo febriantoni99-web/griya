@@ -1,0 +1,54 @@
+{
+ "id": "tumpukan_material",
+ "name": "Tumpukan Material",
+ "pack": "city",
+ "category": "perlengkapan",
+ "placement": "ground",
+ "dims": [
+  7.435,
+  1.15,
+  5.1547
+ ],
+ "bbox": {
+  "min": [
+   -3.695,
+   0.0,
+   -2.6
+  ],
+  "max": [
+   3.74,
+   1.15,
+   2.5547
+  ]
+ },
+ "price": 9000000,
+ "styles": [
+  "industrial"
+ ],
+ "tags": [
+  "kota",
+  "proyek"
+ ],
+ "materials": [
+  "pasir",
+  "koral",
+  "kayu_pinus",
+  "bata_merah",
+  "kertas",
+  "baja_hitam"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/tumpukan_material.glb",
+ "thumb": "/assets/thumbnails/city/tumpukan_material.png",
+ "blend": "/assets/source-blender/city/tumpukan_material.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 884
+  }
+ ],
+ "version": 1
+}

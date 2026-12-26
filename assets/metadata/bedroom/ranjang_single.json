@@ -1,0 +1,122 @@
+{
+ "id": "ranjang_single",
+ "name": "Ranjang Single Pinus",
+ "pack": "bedroom",
+ "category": "ranjang",
+ "placement": "floor",
+ "dims": [
+  1.1494,
+  0.994,
+  2.118
+ ],
+ "bbox": {
+  "min": [
+   -0.5747,
+   0.0,
+   -1.059
+  ],
+  "max": [
+   0.5747,
+   0.994,
+   1.059
+  ]
+ },
+ "price": 2400000,
+ "styles": [
+  "scandinavian",
+  "minimalis"
+ ],
+ "tags": [
+  "tidur",
+  "single",
+  "anak"
+ ],
+ "materials": [
+  "kayu_pinus",
+  "stainless",
+  "kain_krem",
+  "kain_putih",
+  "kain_biru"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.497,
+    -0.0
+   ],
+   "size": [
+    1.1493,
+    0.994,
+    2.118
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "kepala",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -1.06
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "tidur",
+   "actions": [
+    "sleep",
+    "nap",
+    "relax"
+   ],
+   "pos": [
+    0.06,
+    0.515,
+    -0.05
+   ],
+   "facing": 0.0,
+   "pose": "lie",
+   "approach": [
+    0,
+    0,
+    1.35
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "energi": 52,
+  "kenyamanan": 18,
+  "comfort": 6,
+  "beauty": 4
+ },
+ "clearance": {
+  "front": 0.6,
+  "right": 0.5
+ },
+ "glb": "/assets/game-glb/bedroom/ranjang_single.glb",
+ "thumb": "/assets/thumbnails/bedroom/ranjang_single.png",
+ "blend": "/assets/source-blender/bedroom/ranjang_single.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 8614
+  },
+  {
+   "level": 1,
+   "tris": 3810
+  },
+  {
+   "level": 2,
+   "tris": 1358
+  }
+ ],
+ "version": 1
+}

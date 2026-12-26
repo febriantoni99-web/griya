@@ -1,0 +1,172 @@
+{
+ "id": "kloset_duduk",
+ "name": "Kloset Duduk dengan Jet Washer",
+ "pack": "bathroom",
+ "category": "kloset",
+ "placement": "floor",
+ "dims": [
+  0.497,
+  0.797,
+  0.7068
+ ],
+ "bbox": {
+  "min": [
+   -0.227,
+   0.0,
+   -0.348
+  ],
+  "max": [
+   0.27,
+   0.797,
+   0.3588
+  ]
+ },
+ "price": 2350000,
+ "styles": [
+  "minimalis",
+  "scandinavian"
+ ],
+ "tags": [
+  "toilet",
+  "sanitasi"
+ ],
+ "materials": [
+  "keramik_putih",
+  "air",
+  "plastik_putih",
+  "krom",
+  "stainless"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.395,
+    0.005
+   ],
+   "size": [
+    0.4,
+    0.79,
+    0.7
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.345
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "buang",
+   "type": "drain",
+   "pos": [
+    0,
+    0,
+    -0.1
+   ],
+   "dir": [
+    0,
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "air",
+   "type": "water",
+   "pos": [
+    -0.205,
+    0.2,
+    -0.345
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "pakai",
+   "actions": [
+    "toilet"
+   ],
+   "pos": [
+    0,
+    0.42,
+    0.09
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    0,
+    0,
+    0.72
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_tutup",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.6232
+   ]
+  }
+ ],
+ "utilities": {
+  "water": true,
+  "drain": true
+ },
+ "effects": {
+  "kebersihan": 6,
+  "kenyamanan": 4,
+  "comfort": 4,
+  "beauty": 2
+ },
+ "clearance": {
+  "front": 0.55,
+  "left": 0.15,
+  "right": 0.15
+ },
+ "glb": "/assets/game-glb/bathroom/kloset_duduk.glb",
+ "thumb": "/assets/thumbnails/bathroom/kloset_duduk.png",
+ "blend": "/assets/source-blender/bathroom/kloset_duduk.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 6166
+  },
+  {
+   "level": 1,
+   "tris": 2430
+  },
+  {
+   "level": 2,
+   "tris": 845
+  }
+ ],
+ "version": 1,
+ "previews": [
+  "/assets/previews/bathroom/kloset_duduk_depan.png",
+  "/assets/previews/bathroom/kloset_duduk_samping.png",
+  "/assets/previews/bathroom/kloset_duduk_belakang.png",
+  "/assets/previews/bathroom/kloset_duduk_atas.png"
+ ]
+}

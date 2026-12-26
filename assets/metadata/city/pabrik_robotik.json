@@ -1,0 +1,76 @@
+{
+ "id": "pabrik_robotik",
+ "name": "Pabrik Robotik",
+ "pack": "city",
+ "category": "industri",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  13.574,
+  31.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   0.0,
+   -15.8
+  ],
+  "max": [
+   15.8,
+   13.574,
+   15.8
+  ]
+ },
+ "price": 420000000000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "robotik",
+  "pabrik",
+  "teknologi"
+ ],
+ "materials": [
+  "beton_halus",
+  "ubin_putih_60",
+  "cat_putih",
+  "kain_biru",
+  "kaca_bening",
+  "lampu_putih",
+  "cat_arang",
+  "rumput",
+  "bunga_kuning",
+  "aluminium",
+  "plastik_biru",
+  "plastik_hitam",
+  "baja_hitam",
+  "cat_abu",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua",
+  "aspal"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/pabrik_robotik.glb",
+ "thumb": "/assets/thumbnails/city/pabrik_robotik.png",
+ "blend": "/assets/source-blender/city/pabrik_robotik.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2637
+  },
+  {
+   "level": 1,
+   "tris": 1939
+  },
+  {
+   "level": 2,
+   "tris": 816
+  }
+ ],
+ "version": 1
+}

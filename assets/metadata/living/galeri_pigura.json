@@ -1,0 +1,74 @@
+{
+ "id": "galeri_pigura",
+ "name": "Galeri Lima Pigura Abstrak",
+ "pack": "living",
+ "category": "hiasan_dinding",
+ "placement": "wall",
+ "dims": [
+  1.29,
+  0.93,
+  0.024
+ ],
+ "bbox": {
+  "min": [
+   -0.66,
+   -0.0,
+   0.004
+  ],
+  "max": [
+   0.63,
+   0.93,
+   0.028
+  ]
+ },
+ "price": 560000,
+ "styles": [
+  "minimalis",
+  "scandinavian",
+  "industrial"
+ ],
+ "tags": [
+  "pigura",
+  "dinding",
+  "poster",
+  "pasang:1.15"
+ ],
+ "materials": [
+  "kayu_oak",
+  "kertas",
+  "kain_putih",
+  "cat_terakota",
+  "cat_kuning",
+  "cat_hijau_sage",
+  "kain_biru",
+  "baja_hitam",
+  "cat_arang",
+  "daun_tua",
+  "cat_biru_langit"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 9
+ },
+ "glb": "/assets/game-glb/living/galeri_pigura.glb",
+ "thumb": "/assets/thumbnails/living/galeri_pigura.png",
+ "blend": "/assets/source-blender/living/galeri_pigura.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3960
+  },
+  {
+   "level": 1,
+   "tris": 1742
+  },
+  {
+   "level": 2,
+   "tris": 1012
+  }
+ ],
+ "version": 1
+}

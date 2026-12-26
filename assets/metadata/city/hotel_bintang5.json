@@ -1,0 +1,79 @@
+{
+ "id": "hotel_bintang5",
+ "name": "Hotel Bintang Lima",
+ "pack": "city",
+ "category": "niaga",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  82.7595,
+  31.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   -0.1435,
+   -15.8
+  ],
+  "max": [
+   15.8,
+   82.616,
+   15.8
+  ]
+ },
+ "price": 480000000000,
+ "styles": [
+  "klasik",
+  "tropis"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "hotel",
+  "wisata",
+  "mewah"
+ ],
+ "materials": [
+  "beton_halus",
+  "marmer_putih",
+  "plastik_hitam",
+  "kaca_bening",
+  "kuningan",
+  "dek_kayu",
+  "kain_biru",
+  "cat_krem",
+  "daun_hijau",
+  "daun_muda",
+  "genteng_beton",
+  "kayu_jati",
+  "kayu_putih",
+  "cat_arang",
+  "ubin_putih_60",
+  "air",
+  "granit_abu",
+  "rumput",
+  "daun_tua",
+  "kulit_pohon"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/hotel_bintang5.glb",
+ "thumb": "/assets/thumbnails/city/hotel_bintang5.png",
+ "blend": "/assets/source-blender/city/hotel_bintang5.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2637
+  },
+  {
+   "level": 1,
+   "tris": 1757
+  },
+  {
+   "level": 2,
+   "tris": 837
+  }
+ ],
+ "version": 1
+}

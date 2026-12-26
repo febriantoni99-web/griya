@@ -1,0 +1,49 @@
+{
+ "id": "tas_medis",
+ "name": "Tas Medis",
+ "pack": "wearable",
+ "category": "tangan",
+ "placement": "ground",
+ "dims": [
+  0.15,
+  0.2902,
+  0.346
+ ],
+ "bbox": {
+  "min": [
+   -0.075,
+   -0.28,
+   -0.173
+  ],
+  "max": [
+   0.075,
+   0.0102,
+   0.173
+  ]
+ },
+ "price": 520000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "plastik_putih",
+  "plastik_biru",
+  "stainless"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/tas_medis.glb",
+ "thumb": "/assets/thumbnails/wearable/tas_medis.png",
+ "blend": "/assets/source-blender/wearable/tas_medis.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 468
+  }
+ ],
+ "version": 1
+}

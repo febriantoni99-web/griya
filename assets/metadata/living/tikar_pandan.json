@@ -1,0 +1,79 @@
+{
+ "id": "tikar_pandan",
+ "name": "Tikar Pandan Anyam",
+ "pack": "living",
+ "category": "tikar",
+ "placement": "floor",
+ "dims": [
+  1.985,
+  0.008,
+  1.235
+ ],
+ "bbox": {
+  "min": [
+   -0.9925,
+   0.0,
+   -0.6175
+  ],
+  "max": [
+   0.9925,
+   0.008,
+   0.6175
+  ]
+ },
+ "price": 145000,
+ "styles": [
+  "kampung",
+  "tropis"
+ ],
+ "tags": [
+  "tikar",
+  "pandan",
+  "anyaman",
+  "lesehan"
+ ],
+ "materials": [
+  "bambu",
+  "daun_tua",
+  "kain_terakota"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "rebah",
+   "actions": [
+    "relax",
+    "nap"
+   ],
+   "pos": [
+    0,
+    0.01,
+    0
+   ],
+   "facing": 1.5708,
+   "pose": "lie",
+   "approach": [
+    0,
+    0,
+    0.95
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "kenyamanan": 5,
+  "comfort": 1,
+  "beauty": 4
+ },
+ "glb": "/assets/game-glb/living/tikar_pandan.glb",
+ "thumb": "/assets/thumbnails/living/tikar_pandan.png",
+ "blend": "/assets/source-blender/living/tikar_pandan.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3932
+  }
+ ],
+ "version": 1
+}

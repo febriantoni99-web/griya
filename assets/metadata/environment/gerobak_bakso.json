@@ -1,0 +1,181 @@
+{
+ "id": "gerobak_bakso",
+ "name": "Gerobak Bakso",
+ "pack": "environment",
+ "category": "kendaraan",
+ "placement": "ground",
+ "dims": [
+  2.5028,
+  2.2972,
+  1.5997
+ ],
+ "bbox": {
+  "min": [
+   -1.3647,
+   -0.0015,
+   -0.585
+  ],
+  "max": [
+   1.1381,
+   2.2957,
+   1.0147
+  ]
+ },
+ "price": 6500000,
+ "styles": [
+  "kampung"
+ ],
+ "tags": [
+  "jalan",
+  "makanan"
+ ],
+ "materials": [
+  "kayu_jati",
+  "cat_biru_langit",
+  "plastik_merah",
+  "kertas",
+  "kaca_bening",
+  "bunga_kuning",
+  "stainless",
+  "kayu_pinus",
+  "daun_muda",
+  "keramik_putih",
+  "kayu_oak",
+  "plastik_hitam",
+  "kulit_hitam",
+  "plastik_hijau",
+  "plastik_putih",
+  "plastik_biru",
+  "atap_spandek",
+  "kayu_putih",
+  "lampu_hangat",
+  "kain_putih",
+  "karet_hitam",
+  "baja_putih",
+  "baja_hitam"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    1.1,
+    -0.0
+   ],
+   "size": [
+    1.55,
+    2.2,
+    0.93
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "penjual",
+   "type": "karakter",
+   "pos": [
+    0.3,
+    0,
+    -0.85
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "dudukijau",
+   "actions": [
+    "sit",
+    "eat",
+    "chat"
+   ],
+   "pos": [
+    -0.95,
+    0.45,
+    0.85
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    -0.95,
+    0,
+    1.35
+   ]
+  },
+  {
+   "id": "dudukbiru",
+   "actions": [
+    "sit",
+    "eat",
+    "chat"
+   ],
+   "pos": [
+    -1.2,
+    0.45,
+    0.35
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    -1.2,
+    0,
+    0.85
+   ]
+  },
+  {
+   "id": "beli",
+   "actions": [
+    "get_food",
+    "chat"
+   ],
+   "pos": [
+    0.1,
+    0,
+    0.95
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0.1,
+    0,
+    0.95
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "sosial": 5
+ },
+ "glb": "/assets/game-glb/environment/gerobak_bakso.glb",
+ "thumb": "/assets/thumbnails/environment/gerobak_bakso.png",
+ "blend": "/assets/source-blender/environment/gerobak_bakso.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 12422
+  },
+  {
+   "level": 1,
+   "tris": 5437
+  },
+  {
+   "level": 2,
+   "tris": 3814
+  }
+ ],
+ "version": 1,
+ "light": {
+  "type": "point",
+  "color": "#ffd9a0",
+  "lumens": 600,
+  "pos": [
+   0.2,
+   1.875,
+   0
+  ],
+  "range": 5
+ }
+}

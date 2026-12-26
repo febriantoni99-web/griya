@@ -1,0 +1,76 @@
+{
+ "id": "hotel_melati",
+ "name": "Hotel Melati",
+ "pack": "city",
+ "category": "niaga",
+ "placement": "ground",
+ "dims": [
+  15.6,
+  12.5932,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -7.8,
+   0.0,
+   -7.8
+  ],
+  "max": [
+   7.8,
+   12.5932,
+   7.8
+  ]
+ },
+ "price": 7500000000,
+ "styles": [
+  "tropis",
+  "klasik"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "hotel",
+  "penginapan"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "cat_krem",
+  "cat_putih",
+  "cat_hijau_sage",
+  "kayu_jati",
+  "plastik_hitam",
+  "kaca_bening",
+  "lampu_hangat",
+  "genteng_tanah",
+  "kayu_putih",
+  "daun_muda",
+  "daun_hijau",
+  "cat_terakota",
+  "aspal",
+  "plastik_hijau",
+  "bunga_merah",
+  "kulit_pohon"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/hotel_melati.glb",
+ "thumb": "/assets/thumbnails/city/hotel_melati.png",
+ "blend": "/assets/source-blender/city/hotel_melati.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1787
+  },
+  {
+   "level": 1,
+   "tris": 981
+  },
+  {
+   "level": 2,
+   "tris": 500
+  }
+ ],
+ "version": 1
+}

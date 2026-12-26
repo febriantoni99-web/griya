@@ -1,0 +1,82 @@
+{
+ "id": "roster_cincin",
+ "name": "Roster Cincin Bertaut",
+ "pack": "architecture",
+ "category": "roster",
+ "placement": "opening",
+ "dims": [
+  0.2,
+  0.2,
+  0.1
+ ],
+ "bbox": {
+  "min": [
+   -0.1,
+   0.0,
+   -0.05
+  ],
+  "max": [
+   0.1,
+   0.2,
+   0.05
+  ]
+ },
+ "price": 31000,
+ "styles": [
+  "klasik",
+  "tropis"
+ ],
+ "tags": [
+  "roster",
+  "ventilasi",
+  "modul"
+ ],
+ "materials": [
+  "cat_putih"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.1,
+    -0.0
+   ],
+   "size": [
+    0.2,
+    0.2,
+    0.1
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "comfort": 1,
+  "beauty": 1
+ },
+ "glb": "/assets/game-glb/architecture/roster_cincin.glb",
+ "thumb": "/assets/thumbnails/architecture/roster_cincin.png",
+ "blend": "/assets/source-blender/architecture/roster_cincin.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1232
+  },
+  {
+   "level": 1,
+   "tris": 548
+  },
+  {
+   "level": 2,
+   "tris": 246
+  }
+ ],
+ "version": 1,
+ "opening": {
+  "width": 0.2,
+  "height": 0.2,
+  "sill": 1.2,
+  "depth": 0.1
+ }
+}

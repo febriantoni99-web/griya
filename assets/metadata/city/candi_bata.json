@@ -1,0 +1,66 @@
+{
+ "id": "candi_bata",
+ "name": "Candi Bata",
+ "pack": "city",
+ "category": "landmark",
+ "placement": "ground",
+ "dims": [
+  31.5,
+  22.15,
+  31.5
+ ],
+ "bbox": {
+  "min": [
+   -15.75,
+   0.0,
+   -15.75
+  ],
+  "max": [
+   15.75,
+   22.15,
+   15.75
+  ]
+ },
+ "price": 12000000000,
+ "styles": [
+  "klasik"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "sejarah",
+  "era:kampung",
+  "era:kota_kecil"
+ ],
+ "materials": [
+  "beton_halus",
+  "rumput",
+  "batu_candi",
+  "bata_merah",
+  "plastik_hitam",
+  "kulit_pohon",
+  "daun_tua",
+  "daun_hijau"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/candi_bata.glb",
+ "thumb": "/assets/thumbnails/city/candi_bata.png",
+ "blend": "/assets/source-blender/city/candi_bata.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3056
+  },
+  {
+   "level": 1,
+   "tris": 1413
+  },
+  {
+   "level": 2,
+   "tris": 799
+  }
+ ],
+ "version": 1
+}

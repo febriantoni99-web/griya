@@ -1,0 +1,140 @@
+{
+ "id": "partisi_rak_pemisah",
+ "name": "Rak Pemisah Ruang Tangga",
+ "pack": "architecture",
+ "category": "partisi",
+ "placement": "floor",
+ "dims": [
+  1.6064,
+  2.0,
+  0.328
+ ],
+ "bbox": {
+  "min": [
+   -0.8032,
+   0.0,
+   -0.164
+  ],
+  "max": [
+   0.8032,
+   2.0,
+   0.164
+  ]
+ },
+ "price": 3900000,
+ "styles": [
+  "scandinavian",
+  "industrial",
+  "minimalis"
+ ],
+ "tags": [
+  "partisi",
+  "penyekat",
+  "rak",
+  "pajangan"
+ ],
+ "materials": [
+  "baja_hitam",
+  "kayu_oak",
+  "kain_hijau",
+  "kertas",
+  "kain_krem",
+  "karet_hitam"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "size": [
+    1.6064,
+    2.0,
+    0.328
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 5
+ },
+ "glb": "/assets/game-glb/architecture/partisi_rak_pemisah.glb",
+ "thumb": "/assets/thumbnails/architecture/partisi_rak_pemisah.png",
+ "blend": "/assets/source-blender/architecture/partisi_rak_pemisah.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3912
+  },
+  {
+   "level": 1,
+   "tris": 1664
+  },
+  {
+   "level": 2,
+   "tris": 792
+  }
+ ],
+ "version": 1,
+ "surfaces": [
+  [
+   -0.77,
+   -0.13,
+   0.24,
+   0.13,
+   0.128
+  ],
+  [
+   -0.24,
+   -0.13,
+   0.77,
+   0.13,
+   0.488
+  ],
+  [
+   -0.77,
+   -0.13,
+   -0.3,
+   0.13,
+   0.648
+  ],
+  [
+   -0.24,
+   -0.13,
+   0.77,
+   0.13,
+   0.928
+  ],
+  [
+   -0.77,
+   -0.13,
+   0.24,
+   0.13,
+   1.148
+  ],
+  [
+   0.3,
+   -0.13,
+   0.77,
+   0.13,
+   1.348
+  ],
+  [
+   -0.77,
+   -0.13,
+   0.24,
+   0.13,
+   1.588
+  ],
+  [
+   -0.77,
+   -0.13,
+   0.77,
+   0.13,
+   1.928
+  ]
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "mal_megah",
+ "name": "Mal Megah",
+ "pack": "city",
+ "category": "niaga",
+ "placement": "ground",
+ "dims": [
+  63.6,
+  38.2061,
+  47.6
+ ],
+ "bbox": {
+  "min": [
+   -31.8,
+   -0.0061,
+   -23.8
+  ],
+  "max": [
+   31.8,
+   38.2,
+   23.8
+  ]
+ },
+ "price": 620000000000,
+ "styles": [
+  "minimalis",
+  "tropis"
+ ],
+ "tags": [
+  "tapak:4x3",
+  "mal",
+  "belanja",
+  "mewah"
+ ],
+ "materials": [
+  "beton_halus",
+  "granit_abu",
+  "cat_putih",
+  "rumput",
+  "kain_biru",
+  "kaca_bening",
+  "daun_hijau",
+  "baja_putih",
+  "cat_krem",
+  "kuningan",
+  "cat_arang",
+  "bunga_kuning",
+  "baja_hitam",
+  "layar",
+  "plastik_merah",
+  "plastik_biru",
+  "aluminium",
+  "plastik_hitam",
+  "kulit_pohon",
+  "aspal",
+  "marmer_putih",
+  "air",
+  "daun_muda",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/mal_megah.glb",
+ "thumb": "/assets/thumbnails/city/mal_megah.png",
+ "blend": "/assets/source-blender/city/mal_megah.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3387
+  },
+  {
+   "level": 1,
+   "tris": 1888
+  },
+  {
+   "level": 2,
+   "tris": 892
+  }
+ ],
+ "version": 1
+}

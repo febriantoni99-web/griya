@@ -1,0 +1,79 @@
+{
+ "id": "pabrik_otomotif",
+ "name": "Pabrik Otomotif",
+ "pack": "city",
+ "category": "industri",
+ "placement": "ground",
+ "dims": [
+  47.6,
+  17.62,
+  31.6
+ ],
+ "bbox": {
+  "min": [
+   -23.8,
+   0.0,
+   -15.8
+  ],
+  "max": [
+   23.8,
+   17.62,
+   15.8
+  ]
+ },
+ "price": 310000000000,
+ "styles": [
+  "industrial",
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:3x2",
+  "otomotif",
+  "pabrik",
+  "mobil"
+ ],
+ "materials": [
+  "beton_halus",
+  "beton_ekspos",
+  "cat_abu",
+  "atap_spandek",
+  "kain_biru",
+  "kaca_bening",
+  "cat_putih",
+  "plastik_merah",
+  "cat_arang",
+  "bunga_kuning",
+  "plastik_biru",
+  "aluminium",
+  "plastik_hitam",
+  "stainless",
+  "baja_putih",
+  "aspal",
+  "rumput",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/pabrik_otomotif.glb",
+ "thumb": "/assets/thumbnails/city/pabrik_otomotif.png",
+ "blend": "/assets/source-blender/city/pabrik_otomotif.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2488
+  },
+  {
+   "level": 1,
+   "tris": 1598
+  },
+  {
+   "level": 2,
+   "tris": 916
+  }
+ ],
+ "version": 1
+}

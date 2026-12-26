@@ -1,0 +1,152 @@
+{
+ "id": "tungku_api",
+ "name": "Tungku Api Unggun",
+ "pack": "outdoor",
+ "category": "perapian",
+ "placement": "ground",
+ "dims": [
+  1.0036,
+  0.5943,
+  1.0113
+ ],
+ "bbox": {
+  "min": [
+   -0.4955,
+   -0.004,
+   -0.5039
+  ],
+  "max": [
+   0.5081,
+   0.5903,
+   0.5074
+  ]
+ },
+ "price": 950000,
+ "styles": [
+  "tropis",
+  "industrial"
+ ],
+ "tags": [
+  "taman",
+  "api"
+ ],
+ "materials": [
+  "batu_kali",
+  "batu_alam",
+  "pasir",
+  "kulit_pohon",
+  "kayu_pinus",
+  "lampu_hangat",
+  "karet_hitam",
+  "bunga_kuning"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.25,
+    -0.0
+   ],
+   "size": [
+    0.98,
+    0.5,
+    0.98
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "hangat1",
+   "actions": [
+    "relax",
+    "chat"
+   ],
+   "pos": [
+    0,
+    0,
+    0.92
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.92
+   ]
+  },
+  {
+   "id": "hangat2",
+   "actions": [
+    "relax",
+    "chat"
+   ],
+   "pos": [
+    0.92,
+    0,
+    0
+   ],
+   "facing": 4.7124,
+   "pose": "stand",
+   "approach": [
+    0.92,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "hangat3",
+   "actions": [
+    "relax",
+    "chat"
+   ],
+   "pos": [
+    -0.92,
+    0,
+    0
+   ],
+   "facing": 1.5708,
+   "pose": "stand",
+   "approach": [
+    -0.92,
+    0,
+    0
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "hiburan": 6,
+  "comfort": 4,
+  "beauty": 6
+ },
+ "glb": "/assets/game-glb/outdoor/tungku_api.glb",
+ "thumb": "/assets/thumbnails/outdoor/tungku_api.png",
+ "blend": "/assets/source-blender/outdoor/tungku_api.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2533
+  },
+  {
+   "level": 1,
+   "tris": 1176
+  },
+  {
+   "level": 2,
+   "tris": 891
+  }
+ ],
+ "version": 1,
+ "light": {
+  "type": "point",
+  "color": "#ff9a4a",
+  "lumens": 850,
+  "pos": [
+   0,
+   0.5,
+   0
+  ],
+  "range": 7
+ }
+}

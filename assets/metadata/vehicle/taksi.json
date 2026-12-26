@@ -1,0 +1,66 @@
+{
+ "id": "taksi",
+ "name": "Taksi Kota",
+ "pack": "vehicle",
+ "category": "mobil",
+ "placement": "ground",
+ "dims": [
+  1.99,
+  1.72,
+  4.5465
+ ],
+ "bbox": {
+  "min": [
+   -0.995,
+   0.0,
+   -2.312
+  ],
+  "max": [
+   0.995,
+   1.72,
+   2.2345
+  ]
+ },
+ "price": 245000000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "jalan",
+  "umum"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "plastik_biru",
+  "bunga_kuning",
+  "karet_hitam",
+  "aluminium",
+  "krom",
+  "lampu_putih",
+  "plastik_merah",
+  "lampu_hangat",
+  "plastik_putih",
+  "cermin"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/taksi.glb",
+ "thumb": "/assets/thumbnails/vehicle/taksi.png",
+ "blend": "/assets/source-blender/vehicle/taksi.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2978
+  },
+  {
+   "level": 1,
+   "tris": 1228
+  },
+  {
+   "level": 2,
+   "tris": 262
+  }
+ ],
+ "version": 1
+}

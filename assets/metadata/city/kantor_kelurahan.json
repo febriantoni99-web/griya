@@ -1,0 +1,76 @@
+{
+ "id": "kantor_kelurahan",
+ "name": "Kantor Kelurahan",
+ "pack": "city",
+ "category": "pemerintahan",
+ "placement": "ground",
+ "dims": [
+  15.5048,
+  9.6067,
+  15.5
+ ],
+ "bbox": {
+  "min": [
+   -7.75,
+   0.0,
+   -7.75
+  ],
+  "max": [
+   7.7548,
+   9.6067,
+   7.75
+  ]
+ },
+ "price": 850000000,
+ "styles": [
+  "tropis",
+  "klasik"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "era:kampung",
+  "era:kota_kecil"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "rumput",
+  "cat_krem",
+  "genteng_tanah",
+  "kayu_putih",
+  "cat_putih",
+  "cat_terakota",
+  "baja_hitam",
+  "kaca_bening",
+  "ubin_tegel_kunci",
+  "aluminium",
+  "kain_putih",
+  "plastik_merah",
+  "aspal",
+  "daun_tua",
+  "kulit_pohon",
+  "daun_hijau"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/kantor_kelurahan.glb",
+ "thumb": "/assets/thumbnails/city/kantor_kelurahan.png",
+ "blend": "/assets/source-blender/city/kantor_kelurahan.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1211
+  },
+  {
+   "level": 1,
+   "tris": 591
+  },
+  {
+   "level": 2,
+   "tris": 459
+  }
+ ],
+ "version": 1
+}

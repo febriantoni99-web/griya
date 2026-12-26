@@ -1,0 +1,97 @@
+{
+ "id": "ketapang_kencana",
+ "name": "Ketapang Kencana",
+ "pack": "outdoor",
+ "category": "pohon",
+ "placement": "ground",
+ "dims": [
+  3.0969,
+  4.7051,
+  3.2161
+ ],
+ "bbox": {
+  "min": [
+   -1.4814,
+   -0.0043,
+   -1.6565
+  ],
+  "max": [
+   1.6155,
+   4.7008,
+   1.5596
+  ]
+ },
+ "price": 950000,
+ "styles": [
+  "minimalis",
+  "tropis"
+ ],
+ "tags": [
+  "tanaman",
+  "peneduh"
+ ],
+ "materials": [
+  "kulit_pohon",
+  "daun_tua",
+  "daun_hijau",
+  "daun_muda"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.75,
+    -0.0
+   ],
+   "size": [
+    0.24,
+    1.5,
+    0.24
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "rawat",
+   "actions": [
+    "garden"
+   ],
+   "pos": [
+    0,
+    0,
+    0.7
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.7
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "beauty": 8,
+  "comfort": 2
+ },
+ "glb": "/assets/game-glb/outdoor/ketapang_kencana.glb",
+ "thumb": "/assets/thumbnails/outdoor/ketapang_kencana.png",
+ "blend": "/assets/source-blender/outdoor/ketapang_kencana.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 8328
+  },
+  {
+   "level": 1,
+   "tris": 3748
+  },
+  {
+   "level": 2,
+   "tris": 1415
+  }
+ ],
+ "version": 1
+}

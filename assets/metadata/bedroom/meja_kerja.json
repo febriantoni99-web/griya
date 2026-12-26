@@ -1,0 +1,220 @@
+{
+ "id": "meja_kerja",
+ "name": "Meja Kerja Oak",
+ "pack": "bedroom",
+ "category": "meja_kerja",
+ "placement": "floor",
+ "dims": [
+  1.25,
+  0.916,
+  0.6086
+ ],
+ "bbox": {
+  "min": [
+   -0.625,
+   0.0,
+   -0.3
+  ],
+  "max": [
+   0.625,
+   0.916,
+   0.3086
+  ]
+ },
+ "price": 1850000,
+ "styles": [
+  "scandinavian",
+  "minimalis",
+  "industrial"
+ ],
+ "tags": [
+  "kerja",
+  "belajar"
+ ],
+ "materials": [
+  "kayu_oak",
+  "baja_hitam",
+  "karet_hitam",
+  "plastik_merah",
+  "kertas",
+  "plastik_biru",
+  "kulit_coklat",
+  "plastik_hijau",
+  "kulit_hitam",
+  "teraso",
+  "plastik_hitam",
+  "bunga_kuning",
+  "kayu_pinus"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.792,
+    0
+   ],
+   "size": [
+    1.25,
+    0.2,
+    0.6
+   ]
+  },
+  {
+   "center": [
+    0.42,
+    0.361,
+    0
+   ],
+   "size": [
+    0.37,
+    0.722,
+    0.55
+   ]
+  },
+  {
+   "center": [
+    -0.575,
+    0.361,
+    0
+   ],
+   "size": [
+    0.05,
+    0.722,
+    0.54
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "kursi",
+   "type": "chair",
+   "pos": [
+    -0.165,
+    0,
+    0.52
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "kerja",
+   "actions": [
+    "work",
+    "read"
+   ],
+   "pos": [
+    -0.165,
+    0.47,
+    0.52
+   ],
+   "facing": 3.1416,
+   "pose": "sit",
+   "approach": [
+    -0.165,
+    0,
+    1.12
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_laci_1",
+   "type": "slide",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "range": [
+    0,
+    0.32
+   ]
+  },
+  {
+   "node": "MOVE_laci_2",
+   "type": "slide",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "range": [
+    0,
+    0.32
+   ]
+  },
+  {
+   "node": "MOVE_laci_3",
+   "type": "slide",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "range": [
+    0,
+    0.32
+   ]
+  }
+ ],
+ "effects": {
+  "comfort": 3,
+  "beauty": 4
+ },
+ "clearance": {
+  "front": 0.9
+ },
+ "glb": "/assets/game-glb/bedroom/meja_kerja.glb",
+ "thumb": "/assets/thumbnails/bedroom/meja_kerja.png",
+ "blend": "/assets/source-blender/bedroom/meja_kerja.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 5730
+  },
+  {
+   "level": 1,
+   "tris": 1494
+  },
+  {
+   "level": 2,
+   "tris": 576
+  }
+ ],
+ "version": 1,
+ "surfaces": [
+  [
+   -0.625,
+   -0.11,
+   0.625,
+   0.3,
+   0.75
+  ],
+  [
+   -0.615,
+   -0.295,
+   0.615,
+   -0.115,
+   0.916
+  ]
+ ]
+}

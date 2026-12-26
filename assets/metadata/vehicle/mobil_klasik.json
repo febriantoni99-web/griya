@@ -1,0 +1,63 @@
+{
+ "id": "mobil_klasik",
+ "name": "Mobil Klasik",
+ "pack": "vehicle",
+ "category": "mobil",
+ "placement": "ground",
+ "dims": [
+  1.73,
+  1.545,
+  4.3702
+ ],
+ "bbox": {
+  "min": [
+   -0.865,
+   0.0,
+   -2.2551
+  ],
+  "max": [
+   0.865,
+   1.545,
+   2.1151
+  ]
+ },
+ "price": 325000000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "jalan",
+  "antik"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "cat_putih",
+  "cat_krem",
+  "karet_hitam",
+  "krom",
+  "lampu_putih",
+  "plastik_merah",
+  "plastik_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/mobil_klasik.glb",
+ "thumb": "/assets/thumbnails/vehicle/mobil_klasik.png",
+ "blend": "/assets/source-blender/vehicle/mobil_klasik.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3558
+  },
+  {
+   "level": 1,
+   "tris": 1736
+  },
+  {
+   "level": 2,
+   "tris": 342
+  }
+ ],
+ "version": 1
+}

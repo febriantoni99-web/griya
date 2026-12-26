@@ -1,0 +1,81 @@
+{
+ "id": "cobek_ulekan",
+ "name": "Cobek dan Ulekan Batu",
+ "pack": "kitchen",
+ "category": "alat_masak",
+ "placement": "surface",
+ "dims": [
+  0.272,
+  0.1278,
+  0.272
+ ],
+ "bbox": {
+  "min": [
+   -0.136,
+   0.0,
+   -0.136
+  ],
+  "max": [
+   0.136,
+   0.1278,
+   0.136
+  ]
+ },
+ "price": 95000,
+ "styles": [
+  "kampung",
+  "tropis"
+ ],
+ "tags": [
+  "dapur",
+  "memasak",
+  "tradisional"
+ ],
+ "materials": [
+  "batu_candi",
+  "batu_alam",
+  "plastik_merah",
+  "daun_tua",
+  "daun_hijau",
+  "bunga_merah",
+  "keramik_putih"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.0639,
+    -0.0
+   ],
+   "size": [
+    0.272,
+    0.1278,
+    0.272
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 2
+ },
+ "glb": "/assets/game-glb/kitchen/cobek_ulekan.glb",
+ "thumb": "/assets/thumbnails/kitchen/cobek_ulekan.png",
+ "blend": "/assets/source-blender/kitchen/cobek_ulekan.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1480
+  },
+  {
+   "level": 1,
+   "tris": 652
+  },
+  {
+   "level": 2,
+   "tris": 238
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,152 @@
+{
+ "id": "kloset_gantung",
+ "name": "Kloset Gantung Tangki Tanam",
+ "pack": "bathroom",
+ "category": "kloset",
+ "placement": "wall",
+ "dims": [
+  0.3652,
+  0.964,
+  0.5322
+ ],
+ "bbox": {
+  "min": [
+   -0.1826,
+   0.0,
+   -0.0
+  ],
+  "max": [
+   0.1826,
+   0.964,
+   0.5322
+  ]
+ },
+ "price": 4650000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "toilet",
+  "sanitasi",
+  "pasang:0.16"
+ ],
+ "materials": [
+  "keramik_putih",
+  "air",
+  "plastik_putih",
+  "krom",
+  "stainless"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.14,
+    0.265
+   ],
+   "size": [
+    0.37,
+    0.28,
+    0.53
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "buang",
+   "type": "drain",
+   "pos": [
+    0,
+    0.08,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  },
+  {
+   "id": "air",
+   "type": "water",
+   "pos": [
+    0,
+    0.88,
+    0
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "pakai",
+   "actions": [
+    "toilet"
+   ],
+   "pos": [
+    0,
+    0.27,
+    0.27
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    0,
+    0,
+    0.9
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_tutup",
+   "type": "hinge",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.6581
+   ]
+  }
+ ],
+ "utilities": {
+  "water": true,
+  "drain": true
+ },
+ "effects": {
+  "kebersihan": 7,
+  "kenyamanan": 5,
+  "comfort": 6,
+  "beauty": 5
+ },
+ "clearance": {
+  "front": 0.55,
+  "left": 0.15,
+  "right": 0.15
+ },
+ "glb": "/assets/game-glb/bathroom/kloset_gantung.glb",
+ "thumb": "/assets/thumbnails/bathroom/kloset_gantung.png",
+ "blend": "/assets/source-blender/bathroom/kloset_gantung.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2600
+  },
+  {
+   "level": 1,
+   "tris": 956
+  },
+  {
+   "level": 2,
+   "tris": 333
+  }
+ ],
+ "version": 1
+}

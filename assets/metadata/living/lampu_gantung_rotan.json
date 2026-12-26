@@ -1,0 +1,84 @@
+{
+ "id": "lampu_gantung_rotan",
+ "name": "Lampu Gantung Anyaman Rotan",
+ "pack": "living",
+ "category": "lampu",
+ "placement": "ceiling",
+ "dims": [
+  0.4904,
+  0.8354,
+  0.4904
+ ],
+ "bbox": {
+  "min": [
+   -0.2452,
+   -0.8354,
+   -0.2452
+  ],
+  "max": [
+   0.2452,
+   0.0,
+   0.2452
+  ]
+ },
+ "price": 425000,
+ "styles": [
+  "tropis",
+  "kampung",
+  "scandinavian"
+ ],
+ "tags": [
+  "lampu",
+  "penerangan",
+  "rotan",
+  "anyaman"
+ ],
+ "materials": [
+  "kayu_jati",
+  "kain_krem",
+  "kuningan",
+  "rotan",
+  "bambu",
+  "lampu_hangat"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "utilities": {
+  "watts": 9
+ },
+ "effects": {
+  "comfort": 2,
+  "beauty": 7
+ },
+ "glb": "/assets/game-glb/living/lampu_gantung_rotan.glb",
+ "thumb": "/assets/thumbnails/living/lampu_gantung_rotan.png",
+ "blend": "/assets/source-blender/living/lampu_gantung_rotan.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 8708
+  },
+  {
+   "level": 1,
+   "tris": 3880
+  },
+  {
+   "level": 2,
+   "tris": 2042
+  }
+ ],
+ "version": 1,
+ "light": {
+  "type": "point",
+  "color": "#ffd59a",
+  "lumens": 806,
+  "pos": [
+   0,
+   -0.67,
+   0
+  ],
+  "range": 6
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "id": "pohon_tabebuia",
+ "name": "Pohon Tabebuia",
+ "pack": "city",
+ "category": "perlengkapan",
+ "placement": "ground",
+ "dims": [
+  5.3154,
+  6.6127,
+  5.4058
+ ],
+ "bbox": {
+  "min": [
+   -2.6544,
+   -0.03,
+   -2.785
+  ],
+  "max": [
+   2.661,
+   6.5827,
+   2.6208
+  ]
+ },
+ "price": 3600000,
+ "styles": [
+  "tropis"
+ ],
+ "tags": [
+  "kota",
+  "tanaman",
+  "bunga"
+ ],
+ "materials": [
+  "kulit_pohon",
+  "bunga_kuning",
+  "bunga_putih",
+  "daun_muda"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/pohon_tabebuia.glb",
+ "thumb": "/assets/thumbnails/city/pohon_tabebuia.png",
+ "blend": "/assets/source-blender/city/pohon_tabebuia.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1398
+  },
+  {
+   "level": 1,
+   "tris": 700
+  },
+  {
+   "level": 2,
+   "tris": 449
+  }
+ ],
+ "version": 1
+}

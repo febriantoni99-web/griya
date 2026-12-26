@@ -1,0 +1,74 @@
+{
+ "id": "gedung_parkir",
+ "name": "Gedung Parkir",
+ "pack": "city",
+ "category": "transportasi",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  19.9108,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   -0.1608,
+   -7.8
+  ],
+  "max": [
+   15.8,
+   19.75,
+   7.8
+  ]
+ },
+ "price": 21000000000,
+ "styles": [
+  "minimalis",
+  "industrial"
+ ],
+ "tags": [
+  "tapak:2x1",
+  "parkir",
+  "kendaraan"
+ ],
+ "materials": [
+  "beton_halus",
+  "beton_ekspos",
+  "cat_hijau_sage",
+  "cat_putih",
+  "plastik_hijau",
+  "daun_muda",
+  "plastik_hitam",
+  "cat_arang",
+  "plastik_merah",
+  "plastik_biru",
+  "kain_biru",
+  "kaca_bening",
+  "bunga_kuning",
+  "aspal",
+  "daun_hijau",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/gedung_parkir.glb",
+ "thumb": "/assets/thumbnails/city/gedung_parkir.png",
+ "blend": "/assets/source-blender/city/gedung_parkir.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1486
+  },
+  {
+   "level": 1,
+   "tris": 1134
+  },
+  {
+   "level": 2,
+   "tris": 613
+  }
+ ],
+ "version": 1
+}

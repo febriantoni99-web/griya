@@ -1,0 +1,76 @@
+{
+ "id": "kolom_bulat_halus",
+ "name": "Kolom Bulat Halus",
+ "pack": "architecture",
+ "category": "kolom",
+ "placement": "floor",
+ "dims": [
+  0.356,
+  3.0,
+  0.356
+ ],
+ "bbox": {
+  "min": [
+   -0.178,
+   0.0,
+   -0.178
+  ],
+  "max": [
+   0.178,
+   3.0,
+   0.178
+  ]
+ },
+ "price": 1350000,
+ "styles": [
+  "minimalis",
+  "scandinavian"
+ ],
+ "tags": [
+  "kolom",
+  "bulat",
+  "beton"
+ ],
+ "materials": [
+  "baja_hitam",
+  "cat_putih"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    1.5,
+    -0.0
+   ],
+   "size": [
+    0.29,
+    3.0,
+    0.29
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 3
+ },
+ "glb": "/assets/game-glb/architecture/kolom_bulat_halus.glb",
+ "thumb": "/assets/thumbnails/architecture/kolom_bulat_halus.png",
+ "blend": "/assets/source-blender/architecture/kolom_bulat_halus.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2016
+  },
+  {
+   "level": 1,
+   "tris": 905
+  },
+  {
+   "level": 2,
+   "tris": 318
+  }
+ ],
+ "version": 1
+}

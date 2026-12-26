@@ -1,0 +1,99 @@
+{
+ "id": "rumpun_bambu",
+ "name": "Rumpun Bambu Kuning",
+ "pack": "outdoor",
+ "category": "pohon",
+ "placement": "ground",
+ "dims": [
+  2.5394,
+  4.2956,
+  3.1446
+ ],
+ "bbox": {
+  "min": [
+   -1.3285,
+   0.0,
+   -1.6685
+  ],
+  "max": [
+   1.2109,
+   4.2956,
+   1.4761
+  ]
+ },
+ "price": 425000,
+ "styles": [
+  "tropis",
+  "kampung"
+ ],
+ "tags": [
+  "tanaman",
+  "peneduh",
+  "bambu"
+ ],
+ "materials": [
+  "bambu",
+  "daun_muda",
+  "daun_hijau",
+  "daun_tua",
+  "bunga_kuning",
+  "kulit_pohon"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    1.0,
+    -0.0
+   ],
+   "size": [
+    0.72,
+    2.0,
+    0.72
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "rawat",
+   "actions": [
+    "garden"
+   ],
+   "pos": [
+    0,
+    0,
+    0.85
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.85
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "beauty": 6
+ },
+ "glb": "/assets/game-glb/outdoor/rumpun_bambu.glb",
+ "thumb": "/assets/thumbnails/outdoor/rumpun_bambu.png",
+ "blend": "/assets/source-blender/outdoor/rumpun_bambu.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 8499
+  },
+  {
+   "level": 1,
+   "tris": 3825
+  },
+  {
+   "level": 2,
+   "tris": 1445
+  }
+ ],
+ "version": 1
+}

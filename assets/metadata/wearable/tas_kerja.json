@@ -1,0 +1,48 @@
+{
+ "id": "tas_kerja",
+ "name": "Tas Kerja",
+ "pack": "wearable",
+ "category": "tangan",
+ "placement": "ground",
+ "dims": [
+  0.108,
+  0.3403,
+  0.404
+ ],
+ "bbox": {
+  "min": [
+   -0.054,
+   -0.33,
+   -0.202
+  ],
+  "max": [
+   0.054,
+   0.0103,
+   0.202
+  ]
+ },
+ "price": 450000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "kulit_hitam",
+  "kulit_coklat",
+  "kuningan"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/tas_kerja.glb",
+ "thumb": "/assets/thumbnails/wearable/tas_kerja.png",
+ "blend": "/assets/source-blender/wearable/tas_kerja.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 400
+  }
+ ],
+ "version": 1
+}

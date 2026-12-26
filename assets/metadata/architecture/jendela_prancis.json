@@ -1,0 +1,113 @@
+{
+ "id": "jendela_prancis",
+ "name": "Jendela Prancis Berbalkon",
+ "pack": "architecture",
+ "category": "jendela",
+ "placement": "opening",
+ "dims": [
+  1.2,
+  2.2,
+  0.356
+ ],
+ "bbox": {
+  "min": [
+   -0.6,
+   0.0,
+   -0.149
+  ],
+  "max": [
+   0.6,
+   2.2,
+   0.207
+  ]
+ },
+ "price": 5600000,
+ "styles": [
+  "klasik",
+  "scandinavian"
+ ],
+ "tags": [
+  "jendela",
+  "prancis",
+  "menjorok",
+  "balkon"
+ ],
+ "materials": [
+  "kayu_putih",
+  "marmer_putih",
+  "kuningan",
+  "baja_hitam",
+  "kaca_bening"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    1.1,
+    0.029
+   ],
+   "size": [
+    1.2,
+    2.2,
+    0.356
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [
+  {
+   "node": "MOVE_daun_kiri",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.6581
+   ]
+  },
+  {
+   "node": "MOVE_daun_kanan",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    -1.6581
+   ]
+  }
+ ],
+ "effects": {
+  "beauty": 8
+ },
+ "glb": "/assets/game-glb/architecture/jendela_prancis.glb",
+ "thumb": "/assets/thumbnails/architecture/jendela_prancis.png",
+ "blend": "/assets/source-blender/architecture/jendela_prancis.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 5814
+  },
+  {
+   "level": 1,
+   "tris": 1659
+  },
+  {
+   "level": 2,
+   "tris": 830
+  }
+ ],
+ "version": 1,
+ "opening": {
+  "width": 1.2,
+  "height": 2.2,
+  "sill": 0.1,
+  "depth": 0.15
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "id": "bus_gandeng",
+ "name": "Bus Gandeng",
+ "pack": "vehicle",
+ "category": "umum",
+ "placement": "ground",
+ "dims": [
+  3.149,
+  3.33,
+  18.164
+ ],
+ "bbox": {
+  "min": [
+   -1.5745,
+   0.0,
+   -9.082
+  ],
+  "max": [
+   1.5745,
+   3.33,
+   9.082
+  ]
+ },
+ "price": 3200000000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "jalan",
+  "umum",
+  "koridor"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "plastik_merah",
+  "plastik_putih",
+  "karet_hitam",
+  "aluminium",
+  "kain_abu",
+  "lampu_putih",
+  "lampu_hangat",
+  "bunga_kuning",
+  "cermin"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/bus_gandeng.glb",
+ "thumb": "/assets/thumbnails/vehicle/bus_gandeng.png",
+ "blend": "/assets/source-blender/vehicle/bus_gandeng.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4266
+  },
+  {
+   "level": 1,
+   "tris": 2228
+  },
+  {
+   "level": 2,
+   "tris": 318
+  }
+ ],
+ "version": 1
+}

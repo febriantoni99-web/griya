@@ -1,0 +1,71 @@
+{
+ "id": "gereja",
+ "name": "Gereja",
+ "pack": "city",
+ "category": "ibadah",
+ "placement": "ground",
+ "dims": [
+  31.5,
+  26.4,
+  15.5
+ ],
+ "bbox": {
+  "min": [
+   -15.75,
+   0.0,
+   -7.75
+  ],
+  "max": [
+   15.75,
+   26.4,
+   7.75
+  ]
+ },
+ "price": 4800000000,
+ "styles": [
+  "klasik"
+ ],
+ "tags": [
+  "tapak:2x1",
+  "era:kota_kecil",
+  "era:kota"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "rumput",
+  "cat_putih",
+  "batu_alam",
+  "atap_sirap",
+  "kayu_putih",
+  "plastik_biru",
+  "kaca_bening",
+  "kayu_mahoni",
+  "plastik_hitam",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/gereja.glb",
+ "thumb": "/assets/thumbnails/city/gereja.png",
+ "blend": "/assets/source-blender/city/gereja.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2174
+  },
+  {
+   "level": 1,
+   "tris": 964
+  },
+  {
+   "level": 2,
+   "tris": 583
+  }
+ ],
+ "version": 1
+}

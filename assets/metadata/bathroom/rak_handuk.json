@@ -1,0 +1,90 @@
+{
+ "id": "rak_handuk",
+ "name": "Rak Handuk Krom Dua Susun",
+ "pack": "bathroom",
+ "category": "rak",
+ "placement": "wall",
+ "dims": [
+  0.668,
+  0.6322,
+  0.2523
+ ],
+ "bbox": {
+  "min": [
+   -0.334,
+   0.0183,
+   -0.0
+  ],
+  "max": [
+   0.334,
+   0.6505,
+   0.2523
+  ]
+ },
+ "price": 420000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "handuk",
+  "simpan",
+  "pasang:1.2"
+ ],
+ "materials": [
+  "stainless",
+  "kain_putih",
+  "kain_hijau",
+  "kain_krem"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.325,
+    0.125
+   ],
+   "size": [
+    0.65,
+    0.63,
+    0.25
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "comfort": 2,
+  "beauty": 3
+ },
+ "clearance": {
+  "front": 0.3
+ },
+ "glb": "/assets/game-glb/bathroom/rak_handuk.glb",
+ "thumb": "/assets/thumbnails/bathroom/rak_handuk.png",
+ "blend": "/assets/source-blender/bathroom/rak_handuk.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3840
+  },
+  {
+   "level": 1,
+   "tris": 1745
+  },
+  {
+   "level": 2,
+   "tris": 806
+  }
+ ],
+ "version": 1,
+ "surfaces": [
+  [
+   -0.31,
+   0.01,
+   0.31,
+   0.24,
+   0.526
+  ]
+ ]
+}

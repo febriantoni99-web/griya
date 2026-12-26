@@ -1,0 +1,109 @@
+{
+ "id": "tudung_saji",
+ "name": "Tudung Saji Rotan dan Lauk",
+ "pack": "kitchen",
+ "category": "perlengkapan_makan",
+ "placement": "surface",
+ "dims": [
+  0.4452,
+  0.2097,
+  0.4452
+ ],
+ "bbox": {
+  "min": [
+   -0.2226,
+   -0.0017,
+   -0.2226
+  ],
+  "max": [
+   0.2226,
+   0.208,
+   0.2226
+  ]
+ },
+ "price": 185000,
+ "styles": [
+  "kampung",
+  "tropis"
+ ],
+ "tags": [
+  "makan",
+  "makanan",
+  "tradisional"
+ ],
+ "materials": [
+  "keramik_putih",
+  "kayu_oak",
+  "daun_muda",
+  "daun_hijau",
+  "bunga_merah",
+  "rotan",
+  "bambu",
+  "kain_terakota",
+  "kayu_jati"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.1,
+    -0.0
+   ],
+   "size": [
+    0.43,
+    0.2,
+    0.43
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "ambil",
+   "actions": [
+    "get_food"
+   ],
+   "pos": [
+    0,
+    0,
+    0.66
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.66
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_tudung",
+   "type": "slide",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0,
+    0.28
+   ]
+  }
+ ],
+ "effects": {
+  "lapar": 4,
+  "beauty": 4
+ },
+ "glb": "/assets/game-glb/kitchen/tudung_saji.glb",
+ "thumb": "/assets/thumbnails/kitchen/tudung_saji.png",
+ "blend": "/assets/source-blender/kitchen/tudung_saji.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2906
+  }
+ ],
+ "version": 1
+}

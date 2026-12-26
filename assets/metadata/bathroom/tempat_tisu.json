@@ -1,0 +1,70 @@
+{
+ "id": "tempat_tisu",
+ "name": "Tempat Tisu Gulung Berambalan",
+ "pack": "bathroom",
+ "category": "aksesori",
+ "placement": "wall",
+ "dims": [
+  0.2,
+  0.166,
+  0.121
+ ],
+ "bbox": {
+  "min": [
+   -0.1,
+   0.0,
+   -0.0
+  ],
+  "max": [
+   0.1,
+   0.166,
+   0.121
+  ]
+ },
+ "price": 125000,
+ "styles": [
+  "minimalis",
+  "industrial"
+ ],
+ "tags": [
+  "tisu",
+  "pasang:0.7"
+ ],
+ "materials": [
+  "baja_hitam",
+  "kayu_jati",
+  "kertas",
+  "kain_krem"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.08,
+    0.06
+   ],
+   "size": [
+    0.2,
+    0.16,
+    0.12
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "kebersihan": 2,
+  "beauty": 1
+ },
+ "glb": "/assets/game-glb/bathroom/tempat_tisu.glb",
+ "thumb": "/assets/thumbnails/bathroom/tempat_tisu.png",
+ "blend": "/assets/source-blender/bathroom/tempat_tisu.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 846
+  }
+ ],
+ "version": 1
+}

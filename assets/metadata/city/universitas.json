@@ -1,0 +1,79 @@
+{
+ "id": "universitas",
+ "name": "Universitas",
+ "pack": "city",
+ "category": "layanan",
+ "placement": "ground",
+ "dims": [
+  63.5,
+  48.4,
+  47.5
+ ],
+ "bbox": {
+  "min": [
+   -31.75,
+   0.0,
+   -23.75
+  ],
+  "max": [
+   31.75,
+   48.4,
+   23.75
+  ]
+ },
+ "price": 260000000000,
+ "styles": [
+  "tropis",
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:4x3",
+  "pendidikan",
+  "era:kota",
+  "era:metropolitan"
+ ],
+ "materials": [
+  "beton_halus",
+  "rumput",
+  "paving",
+  "batu_alam",
+  "air",
+  "cat_putih",
+  "baja_hitam",
+  "kaca_bening",
+  "kayu_jati",
+  "genteng_tanah",
+  "kayu_putih",
+  "kuningan",
+  "cat_krem",
+  "cat_terakota",
+  "atap_spandek",
+  "bata_merah",
+  "batu_candi",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/universitas.glb",
+ "thumb": "/assets/thumbnails/city/universitas.png",
+ "blend": "/assets/source-blender/city/universitas.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3010
+  },
+  {
+   "level": 1,
+   "tris": 1356
+  },
+  {
+   "level": 2,
+   "tris": 866
+  }
+ ],
+ "version": 1
+}

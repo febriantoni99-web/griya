@@ -1,0 +1,77 @@
+{
+ "id": "dealer_mobil",
+ "name": "Dealer Mobil",
+ "pack": "city",
+ "category": "niaga",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  11.12,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   0.0,
+   -7.8
+  ],
+  "max": [
+   15.8,
+   11.12,
+   7.8
+  ]
+ },
+ "price": 18000000000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:2x1",
+  "mobil",
+  "ruang pamer"
+ ],
+ "materials": [
+  "beton_halus",
+  "ubin_putih_60",
+  "granit_abu",
+  "cat_putih",
+  "baja_putih",
+  "plastik_merah",
+  "plastik_hitam",
+  "cat_kuning",
+  "plastik_biru",
+  "kain_biru",
+  "kaca_bening",
+  "aluminium",
+  "kayu_oak",
+  "cat_arang",
+  "cat_terakota",
+  "cat_biru_langit",
+  "aspal",
+  "daun_hijau",
+  "daun_muda",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/dealer_mobil.glb",
+ "thumb": "/assets/thumbnails/city/dealer_mobil.png",
+ "blend": "/assets/source-blender/city/dealer_mobil.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2147
+  },
+  {
+   "level": 1,
+   "tris": 1053
+  },
+  {
+   "level": 2,
+   "tris": 683
+  }
+ ],
+ "version": 1
+}

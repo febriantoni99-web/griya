@@ -1,0 +1,73 @@
+{
+ "id": "ventilasi_slot_beton",
+ "name": "Ventilasi Slot Beton Tiga Baris",
+ "pack": "architecture",
+ "category": "ventilasi",
+ "placement": "opening",
+ "dims": [
+  0.6,
+  0.3,
+  0.17
+ ],
+ "bbox": {
+  "min": [
+   -0.3,
+   0.0,
+   -0.085
+  ],
+  "max": [
+   0.3,
+   0.3,
+   0.085
+  ]
+ },
+ "price": 260000,
+ "styles": [
+  "minimalis",
+  "industrial",
+  "kampung"
+ ],
+ "tags": [
+  "ventilasi",
+  "beton"
+ ],
+ "materials": [
+  "beton_halus"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.15,
+    -0.0
+   ],
+   "size": [
+    0.6,
+    0.3,
+    0.17
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "comfort": 2
+ },
+ "glb": "/assets/game-glb/architecture/ventilasi_slot_beton.glb",
+ "thumb": "/assets/thumbnails/architecture/ventilasi_slot_beton.png",
+ "blend": "/assets/source-blender/architecture/ventilasi_slot_beton.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 372
+  }
+ ],
+ "version": 1,
+ "opening": {
+  "width": 0.6,
+  "height": 0.3,
+  "sill": 2.1,
+  "depth": 0.15
+ }
+}

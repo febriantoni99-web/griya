@@ -1,0 +1,106 @@
+{
+ "id": "bean_bag",
+ "name": "Bean Bag Kulit",
+ "pack": "living",
+ "category": "puf",
+ "placement": "floor",
+ "dims": [
+  0.9773,
+  0.7948,
+  0.9996
+ ],
+ "bbox": {
+  "min": [
+   -0.4751,
+   -0.0042,
+   -0.502
+  ],
+  "max": [
+   0.5022,
+   0.7906,
+   0.4976
+  ]
+ },
+ "price": 650000,
+ "styles": [
+  "industrial",
+  "minimalis"
+ ],
+ "tags": [
+  "duduk",
+  "puf",
+  "santai"
+ ],
+ "materials": [
+  "kulit_coklat",
+  "kulit_hitam"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.2,
+    0
+   ],
+   "size": [
+    0.86,
+    0.4,
+    0.84
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "duduk_1",
+   "actions": [
+    "sit",
+    "play",
+    "watch_tv",
+    "relax",
+    "read",
+    "nap"
+   ],
+   "pos": [
+    0,
+    0.4,
+    0.08
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    0,
+    0,
+    0.8
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "kenyamanan": 14,
+  "hiburan": 3,
+  "comfort": 6,
+  "beauty": 2
+ },
+ "clearance": {
+  "front": 0.5
+ },
+ "glb": "/assets/game-glb/living/bean_bag.glb",
+ "thumb": "/assets/thumbnails/living/bean_bag.png",
+ "blend": "/assets/source-blender/living/bean_bag.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4362
+  },
+  {
+   "level": 1,
+   "tris": 1960
+  },
+  {
+   "level": 2,
+   "tris": 720
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,80 @@
+{
+ "id": "observatorium",
+ "name": "Observatorium",
+ "pack": "city",
+ "category": "landmark",
+ "placement": "ground",
+ "dims": [
+  31.5,
+  18.1582,
+  31.5
+ ],
+ "bbox": {
+  "min": [
+   -15.75,
+   0.0,
+   -15.75
+  ],
+  "max": [
+   15.75,
+   18.1582,
+   15.75
+  ]
+ },
+ "price": 58000000000,
+ "styles": [
+  "minimalis",
+  "klasik"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "ilmu",
+  "era:kota",
+  "era:metropolitan"
+ ],
+ "materials": [
+  "beton_halus",
+  "rumput",
+  "batu_kali",
+  "cat_putih",
+  "kuningan",
+  "batu_alam",
+  "kaca_bening",
+  "cat_krem",
+  "baja_hitam",
+  "aluminium",
+  "cat_arang",
+  "baja_putih",
+  "plastik_biru",
+  "kayu_putih",
+  "kayu_mahoni",
+  "kayu_walnut",
+  "cat_terakota",
+  "cat_kuning",
+  "kulit_pohon",
+  "daun_tua",
+  "daun_hijau"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/observatorium.glb",
+ "thumb": "/assets/thumbnails/city/observatorium.png",
+ "blend": "/assets/source-blender/city/observatorium.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2819
+  },
+  {
+   "level": 1,
+   "tris": 1255
+  },
+  {
+   "level": 2,
+   "tris": 583
+  }
+ ],
+ "version": 1
+}

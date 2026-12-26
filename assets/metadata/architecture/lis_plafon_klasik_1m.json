@@ -1,0 +1,55 @@
+{
+ "id": "lis_plafon_klasik_1m",
+ "name": "Lis Plafon Klasik Dentil 1 m",
+ "pack": "architecture",
+ "category": "lis",
+ "placement": "wall",
+ "dims": [
+  1.0,
+  0.14,
+  0.1
+ ],
+ "bbox": {
+  "min": [
+   -0.5,
+   0.0,
+   -0.0
+  ],
+  "max": [
+   0.5,
+   0.14,
+   0.1
+  ]
+ },
+ "price": 145000,
+ "styles": [
+  "klasik"
+ ],
+ "tags": [
+  "lis",
+  "modul",
+  "plafon",
+  "gypsum",
+  "pasang:2.86"
+ ],
+ "materials": [
+  "cat_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 1
+ },
+ "glb": "/assets/game-glb/architecture/lis_plafon_klasik_1m.glb",
+ "thumb": "/assets/thumbnails/architecture/lis_plafon_klasik_1m.png",
+ "blend": "/assets/source-blender/architecture/lis_plafon_klasik_1m.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 576
+  }
+ ],
+ "version": 1
+}

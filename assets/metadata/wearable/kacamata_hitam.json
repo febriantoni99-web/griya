@@ -1,0 +1,48 @@
+{
+ "id": "kacamata_hitam",
+ "name": "Kacamata Hitam",
+ "pack": "wearable",
+ "category": "wajah",
+ "placement": "ground",
+ "dims": [
+  0.17,
+  0.0506,
+  0.1331
+ ],
+ "bbox": {
+  "min": [
+   -0.085,
+   -0.0278,
+   -0.0953
+  ],
+  "max": [
+   0.085,
+   0.0228,
+   0.0378
+  ]
+ },
+ "price": 195000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "kuningan",
+  "plastik_hitam",
+  "plastik_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/kacamata_hitam.glb",
+ "thumb": "/assets/thumbnails/wearable/kacamata_hitam.png",
+ "blend": "/assets/source-blender/wearable/kacamata_hitam.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 516
+  }
+ ],
+ "version": 1
+}

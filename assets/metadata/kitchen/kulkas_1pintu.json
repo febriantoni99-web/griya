@@ -1,0 +1,145 @@
+{
+ "id": "kulkas_1pintu",
+ "name": "Kulkas 1 Pintu Retro",
+ "pack": "kitchen",
+ "category": "kulkas",
+ "placement": "floor",
+ "dims": [
+  0.54,
+  1.16,
+  0.5886
+ ],
+ "bbox": {
+  "min": [
+   -0.27,
+   0.0,
+   -0.28
+  ],
+  "max": [
+   0.27,
+   1.16,
+   0.3086
+  ]
+ },
+ "price": 2450000,
+ "styles": [
+  "kampung",
+  "klasik"
+ ],
+ "tags": [
+  "dapur",
+  "elektronik",
+  "makanan"
+ ],
+ "materials": [
+  "cat_biru_langit",
+  "plastik_putih",
+  "aluminium",
+  "kaca_buram",
+  "krom",
+  "daun_hijau",
+  "plastik_merah",
+  "daun_muda",
+  "plastik_hitam",
+  "plastik_biru",
+  "keramik_putih",
+  "bunga_kuning",
+  "karet_hitam",
+  "air",
+  "kayu_mahoni"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.58,
+    -0.007
+   ],
+   "size": [
+    0.54,
+    1.16,
+    0.546
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.28
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "ambil",
+   "actions": [
+    "get_food"
+   ],
+   "pos": [
+    0,
+    0,
+    0.66
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.66
+   ]
+  }
+ ],
+ "movingParts": [
+  {
+   "node": "MOVE_pintu",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.885
+   ]
+  }
+ ],
+ "utilities": {
+  "watts": 75
+ },
+ "effects": {
+  "lapar": 5,
+  "comfort": 1,
+  "beauty": 3
+ },
+ "clearance": {
+  "front": 0.7
+ },
+ "glb": "/assets/game-glb/kitchen/kulkas_1pintu.glb",
+ "thumb": "/assets/thumbnails/kitchen/kulkas_1pintu.png",
+ "blend": "/assets/source-blender/kitchen/kulkas_1pintu.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 5548
+  },
+  {
+   "level": 1,
+   "tris": 1644
+  },
+  {
+   "level": 2,
+   "tris": 858
+  }
+ ],
+ "version": 1
+}

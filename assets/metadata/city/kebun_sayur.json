@@ -1,0 +1,71 @@
+{
+ "id": "kebun_sayur",
+ "name": "Kebun Sayur",
+ "pack": "city",
+ "category": "tani",
+ "placement": "ground",
+ "dims": [
+  15.5,
+  5.1821,
+  15.5
+ ],
+ "bbox": {
+  "min": [
+   -7.75,
+   0.0,
+   -7.75
+  ],
+  "max": [
+   7.75,
+   5.1821,
+   7.75
+  ]
+ },
+ "price": 120000000,
+ "styles": [
+  "kampung"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "era:kampung"
+ ],
+ "materials": [
+  "tanah",
+  "pasir",
+  "daun_muda",
+  "daun_hijau",
+  "bunga_merah",
+  "daun_tua",
+  "bambu",
+  "kayu_pinus",
+  "atap_spandek",
+  "kayu_putih",
+  "kayu_mahoni",
+  "kayu_walnut",
+  "kayu_jati",
+  "plastik_biru",
+  "kulit_pohon"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/kebun_sayur.glb",
+ "thumb": "/assets/thumbnails/city/kebun_sayur.png",
+ "blend": "/assets/source-blender/city/kebun_sayur.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1456
+  },
+  {
+   "level": 1,
+   "tris": 853
+  },
+  {
+   "level": 2,
+   "tris": 493
+  }
+ ],
+ "version": 1
+}

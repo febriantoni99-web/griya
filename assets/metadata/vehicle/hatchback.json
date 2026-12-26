@@ -1,0 +1,63 @@
+{
+ "id": "hatchback",
+ "name": "Hatchback",
+ "pack": "vehicle",
+ "category": "mobil",
+ "placement": "ground",
+ "dims": [
+  1.97,
+  1.52,
+  3.984
+ ],
+ "bbox": {
+  "min": [
+   -0.985,
+   0.0,
+   -1.987
+  ],
+  "max": [
+   0.985,
+   1.52,
+   1.997
+  ]
+ },
+ "price": 215000000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "jalan"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "cat_putih",
+  "karet_hitam",
+  "aluminium",
+  "krom",
+  "lampu_putih",
+  "plastik_merah",
+  "cermin",
+  "plastik_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/hatchback.glb",
+ "thumb": "/assets/thumbnails/vehicle/hatchback.png",
+ "blend": "/assets/source-blender/vehicle/hatchback.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2696
+  },
+  {
+   "level": 1,
+   "tris": 1160
+  },
+  {
+   "level": 2,
+   "tris": 250
+  }
+ ],
+ "version": 1
+}

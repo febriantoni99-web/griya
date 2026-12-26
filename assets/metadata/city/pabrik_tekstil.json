@@ -1,0 +1,81 @@
+{
+ "id": "pabrik_tekstil",
+ "name": "Pabrik Tekstil",
+ "pack": "city",
+ "category": "industri",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  20.4,
+  31.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   0.0,
+   -15.8
+  ],
+  "max": [
+   15.8,
+   20.4,
+   15.8
+  ]
+ },
+ "price": 46000000000,
+ "styles": [
+  "industrial",
+  "klasik"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "tekstil",
+  "pabrik"
+ ],
+ "materials": [
+  "beton_halus",
+  "beton_ekspos",
+  "bata_merah",
+  "cat_krem",
+  "genteng_beton",
+  "plastik_hitam",
+  "kaca_bening",
+  "kayu_putih",
+  "plastik_merah",
+  "bunga_kuning",
+  "plastik_biru",
+  "plastik_hijau",
+  "kain_batik",
+  "kayu_jati",
+  "kain_terakota",
+  "kayu_mahoni",
+  "aspal",
+  "cat_putih",
+  "paving",
+  "rumput",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/pabrik_tekstil.glb",
+ "thumb": "/assets/thumbnails/city/pabrik_tekstil.png",
+ "blend": "/assets/source-blender/city/pabrik_tekstil.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1697
+  },
+  {
+   "level": 1,
+   "tris": 1181
+  },
+  {
+   "level": 2,
+   "tris": 785
+  }
+ ],
+ "version": 1
+}

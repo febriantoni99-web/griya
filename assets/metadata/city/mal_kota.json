@@ -1,0 +1,84 @@
+{
+ "id": "mal_kota",
+ "name": "Mal Kota",
+ "pack": "city",
+ "category": "niaga",
+ "placement": "ground",
+ "dims": [
+  47.6,
+  22.62,
+  47.6
+ ],
+ "bbox": {
+  "min": [
+   -23.8,
+   0.0,
+   -23.8
+  ],
+  "max": [
+   23.8,
+   22.62,
+   23.8
+  ]
+ },
+ "price": 190000000000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:3x3",
+  "mal",
+  "belanja"
+ ],
+ "materials": [
+  "beton_halus",
+  "ubin_abu_60",
+  "cat_putih",
+  "cat_terakota",
+  "cat_abu",
+  "plastik_hitam",
+  "kaca_bening",
+  "kayu_jati",
+  "cat_kuning",
+  "cat_krem",
+  "kain_krem",
+  "baja_hitam",
+  "plastik_merah",
+  "plastik_biru",
+  "bunga_kuning",
+  "plastik_hijau",
+  "kain_biru",
+  "baja_putih",
+  "lampu_hangat",
+  "layar",
+  "aspal",
+  "aluminium",
+  "granit_abu",
+  "daun_hijau",
+  "kulit_pohon",
+  "daun_tua",
+  "air"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/mal_kota.glb",
+ "thumb": "/assets/thumbnails/city/mal_kota.png",
+ "blend": "/assets/source-blender/city/mal_kota.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2081
+  },
+  {
+   "level": 1,
+   "tris": 1573
+  },
+  {
+   "level": 2,
+   "tris": 893
+  }
+ ],
+ "version": 1
+}

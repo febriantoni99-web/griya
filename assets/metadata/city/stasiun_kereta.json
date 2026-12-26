@@ -1,0 +1,81 @@
+{
+ "id": "stasiun_kereta",
+ "name": "Stasiun Kereta",
+ "pack": "city",
+ "category": "transportasi",
+ "placement": "ground",
+ "dims": [
+  47.6,
+  19.3065,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -23.8,
+   -0.2065,
+   -7.8
+  ],
+  "max": [
+   23.8,
+   19.1,
+   7.8
+  ]
+ },
+ "price": 78000000000,
+ "styles": [
+  "klasik",
+  "tropis"
+ ],
+ "tags": [
+  "tapak:3x1",
+  "kereta",
+  "stasiun"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "koral",
+  "kayu_walnut",
+  "baja_hitam",
+  "bunga_kuning",
+  "cat_putih",
+  "plastik_hitam",
+  "plastik_biru",
+  "atap_spandek",
+  "plastik_hijau",
+  "cat_krem",
+  "genteng_tanah",
+  "kayu_putih",
+  "kaca_bening",
+  "bata_merah",
+  "cat_terakota",
+  "kuningan",
+  "lampu_hangat",
+  "rumput",
+  "daun_hijau",
+  "kulit_pohon",
+  "daun_muda"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/stasiun_kereta.glb",
+ "thumb": "/assets/thumbnails/city/stasiun_kereta.png",
+ "blend": "/assets/source-blender/city/stasiun_kereta.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2357
+  },
+  {
+   "level": 1,
+   "tris": 1824
+  },
+  {
+   "level": 2,
+   "tris": 973
+  }
+ ],
+ "version": 1
+}

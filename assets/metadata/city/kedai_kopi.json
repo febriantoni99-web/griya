@@ -1,0 +1,79 @@
+{
+ "id": "kedai_kopi",
+ "name": "Kedai Kopi",
+ "pack": "city",
+ "category": "niaga",
+ "placement": "ground",
+ "dims": [
+  15.6,
+  6.75,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -7.8,
+   0.0,
+   -7.8
+  ],
+  "max": [
+   7.8,
+   6.75,
+   7.8
+  ]
+ },
+ "price": 1400000000,
+ "styles": [
+  "industrial",
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "kafe",
+  "kopi"
+ ],
+ "materials": [
+  "beton_halus",
+  "ubin_abu_60",
+  "cat_arang",
+  "atap_spandek",
+  "plastik_hitam",
+  "kayu_oak",
+  "kaca_bening",
+  "stainless",
+  "bata_merah",
+  "baja_hitam",
+  "lampu_hangat",
+  "kulit_coklat",
+  "kain_krem",
+  "keramik_putih",
+  "kayu_walnut",
+  "dek_kayu",
+  "baja_putih",
+  "kain_terakota",
+  "daun_muda",
+  "daun_hijau",
+  "kulit_pohon"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/kedai_kopi.glb",
+ "thumb": "/assets/thumbnails/city/kedai_kopi.png",
+ "blend": "/assets/source-blender/city/kedai_kopi.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2094
+  },
+  {
+   "level": 1,
+   "tris": 1297
+  },
+  {
+   "level": 2,
+   "tris": 391
+  }
+ ],
+ "version": 1
+}

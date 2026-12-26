@@ -1,0 +1,188 @@
+{
+ "id": "sofa_jati_3",
+ "name": "Kursi Tamu Jati 3 Dudukan",
+ "pack": "living",
+ "category": "sofa",
+ "placement": "floor",
+ "dims": [
+  2.0,
+  0.9351,
+  0.8204
+ ],
+ "bbox": {
+  "min": [
+   -1.0,
+   0.0,
+   -0.4262
+  ],
+  "max": [
+   1.0,
+   0.9351,
+   0.3942
+  ]
+ },
+ "price": 6750000,
+ "styles": [
+  "klasik",
+  "tropis",
+  "kampung"
+ ],
+ "tags": [
+  "duduk",
+  "sofa",
+  "jati",
+  "kayu"
+ ],
+ "materials": [
+  "kayu_jati",
+  "kain_krem",
+  "kain_batik"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.23,
+    -0.0
+   ],
+   "size": [
+    1.97,
+    0.46,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    0,
+    0.69,
+    -0.36
+   ],
+   "size": [
+    1.97,
+    0.46,
+    0.16
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.45
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "duduk_1",
+   "actions": [
+    "sit",
+    "watch_tv",
+    "read",
+    "relax",
+    "nap",
+    "chat"
+   ],
+   "pos": [
+    -0.607,
+    0.46,
+    0.06
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    -0.607,
+    0,
+    0.75
+   ]
+  },
+  {
+   "id": "duduk_2",
+   "actions": [
+    "sit",
+    "watch_tv",
+    "read",
+    "relax",
+    "nap",
+    "chat"
+   ],
+   "pos": [
+    0,
+    0.46,
+    0.06
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    0,
+    0,
+    0.75
+   ]
+  },
+  {
+   "id": "duduk_3",
+   "actions": [
+    "sit",
+    "watch_tv",
+    "read",
+    "relax",
+    "nap",
+    "chat"
+   ],
+   "pos": [
+    0.607,
+    0.46,
+    0.06
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    0.607,
+    0,
+    0.75
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "kenyamanan": 14,
+  "hiburan": 2,
+  "comfort": 6,
+  "beauty": 8
+ },
+ "clearance": {
+  "front": 0.6
+ },
+ "glb": "/assets/game-glb/living/sofa_jati_3.glb",
+ "thumb": "/assets/thumbnails/living/sofa_jati_3.png",
+ "blend": "/assets/source-blender/living/sofa_jati_3.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 11604
+  },
+  {
+   "level": 1,
+   "tris": 5244
+  },
+  {
+   "level": 2,
+   "tris": 2101
+  }
+ ],
+ "version": 1,
+ "previews": [
+  "/assets/previews/living/sofa_jati_3_depan.png",
+  "/assets/previews/living/sofa_jati_3_samping.png",
+  "/assets/previews/living/sofa_jati_3_belakang.png",
+  "/assets/previews/living/sofa_jati_3_atas.png"
+ ]
+}

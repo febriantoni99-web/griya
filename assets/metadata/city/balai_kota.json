@@ -1,0 +1,80 @@
+{
+ "id": "balai_kota",
+ "name": "Balai Kota",
+ "pack": "city",
+ "category": "pemerintahan",
+ "placement": "ground",
+ "dims": [
+  47.5,
+  33.2,
+  31.5
+ ],
+ "bbox": {
+  "min": [
+   -23.75,
+   0.0,
+   -15.75
+  ],
+  "max": [
+   23.75,
+   33.2,
+   15.75
+  ]
+ },
+ "price": 48000000000,
+ "styles": [
+  "klasik",
+  "tropis"
+ ],
+ "tags": [
+  "tapak:3x2",
+  "era:kota",
+  "landmark"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "rumput",
+  "daun_tua",
+  "kulit_pohon",
+  "daun_hijau",
+  "cat_putih",
+  "genteng_tanah",
+  "kayu_putih",
+  "ubin_tegel_kunci",
+  "plastik_hitam",
+  "cat_krem",
+  "kayu_jati",
+  "kaca_bening",
+  "batu_alam",
+  "teraso",
+  "kayu_mahoni",
+  "baja_hitam",
+  "kuningan",
+  "aluminium",
+  "kain_putih",
+  "plastik_merah"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/balai_kota.glb",
+ "thumb": "/assets/thumbnails/city/balai_kota.png",
+ "blend": "/assets/source-blender/city/balai_kota.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2373
+  },
+  {
+   "level": 1,
+   "tris": 1053
+  },
+  {
+   "level": 2,
+   "tris": 814
+  }
+ ],
+ "version": 1
+}

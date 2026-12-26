@@ -1,0 +1,75 @@
+{
+ "id": "stadion",
+ "name": "Stadion",
+ "pack": "city",
+ "category": "taman",
+ "placement": "ground",
+ "dims": [
+  63.5,
+  18.2003,
+  63.5
+ ],
+ "bbox": {
+  "min": [
+   -31.75,
+   -0.1003,
+   -31.75
+  ],
+  "max": [
+   31.75,
+   18.1,
+   31.75
+  ]
+ },
+ "price": 380000000000,
+ "styles": [
+  "minimalis",
+  "tropis"
+ ],
+ "tags": [
+  "tapak:4x4",
+  "olahraga",
+  "landmark",
+  "era:kota",
+  "era:metropolitan"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "daun_hijau",
+  "rumput",
+  "cat_putih",
+  "cat_terakota",
+  "plastik_merah",
+  "cat_krem",
+  "kaca_bening",
+  "kayu_jati",
+  "baja_putih",
+  "baja_hitam",
+  "layar",
+  "kulit_pohon",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/stadion.glb",
+ "thumb": "/assets/thumbnails/city/stadion.png",
+ "blend": "/assets/source-blender/city/stadion.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2734
+  },
+  {
+   "level": 1,
+   "tris": 1348
+  },
+  {
+   "level": 2,
+   "tris": 952
+  }
+ ],
+ "version": 1
+}

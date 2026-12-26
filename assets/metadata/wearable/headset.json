@@ -1,0 +1,49 @@
+{
+ "id": "headset",
+ "name": "Headset",
+ "pack": "wearable",
+ "category": "kepala",
+ "placement": "ground",
+ "dims": [
+  0.222,
+  0.2366,
+  0.169
+ ],
+ "bbox": {
+  "min": [
+   -0.111,
+   -0.212,
+   -0.038
+  ],
+  "max": [
+   0.111,
+   0.0246,
+   0.131
+  ]
+ },
+ "price": 350000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "kulit_hitam",
+  "plastik_biru",
+  "karet_hitam"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/headset.glb",
+ "thumb": "/assets/thumbnails/wearable/headset.png",
+ "blend": "/assets/source-blender/wearable/headset.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1052
+  }
+ ],
+ "version": 1
+}

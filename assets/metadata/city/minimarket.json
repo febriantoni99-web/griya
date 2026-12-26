@@ -1,0 +1,77 @@
+{
+ "id": "minimarket",
+ "name": "Minimarket",
+ "pack": "city",
+ "category": "niaga",
+ "placement": "ground",
+ "dims": [
+  15.6,
+  6.6,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -7.8,
+   0.0,
+   -7.8
+  ],
+  "max": [
+   7.8,
+   6.6,
+   7.8
+  ]
+ },
+ "price": 1800000000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "toko",
+  "belanja"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "cat_putih",
+  "plastik_hitam",
+  "kain_krem",
+  "kaca_bening",
+  "aluminium",
+  "stainless",
+  "bunga_kuning",
+  "plastik_hijau",
+  "ubin_putih_60",
+  "plastik_merah",
+  "plastik_biru",
+  "kayu_putih",
+  "baja_hitam",
+  "baja_putih",
+  "aspal",
+  "cat_arang",
+  "daun_hijau",
+  "daun_muda"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/minimarket.glb",
+ "thumb": "/assets/thumbnails/city/minimarket.png",
+ "blend": "/assets/source-blender/city/minimarket.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1449
+  },
+  {
+   "level": 1,
+   "tris": 1002
+  },
+  {
+   "level": 2,
+   "tris": 342
+  }
+ ],
+ "version": 1
+}

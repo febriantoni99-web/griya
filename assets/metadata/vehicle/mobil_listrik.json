@@ -1,0 +1,64 @@
+{
+ "id": "mobil_listrik",
+ "name": "Mobil Listrik",
+ "pack": "vehicle",
+ "category": "mobil",
+ "placement": "ground",
+ "dims": [
+  2.07,
+  1.6,
+  4.349
+ ],
+ "bbox": {
+  "min": [
+   -1.035,
+   0.0,
+   -2.172
+  ],
+  "max": [
+   1.035,
+   1.6,
+   2.177
+  ]
+ },
+ "price": 395000000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "jalan",
+  "listrik"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "cat_putih",
+  "karet_hitam",
+  "aluminium",
+  "lampu_putih",
+  "plastik_merah",
+  "plastik_biru",
+  "cermin",
+  "plastik_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/mobil_listrik.glb",
+ "thumb": "/assets/thumbnails/vehicle/mobil_listrik.png",
+ "blend": "/assets/source-blender/vehicle/mobil_listrik.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2596
+  },
+  {
+   "level": 1,
+   "tris": 1154
+  },
+  {
+   "level": 2,
+   "tris": 244
+  }
+ ],
+ "version": 1
+}

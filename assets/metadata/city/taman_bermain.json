@@ -1,0 +1,71 @@
+{
+ "id": "taman_bermain",
+ "name": "Taman Bermain",
+ "pack": "city",
+ "category": "taman",
+ "placement": "ground",
+ "dims": [
+  15.5,
+  5.5738,
+  15.5
+ ],
+ "bbox": {
+  "min": [
+   -7.75,
+   0.0,
+   -7.75
+  ],
+  "max": [
+   7.75,
+   5.5738,
+   7.75
+  ]
+ },
+ "price": 380000000,
+ "styles": [
+  "tropis",
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "hijau",
+  "anak",
+  "era:kampung"
+ ],
+ "materials": [
+  "beton_halus",
+  "rumput",
+  "plastik_biru",
+  "bunga_kuning",
+  "pasir",
+  "plastik_merah",
+  "plastik_hijau",
+  "kayu_pinus",
+  "baja_putih",
+  "kulit_pohon",
+  "daun_tua",
+  "daun_hijau"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/taman_bermain.glb",
+ "thumb": "/assets/thumbnails/city/taman_bermain.png",
+ "blend": "/assets/source-blender/city/taman_bermain.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1356
+  },
+  {
+   "level": 1,
+   "tris": 724
+  },
+  {
+   "level": 2,
+   "tris": 484
+  }
+ ],
+ "version": 1
+}

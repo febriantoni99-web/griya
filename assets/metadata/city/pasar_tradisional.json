@@ -1,0 +1,81 @@
+{
+ "id": "pasar_tradisional",
+ "name": "Pasar Tradisional",
+ "pack": "city",
+ "category": "niaga",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  7.2595,
+  31.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   0.0,
+   -15.8
+  ],
+  "max": [
+   15.8,
+   7.2595,
+   15.8
+  ]
+ },
+ "price": 9000000000,
+ "styles": [
+  "kampung",
+  "tropis"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "pasar",
+  "belanja"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "genteng_tanah",
+  "kayu_putih",
+  "cat_hijau_sage",
+  "kayu_jati",
+  "cat_putih",
+  "bunga_kuning",
+  "daun_hijau",
+  "daun_muda",
+  "kayu_pinus",
+  "kain_terakota",
+  "cat_kuning",
+  "bunga_merah",
+  "bata_merah",
+  "plastik_hijau",
+  "baja_putih",
+  "plastik_merah",
+  "plastik_biru",
+  "aspal",
+  "plastik_hitam",
+  "kulit_pohon",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/pasar_tradisional.glb",
+ "thumb": "/assets/thumbnails/city/pasar_tradisional.png",
+ "blend": "/assets/source-blender/city/pasar_tradisional.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 5588
+  },
+  {
+   "level": 1,
+   "tris": 3683
+  },
+  {
+   "level": 2,
+   "tris": 888
+  }
+ ],
+ "version": 1
+}

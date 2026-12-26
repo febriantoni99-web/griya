@@ -1,0 +1,74 @@
+{
+ "id": "roster_sarang",
+ "name": "Roster Sarang Lebah",
+ "pack": "architecture",
+ "category": "roster",
+ "placement": "opening",
+ "dims": [
+  0.2,
+  0.2,
+  0.1
+ ],
+ "bbox": {
+  "min": [
+   -0.1,
+   0.0,
+   -0.05
+  ],
+  "max": [
+   0.1,
+   0.2,
+   0.05
+  ]
+ },
+ "price": 33000,
+ "styles": [
+  "minimalis",
+  "industrial"
+ ],
+ "tags": [
+  "roster",
+  "ventilasi",
+  "modul"
+ ],
+ "materials": [
+  "beton_halus"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.1,
+    -0.0
+   ],
+   "size": [
+    0.2,
+    0.2,
+    0.1
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "comfort": 1,
+  "beauty": 1
+ },
+ "glb": "/assets/game-glb/architecture/roster_sarang.glb",
+ "thumb": "/assets/thumbnails/architecture/roster_sarang.png",
+ "blend": "/assets/source-blender/architecture/roster_sarang.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1128
+  }
+ ],
+ "version": 1,
+ "opening": {
+  "width": 0.2,
+  "height": 0.2,
+  "sill": 1.2,
+  "depth": 0.1
+ }
+}

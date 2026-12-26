@@ -1,0 +1,72 @@
+{
+ "id": "kantor_3lt",
+ "name": "Kantor Tiga Lantai",
+ "pack": "city",
+ "category": "kantor",
+ "placement": "ground",
+ "dims": [
+  15.6,
+  12.9545,
+  15.6
+ ],
+ "bbox": {
+  "min": [
+   -7.8,
+   -0.1045,
+   -7.8
+  ],
+  "max": [
+   7.8,
+   12.85,
+   7.8
+  ]
+ },
+ "price": 4800000000,
+ "styles": [
+  "tropis",
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "kantor"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "cat_putih",
+  "plastik_hitam",
+  "kaca_bening",
+  "cat_terakota",
+  "batu_alam",
+  "kayu_jati",
+  "lampu_hangat",
+  "genteng_beton",
+  "kayu_putih",
+  "aspal",
+  "daun_hijau",
+  "kulit_pohon",
+  "daun_muda"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/kantor_3lt.glb",
+ "thumb": "/assets/thumbnails/city/kantor_3lt.png",
+ "blend": "/assets/source-blender/city/kantor_3lt.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1537
+  },
+  {
+   "level": 1,
+   "tris": 690
+  },
+  {
+   "level": 2,
+   "tris": 480
+  }
+ ],
+ "version": 1
+}

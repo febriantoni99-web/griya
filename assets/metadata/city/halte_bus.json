@@ -1,0 +1,61 @@
+{
+ "id": "halte_bus",
+ "name": "Halte Bus",
+ "pack": "city",
+ "category": "perlengkapan",
+ "placement": "ground",
+ "dims": [
+  7.42,
+  3.5,
+  2.67
+ ],
+ "bbox": {
+  "min": [
+   -3.72,
+   0.0,
+   -1.2
+  ],
+  "max": [
+   3.7,
+   3.5,
+   1.47
+  ]
+ },
+ "price": 85000000,
+ "styles": [
+  "minimalis",
+  "tropis"
+ ],
+ "tags": [
+  "kota",
+  "transportasi",
+  "duduk"
+ ],
+ "materials": [
+  "beton_halus",
+  "paving",
+  "baja_hitam",
+  "atap_spandek",
+  "plastik_hijau",
+  "kaca_buram",
+  "kayu_jati",
+  "layar",
+  "kertas",
+  "cat_putih",
+  "plastik_biru"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/halte_bus.glb",
+ "thumb": "/assets/thumbnails/city/halte_bus.png",
+ "blend": "/assets/source-blender/city/halte_bus.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 288
+  }
+ ],
+ "version": 1
+}

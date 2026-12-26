@@ -1,0 +1,107 @@
+{
+ "id": "gerobak_dorong",
+ "name": "Gerobak Dorong Kebun",
+ "pack": "outdoor",
+ "category": "alat_kebun",
+ "placement": "ground",
+ "dims": [
+  1.6247,
+  1.0124,
+  0.6442
+ ],
+ "bbox": {
+  "min": [
+   -0.8065,
+   0.0012,
+   -0.3221
+  ],
+  "max": [
+   0.8182,
+   1.0136,
+   0.3221
+  ]
+ },
+ "price": 525000,
+ "styles": [
+  "kampung",
+  "industrial"
+ ],
+ "tags": [
+  "kebun",
+  "alat"
+ ],
+ "materials": [
+  "plastik_hijau",
+  "baja_hitam",
+  "karet_hitam",
+  "stainless",
+  "plastik_merah",
+  "tanah",
+  "kayu_oak",
+  "plastik_hitam",
+  "daun_muda",
+  "daun_hijau",
+  "bunga_merah",
+  "bunga_kuning"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.35,
+    -0.0
+   ],
+   "size": [
+    1.5,
+    0.7,
+    0.64
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "kebun",
+   "actions": [
+    "garden"
+   ],
+   "pos": [
+    0,
+    0,
+    0.72
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.72
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "hiburan": 2
+ },
+ "clearance": {
+  "front": 0.5
+ },
+ "glb": "/assets/game-glb/outdoor/gerobak_dorong.glb",
+ "thumb": "/assets/thumbnails/outdoor/gerobak_dorong.png",
+ "blend": "/assets/source-blender/outdoor/gerobak_dorong.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3238
+  },
+  {
+   "level": 1,
+   "tris": 1428
+  },
+  {
+   "level": 2,
+   "tris": 623
+  }
+ ],
+ "version": 1
+}

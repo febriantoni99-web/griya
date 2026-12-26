@@ -1,0 +1,75 @@
+{
+ "id": "lampu_jalan",
+ "name": "Lampu Jalan",
+ "pack": "environment",
+ "category": "jalan",
+ "placement": "ground",
+ "dims": [
+  0.45,
+  6.439,
+  2.146
+ ],
+ "bbox": {
+  "min": [
+   -0.225,
+   0.0,
+   -0.225
+  ],
+  "max": [
+   0.225,
+   6.439,
+   1.921
+  ]
+ },
+ "price": 2500000,
+ "styles": [],
+ "tags": [
+  "jalan",
+  "lampu"
+ ],
+ "materials": [
+  "beton_ekspos",
+  "baja_putih",
+  "baja_hitam",
+  "aluminium",
+  "lampu_hangat"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    3.2,
+    -0.0
+   ],
+   "size": [
+    0.3,
+    6.4,
+    0.3
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/environment/lampu_jalan.glb",
+ "thumb": "/assets/thumbnails/environment/lampu_jalan.png",
+ "blend": "/assets/source-blender/environment/lampu_jalan.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 872
+  }
+ ],
+ "version": 1,
+ "light": {
+  "type": "spot",
+  "color": "#ffd9a0",
+  "lumens": 4200,
+  "pos": [
+   0,
+   6.3,
+   1.62
+  ],
+  "range": 16
+ }
+}

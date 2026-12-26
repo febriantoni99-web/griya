@@ -1,0 +1,53 @@
+{
+ "id": "lampu_led",
+ "name": "Lampu Jalan LED",
+ "pack": "city",
+ "category": "perlengkapan",
+ "placement": "ground",
+ "dims": [
+  0.42,
+  8.0,
+  2.86
+ ],
+ "bbox": {
+  "min": [
+   -0.21,
+   0.0,
+   -0.21
+  ],
+  "max": [
+   0.21,
+   8.0,
+   2.65
+  ]
+ },
+ "price": 6500000,
+ "styles": [
+  "minimalis"
+ ],
+ "tags": [
+  "kota",
+  "lampu",
+  "jalan"
+ ],
+ "materials": [
+  "beton_halus",
+  "baja_hitam",
+  "aluminium",
+  "lampu_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/lampu_led.glb",
+ "thumb": "/assets/thumbnails/city/lampu_led.png",
+ "blend": "/assets/source-blender/city/lampu_led.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 126
+  }
+ ],
+ "version": 1
+}

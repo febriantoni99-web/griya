@@ -1,0 +1,96 @@
+{
+ "id": "rak_dinding_80",
+ "name": "Rak Dinding Kayu 80 cm",
+ "pack": "kitchen",
+ "category": "rak_dapur",
+ "placement": "wall",
+ "dims": [
+  0.8254,
+  0.56,
+  0.2171
+ ],
+ "bbox": {
+  "min": [
+   -0.4,
+   0.0,
+   -0.0
+  ],
+  "max": [
+   0.4254,
+   0.56,
+   0.2171
+  ]
+ },
+ "price": 420000,
+ "styles": [
+  "industrial",
+  "scandinavian"
+ ],
+ "tags": [
+  "dapur",
+  "rak",
+  "pasang:1.4"
+ ],
+ "materials": [
+  "kayu_walnut",
+  "baja_hitam",
+  "aluminium",
+  "kaca_bening",
+  "pasir",
+  "kayu_oak",
+  "tanah",
+  "kertas",
+  "bunga_kuning",
+  "keramik_putih",
+  "genteng_tanah",
+  "daun_hijau",
+  "daun_muda"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0127,
+    0.28,
+    0.1086
+   ],
+   "size": [
+    0.8254,
+    0.56,
+    0.2171
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 3
+ },
+ "glb": "/assets/game-glb/kitchen/rak_dinding_80.glb",
+ "thumb": "/assets/thumbnails/kitchen/rak_dinding_80.png",
+ "blend": "/assets/source-blender/kitchen/rak_dinding_80.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2706
+  },
+  {
+   "level": 1,
+   "tris": 1188
+  },
+  {
+   "level": 2,
+   "tris": 486
+  }
+ ],
+ "version": 1,
+ "surfaces": [
+  [
+   -0.39,
+   0.01,
+   0.39,
+   0.205,
+   0.488
+  ]
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "id": "tv_dinding_65",
+ "name": "TV Dinding 65 Inci dan Soundbar",
+ "pack": "living",
+ "category": "tv",
+ "placement": "wall",
+ "dims": [
+  1.456,
+  0.973,
+  0.0988
+ ],
+ "bbox": {
+  "min": [
+   -0.728,
+   0.0,
+   -0.001
+  ],
+  "max": [
+   0.728,
+   0.973,
+   0.0978
+  ]
+ },
+ "price": 11500000,
+ "styles": [
+  "minimalis",
+  "industrial"
+ ],
+ "tags": [
+  "tv",
+  "elektronik",
+  "hiburan",
+  "dinding",
+  "pasang:0.85"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "layar",
+  "aluminium",
+  "lampu_putih",
+  "baja_hitam",
+  "cat_arang",
+  "karet_hitam",
+  "plastik_putih"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0,
+    0.485,
+    0.035
+   ],
+   "size": [
+    1.45,
+    0.97,
+    0.07
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "tonton",
+   "actions": [
+    "watch_tv"
+   ],
+   "pos": [
+    0,
+    0,
+    2.3
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    2.3
+   ]
+  }
+ ],
+ "movingParts": [],
+ "utilities": {
+  "watts": 150
+ },
+ "effects": {
+  "hiburan": 30,
+  "beauty": 4
+ },
+ "clearance": {
+  "front": 1.5
+ },
+ "glb": "/assets/game-glb/living/tv_dinding_65.glb",
+ "thumb": "/assets/thumbnails/living/tv_dinding_65.png",
+ "blend": "/assets/source-blender/living/tv_dinding_65.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2512
+  },
+  {
+   "level": 1,
+   "tris": 1124
+  },
+  {
+   "level": 2,
+   "tris": 813
+  }
+ ],
+ "version": 1
+}

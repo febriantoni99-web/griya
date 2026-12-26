@@ -1,0 +1,129 @@
+{
+ "id": "rak_baju_industrial",
+ "name": "Rak Baju Terbuka Pipa Besi",
+ "pack": "bedroom",
+ "category": "lemari",
+ "placement": "floor",
+ "dims": [
+  1.524,
+  1.9185,
+  0.4224
+ ],
+ "bbox": {
+  "min": [
+   -0.762,
+   0.0,
+   -0.2112
+  ],
+  "max": [
+   0.762,
+   1.9185,
+   0.2112
+  ]
+ },
+ "price": 2150000,
+ "styles": [
+  "industrial",
+  "minimalis"
+ ],
+ "tags": [
+  "pakaian",
+  "terbuka",
+  "simpan"
+ ],
+ "materials": [
+  "baja_hitam",
+  "kayu_pinus",
+  "kain_putih",
+  "krom",
+  "kain_abu",
+  "kain_biru",
+  "kain_hijau",
+  "kain_batik",
+  "kulit_hitam",
+  "kain_krem",
+  "kain_terakota",
+  "karet_hitam",
+  "kulit_coklat",
+  "plastik_putih",
+  "rotan",
+  "kayu_walnut",
+  "kuningan"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.95,
+    -0.0
+   ],
+   "size": [
+    1.5,
+    1.9,
+    0.42
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.21
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "buka",
+   "actions": [
+    "open_door"
+   ],
+   "pos": [
+    -0.2,
+    0,
+    0.62
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    -0.2,
+    0,
+    0.62
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "comfort": 3,
+  "beauty": 5
+ },
+ "clearance": {
+  "front": 0.6
+ },
+ "glb": "/assets/game-glb/bedroom/rak_baju_industrial.glb",
+ "thumb": "/assets/thumbnails/bedroom/rak_baju_industrial.png",
+ "blend": "/assets/source-blender/bedroom/rak_baju_industrial.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 9256
+  },
+  {
+   "level": 1,
+   "tris": 4071
+  },
+  {
+   "level": 2,
+   "tris": 1564
+  }
+ ],
+ "version": 1
+}

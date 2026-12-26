@@ -1,0 +1,81 @@
+{
+ "id": "penyekat_anyam",
+ "name": "Penyekat Lipat Anyam Tiga Panel",
+ "pack": "architecture",
+ "category": "partisi",
+ "placement": "floor",
+ "dims": [
+  1.4062,
+  1.75,
+  0.3414
+ ],
+ "bbox": {
+  "min": [
+   -0.7031,
+   0.0,
+   -0.1707
+  ],
+  "max": [
+   0.7031,
+   1.75,
+   0.1707
+  ]
+ },
+ "price": 1350000,
+ "styles": [
+  "tropis",
+  "kampung",
+  "scandinavian"
+ ],
+ "tags": [
+  "partisi",
+  "penyekat",
+  "rotan",
+  "lipat",
+  "anyam"
+ ],
+ "materials": [
+  "kayu_jati",
+  "rotan",
+  "bambu",
+  "kuningan"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.875,
+    -0.0
+   ],
+   "size": [
+    1.4063,
+    1.75,
+    0.3415
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 5
+ },
+ "glb": "/assets/game-glb/architecture/penyekat_anyam.glb",
+ "thumb": "/assets/thumbnails/architecture/penyekat_anyam.png",
+ "blend": "/assets/source-blender/architecture/penyekat_anyam.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 8228
+  },
+  {
+   "level": 1,
+   "tris": 3688
+  },
+  {
+   "level": 2,
+   "tris": 1858
+  }
+ ],
+ "version": 1
+}

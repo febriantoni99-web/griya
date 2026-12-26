@@ -1,0 +1,181 @@
+{
+ "id": "kabinet_bawah_60",
+ "name": "Kabinet Bawah 60 cm",
+ "pack": "kitchen",
+ "category": "kabinet_dapur",
+ "placement": "floor",
+ "dims": [
+  0.6,
+  0.85,
+  0.6
+ ],
+ "bbox": {
+  "min": [
+   -0.3,
+   0.0,
+   -0.3
+  ],
+  "max": [
+   0.3,
+   0.85,
+   0.3
+  ]
+ },
+ "price": 1850000,
+ "styles": [
+  "minimalis",
+  "scandinavian"
+ ],
+ "tags": [
+  "dapur",
+  "modular",
+  "penyimpanan"
+ ],
+ "materials": [
+  "baja_hitam",
+  "kayu_putih",
+  "granit_abu",
+  "aluminium",
+  "plastik_hitam",
+  "keramik_putih",
+  "kaca_buram",
+  "plastik_biru",
+  "kayu_oak",
+  "stainless",
+  "kayu_jati"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.425,
+    -0.0
+   ],
+   "size": [
+    0.6,
+    0.85,
+    0.6
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "kiri",
+   "type": "kabinet",
+   "pos": [
+    -0.3,
+    0,
+    0
+   ],
+   "dir": [
+    -1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "kanan",
+   "type": "kabinet",
+   "pos": [
+    0.3,
+    0,
+    0
+   ],
+   "dir": [
+    1,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.3
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [],
+ "movingParts": [
+  {
+   "node": "MOVE_laci",
+   "type": "slide",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "range": [
+    0,
+    0.38
+   ]
+  },
+  {
+   "node": "MOVE_pintu_1",
+   "type": "hinge",
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.7453
+   ]
+  },
+  {
+   "node": "MOVE_pintu_2",
+   "type": "hinge",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "range": [
+    0.0,
+    1.7453
+   ]
+  }
+ ],
+ "effects": {
+  "comfort": 1,
+  "beauty": 2
+ },
+ "clearance": {
+  "front": 0.7
+ },
+ "glb": "/assets/game-glb/kitchen/kabinet_bawah_60.glb",
+ "thumb": "/assets/thumbnails/kitchen/kabinet_bawah_60.png",
+ "blend": "/assets/source-blender/kitchen/kabinet_bawah_60.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4392
+  },
+  {
+   "level": 1,
+   "tris": 996
+  },
+  {
+   "level": 2,
+   "tris": 400
+  }
+ ],
+ "version": 1,
+ "surfaces": [
+  [
+   -0.3,
+   -0.3,
+   0.3,
+   0.29,
+   0.85
+  ]
+ ]
+}

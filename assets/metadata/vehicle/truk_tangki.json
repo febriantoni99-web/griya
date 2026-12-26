@@ -1,0 +1,65 @@
+{
+ "id": "truk_tangki",
+ "name": "Truk Tangki",
+ "pack": "vehicle",
+ "category": "niaga",
+ "placement": "ground",
+ "dims": [
+  2.805,
+  3.0428,
+  8.144
+ ],
+ "bbox": {
+  "min": [
+   -1.4025,
+   0.0,
+   -3.967
+  ],
+  "max": [
+   1.4025,
+   3.0428,
+   4.177
+  ]
+ },
+ "price": 780000000,
+ "styles": [],
+ "tags": [
+  "kendaraan",
+  "jalan",
+  "niaga"
+ ],
+ "materials": [
+  "plastik_hitam",
+  "cat_putih",
+  "lampu_putih",
+  "krom",
+  "cermin",
+  "plastik_putih",
+  "karet_hitam",
+  "aluminium",
+  "baja_hitam",
+  "plastik_merah"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/vehicle/truk_tangki.glb",
+ "thumb": "/assets/thumbnails/vehicle/truk_tangki.png",
+ "blend": "/assets/source-blender/vehicle/truk_tangki.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4952
+  },
+  {
+   "level": 1,
+   "tris": 1884
+  },
+  {
+   "level": 2,
+   "tris": 338
+  }
+ ],
+ "version": 1
+}

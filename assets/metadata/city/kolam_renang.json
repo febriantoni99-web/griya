@@ -1,0 +1,80 @@
+{
+ "id": "kolam_renang",
+ "name": "Kolam Renang",
+ "pack": "city",
+ "category": "taman",
+ "placement": "ground",
+ "dims": [
+  31.5,
+  6.8445,
+  15.5
+ ],
+ "bbox": {
+  "min": [
+   -15.75,
+   -0.0437,
+   -7.75
+  ],
+  "max": [
+   15.75,
+   6.8008,
+   7.75
+  ]
+ },
+ "price": 4600000000,
+ "styles": [
+  "tropis",
+  "minimalis"
+ ],
+ "tags": [
+  "tapak:2x1",
+  "olahraga",
+  "era:kota_kecil",
+  "era:kota"
+ ],
+ "materials": [
+  "beton_halus",
+  "ubin_putih_60",
+  "rumput",
+  "batu_alam",
+  "air",
+  "plastik_merah",
+  "plastik_biru",
+  "cat_putih",
+  "baja_putih",
+  "aluminium",
+  "plastik_hijau",
+  "bunga_kuning",
+  "cat_biru_langit",
+  "genteng_tanah",
+  "kayu_putih",
+  "baja_hitam",
+  "kaca_bening",
+  "kayu_jati",
+  "kulit_pohon",
+  "daun_hijau",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/kolam_renang.glb",
+ "thumb": "/assets/thumbnails/city/kolam_renang.png",
+ "blend": "/assets/source-blender/city/kolam_renang.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1674
+  },
+  {
+   "level": 1,
+   "tris": 783
+  },
+  {
+   "level": 2,
+   "tris": 508
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,81 @@
+{
+ "id": "bioskop",
+ "name": "Bioskop",
+ "pack": "city",
+ "category": "niaga",
+ "placement": "ground",
+ "dims": [
+  31.6,
+  21.2,
+  31.6
+ ],
+ "bbox": {
+  "min": [
+   -15.8,
+   0.0,
+   -15.8
+  ],
+  "max": [
+   15.8,
+   21.2,
+   15.8
+  ]
+ },
+ "price": 45000000000,
+ "styles": [
+  "klasik",
+  "industrial"
+ ],
+ "tags": [
+  "tapak:2x2",
+  "bioskop",
+  "hiburan"
+ ],
+ "materials": [
+  "beton_halus",
+  "ubin_abu_60",
+  "cat_arang",
+  "baja_putih",
+  "plastik_hitam",
+  "cat_terakota",
+  "plastik_merah",
+  "plastik_biru",
+  "bunga_kuning",
+  "plastik_hijau",
+  "kain_biru",
+  "kaca_bening",
+  "kuningan",
+  "cat_putih",
+  "lampu_hangat",
+  "lampu_putih",
+  "baja_hitam",
+  "cat_krem",
+  "ubin_tegel_merah",
+  "granit_abu",
+  "daun_hijau",
+  "kulit_pohon",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/bioskop.glb",
+ "thumb": "/assets/thumbnails/city/bioskop.png",
+ "blend": "/assets/source-blender/city/bioskop.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2677
+  },
+  {
+   "level": 1,
+   "tris": 1450
+  },
+  {
+   "level": 2,
+   "tris": 832
+  }
+ ],
+ "version": 1
+}

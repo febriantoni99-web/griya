@@ -1,0 +1,77 @@
+{
+ "id": "tangga_panggung_kayu",
+ "name": "Tangga Panggung Kayu",
+ "pack": "architecture",
+ "category": "tangga",
+ "placement": "ground",
+ "dims": [
+  1.262,
+  1.705,
+  1.155
+ ],
+ "bbox": {
+  "min": [
+   -0.631,
+   0.0,
+   -0.575
+  ],
+  "max": [
+   0.631,
+   1.705,
+   0.58
+  ]
+ },
+ "price": 1650000,
+ "styles": [
+  "kampung",
+  "tropis",
+  "klasik"
+ ],
+ "tags": [
+  "tangga",
+  "teras",
+  "panggung",
+  "kayu"
+ ],
+ "materials": [
+  "kayu_jati"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.15,
+    -0.0
+   ],
+   "size": [
+    1.25,
+    0.3,
+    1.12
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 3
+ },
+ "glb": "/assets/game-glb/architecture/tangga_panggung_kayu.glb",
+ "thumb": "/assets/thumbnails/architecture/tangga_panggung_kayu.png",
+ "blend": "/assets/source-blender/architecture/tangga_panggung_kayu.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2848
+  },
+  {
+   "level": 1,
+   "tris": 1236
+  },
+  {
+   "level": 2,
+   "tris": 811
+  }
+ ],
+ "version": 1
+}

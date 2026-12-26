@@ -1,0 +1,77 @@
+{
+ "id": "menara_kembar",
+ "name": "Menara Kembar Layar",
+ "pack": "city",
+ "category": "kantor",
+ "placement": "ground",
+ "dims": [
+  47.6,
+  165.3817,
+  31.6
+ ],
+ "bbox": {
+  "min": [
+   -23.8,
+   -0.3817,
+   -15.8
+  ],
+  "max": [
+   23.8,
+   165.0,
+   15.8
+  ]
+ },
+ "price": 1900000000000,
+ "styles": [
+  "minimalis",
+  "tropis"
+ ],
+ "tags": [
+  "tapak:3x2",
+  "kantor",
+  "menara",
+  "pencakar langit",
+  "ikon"
+ ],
+ "materials": [
+  "beton_halus",
+  "granit_abu",
+  "kaca_bening",
+  "kain_biru",
+  "cat_putih",
+  "cat_arang",
+  "plastik_hitam",
+  "daun_hijau",
+  "rumput",
+  "kayu_jati",
+  "lampu_hangat",
+  "kuningan",
+  "marmer_putih",
+  "air",
+  "kulit_pohon",
+  "daun_muda",
+  "daun_tua"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/menara_kembar.glb",
+ "thumb": "/assets/thumbnails/city/menara_kembar.png",
+ "blend": "/assets/source-blender/city/menara_kembar.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 3992
+  },
+  {
+   "level": 1,
+   "tris": 2772
+  },
+  {
+   "level": 2,
+   "tris": 912
+  }
+ ],
+ "version": 1
+}

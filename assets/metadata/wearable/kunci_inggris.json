@@ -1,0 +1,48 @@
+{
+ "id": "kunci_inggris",
+ "name": "Kunci Inggris",
+ "pack": "wearable",
+ "category": "tangan",
+ "placement": "ground",
+ "dims": [
+  0.02,
+  0.072,
+  0.3303
+ ],
+ "bbox": {
+  "min": [
+   -0.01,
+   -0.036,
+   -0.1443
+  ],
+  "max": [
+   0.01,
+   0.036,
+   0.186
+  ]
+ },
+ "price": 95000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "stainless",
+  "plastik_merah",
+  "baja_hitam"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/kunci_inggris.glb",
+ "thumb": "/assets/thumbnails/wearable/kunci_inggris.png",
+ "blend": "/assets/source-blender/wearable/kunci_inggris.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 344
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,72 @@
+{
+ "id": "taman_kecil",
+ "name": "Taman Kecil",
+ "pack": "city",
+ "category": "taman",
+ "placement": "ground",
+ "dims": [
+  15.5,
+  6.6316,
+  15.5
+ ],
+ "bbox": {
+  "min": [
+   -7.75,
+   0.0,
+   -7.75
+  ],
+  "max": [
+   7.75,
+   6.6316,
+   7.75
+  ]
+ },
+ "price": 220000000,
+ "styles": [
+  "tropis"
+ ],
+ "tags": [
+  "tapak:1x1",
+  "hijau",
+  "era:kampung"
+ ],
+ "materials": [
+  "beton_halus",
+  "rumput",
+  "paving",
+  "bunga_merah",
+  "bunga_kuning",
+  "batu_alam",
+  "kayu_jati",
+  "genteng_tanah",
+  "kayu_putih",
+  "kayu_pinus",
+  "kulit_pohon",
+  "daun_tua",
+  "daun_hijau",
+  "baja_hitam",
+  "lampu_hangat"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/city/taman_kecil.glb",
+ "thumb": "/assets/thumbnails/city/taman_kecil.png",
+ "blend": "/assets/source-blender/city/taman_kecil.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 1620
+  },
+  {
+   "level": 1,
+   "tris": 838
+  },
+  {
+   "level": 2,
+   "tris": 498
+  }
+ ],
+ "version": 1
+}

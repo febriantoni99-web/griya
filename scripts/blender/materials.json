@@ -1,0 +1,1206 @@
+[
+ {
+  "id": "kayu_jati",
+  "name": "Kayu jati",
+  "category": "kayu",
+  "uses": [
+   "furniture",
+   "floor",
+   "wall"
+  ],
+  "color": "#8a5a34",
+  "roughness": 0.55,
+  "metallic": 0,
+  "tile": 1,
+  "pricePerM2": 350000
+ },
+ {
+  "id": "kayu_oak",
+  "name": "Kayu oak terang",
+  "category": "kayu",
+  "uses": [
+   "furniture",
+   "floor",
+   "wall"
+  ],
+  "color": "#c49a6c",
+  "roughness": 0.55,
+  "metallic": 0,
+  "tile": 1,
+  "pricePerM2": 320000
+ },
+ {
+  "id": "kayu_walnut",
+  "name": "Kayu walnut",
+  "category": "kayu",
+  "uses": [
+   "furniture",
+   "floor",
+   "wall"
+  ],
+  "color": "#5b3a26",
+  "roughness": 0.5,
+  "metallic": 0,
+  "tile": 1,
+  "pricePerM2": 420000
+ },
+ {
+  "id": "kayu_mahoni",
+  "name": "Kayu mahoni",
+  "category": "kayu",
+  "uses": [
+   "furniture",
+   "floor"
+  ],
+  "color": "#6e3220",
+  "roughness": 0.45,
+  "metallic": 0,
+  "tile": 1,
+  "pricePerM2": 380000
+ },
+ {
+  "id": "kayu_pinus",
+  "name": "Kayu pinus",
+  "category": "kayu",
+  "uses": [
+   "furniture",
+   "wall",
+   "ceiling"
+  ],
+  "color": "#d9b583",
+  "roughness": 0.6,
+  "metallic": 0,
+  "tile": 1,
+  "pricePerM2": 180000
+ },
+ {
+  "id": "kayu_putih",
+  "name": "Kayu cat putih",
+  "category": "kayu",
+  "uses": [
+   "furniture",
+   "wall",
+   "ceiling"
+  ],
+  "color": "#ece9e2",
+  "roughness": 0.5,
+  "metallic": 0,
+  "tile": 1,
+  "pricePerM2": 210000
+ },
+ {
+  "id": "parket_jati",
+  "name": "Parket jati",
+  "category": "kayu",
+  "uses": [
+   "floor"
+  ],
+  "color": "#93602f",
+  "roughness": 0.42,
+  "metallic": 0,
+  "tile": 1.2,
+  "pricePerM2": 450000
+ },
+ {
+  "id": "parket_herringbone",
+  "name": "Parket herringbone oak",
+  "category": "kayu",
+  "uses": [
+   "floor"
+  ],
+  "color": "#b98c5a",
+  "roughness": 0.45,
+  "metallic": 0,
+  "tile": 1.2,
+  "pricePerM2": 520000
+ },
+ {
+  "id": "dek_kayu",
+  "name": "Dek kayu ulin",
+  "category": "kayu",
+  "uses": [
+   "floor",
+   "ground"
+  ],
+  "color": "#6b4a35",
+  "roughness": 0.7,
+  "metallic": 0,
+  "tile": 1.2,
+  "pricePerM2": 480000
+ },
+ {
+  "id": "bambu",
+  "name": "Bambu",
+  "category": "kayu",
+  "uses": [
+   "furniture",
+   "wall",
+   "ceiling"
+  ],
+  "color": "#c8a95e",
+  "roughness": 0.5,
+  "metallic": 0,
+  "tile": 1,
+  "pricePerM2": 150000
+ },
+ {
+  "id": "rotan",
+  "name": "Anyaman rotan",
+  "category": "kayu",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#b98d56",
+  "roughness": 0.7,
+  "metallic": 0,
+  "tile": 0.3,
+  "pricePerM2": 260000
+ },
+ {
+  "id": "keramik_putih",
+  "name": "Keramik glasir putih",
+  "category": "keramik",
+  "uses": [
+   "furniture",
+   "wall"
+  ],
+  "color": "#f3f2ee",
+  "roughness": 0.15,
+  "metallic": 0,
+  "tile": 1,
+  "pricePerM2": 120000
+ },
+ {
+  "id": "ubin_putih_60",
+  "name": "Ubin putih 60x60",
+  "category": "keramik",
+  "uses": [
+   "floor",
+   "wall"
+  ],
+  "color": "#e9e6df",
+  "roughness": 0.2,
+  "metallic": 0,
+  "tile": 1.2,
+  "pricePerM2": 165000
+ },
+ {
+  "id": "ubin_abu_60",
+  "name": "Ubin abu 60x60",
+  "category": "keramik",
+  "uses": [
+   "floor",
+   "wall"
+  ],
+  "color": "#9b9a96",
+  "roughness": 0.35,
+  "metallic": 0,
+  "tile": 1.2,
+  "pricePerM2": 175000
+ },
+ {
+  "id": "ubin_tegel_kunci",
+  "name": "Tegel kunci motif",
+  "category": "keramik",
+  "uses": [
+   "floor"
+  ],
+  "color": "#b9a88f",
+  "roughness": 0.4,
+  "metallic": 0,
+  "tile": 0.8,
+  "pricePerM2": 390000
+ },
+ {
+  "id": "ubin_tegel_merah",
+  "name": "Tegel merah lawas",
+  "category": "keramik",
+  "uses": [
+   "floor"
+  ],
+  "color": "#8d3b2a",
+  "roughness": 0.45,
+  "metallic": 0,
+  "tile": 0.8,
+  "pricePerM2": 140000
+ },
+ {
+  "id": "ubin_metro",
+  "name": "Ubin metro putih",
+  "category": "keramik",
+  "uses": [
+   "wall"
+  ],
+  "color": "#f1f0ec",
+  "roughness": 0.15,
+  "metallic": 0,
+  "tile": 0.6,
+  "pricePerM2": 210000
+ },
+ {
+  "id": "ubin_mosaik_biru",
+  "name": "Mosaik biru",
+  "category": "keramik",
+  "uses": [
+   "wall",
+   "floor"
+  ],
+  "color": "#3f7f92",
+  "roughness": 0.2,
+  "metallic": 0,
+  "tile": 0.6,
+  "pricePerM2": 280000
+ },
+ {
+  "id": "teraso",
+  "name": "Teraso",
+  "category": "keramik",
+  "uses": [
+   "floor",
+   "furniture"
+  ],
+  "color": "#cfc8bd",
+  "roughness": 0.3,
+  "metallic": 0,
+  "tile": 1.2,
+  "pricePerM2": 340000
+ },
+ {
+  "id": "marmer_putih",
+  "name": "Marmer putih",
+  "category": "marmer",
+  "uses": [
+   "floor",
+   "wall",
+   "furniture"
+  ],
+  "color": "#e8e6e3",
+  "roughness": 0.12,
+  "metallic": 0,
+  "tile": 2,
+  "pricePerM2": 950000
+ },
+ {
+  "id": "marmer_hitam",
+  "name": "Marmer hitam",
+  "category": "marmer",
+  "uses": [
+   "floor",
+   "wall",
+   "furniture"
+  ],
+  "color": "#232326",
+  "roughness": 0.12,
+  "metallic": 0,
+  "tile": 2,
+  "pricePerM2": 1100000
+ },
+ {
+  "id": "granit_abu",
+  "name": "Granit abu",
+  "category": "marmer",
+  "uses": [
+   "floor",
+   "furniture"
+  ],
+  "color": "#6f6e6c",
+  "roughness": 0.2,
+  "metallic": 0,
+  "tile": 1,
+  "pricePerM2": 620000
+ },
+ {
+  "id": "beton_ekspos",
+  "name": "Beton ekspos",
+  "category": "beton",
+  "uses": [
+   "wall",
+   "floor",
+   "ceiling",
+   "ground"
+  ],
+  "color": "#98958f",
+  "roughness": 0.8,
+  "metallic": 0,
+  "tile": 2.4,
+  "pricePerM2": 130000
+ },
+ {
+  "id": "beton_halus",
+  "name": "Semen acian",
+  "category": "beton",
+  "uses": [
+   "wall",
+   "floor",
+   "ceiling"
+  ],
+  "color": "#aaa79f",
+  "roughness": 0.65,
+  "metallic": 0,
+  "tile": 2.4,
+  "pricePerM2": 95000
+ },
+ {
+  "id": "aspal",
+  "name": "Aspal jalan",
+  "category": "beton",
+  "uses": [
+   "ground"
+  ],
+  "color": "#3c3c3e",
+  "roughness": 0.92,
+  "metallic": 0,
+  "tile": 3,
+  "pricePerM2": 110000
+ },
+ {
+  "id": "paving",
+  "name": "Paving blok",
+  "category": "beton",
+  "uses": [
+   "ground"
+  ],
+  "color": "#8f8a83",
+  "roughness": 0.85,
+  "metallic": 0,
+  "tile": 1.2,
+  "pricePerM2": 125000
+ },
+ {
+  "id": "bata_merah",
+  "name": "Bata merah ekspos",
+  "category": "bata",
+  "uses": [
+   "wall"
+  ],
+  "color": "#a4523a",
+  "roughness": 0.85,
+  "metallic": 0,
+  "tile": 1.2,
+  "pricePerM2": 155000
+ },
+ {
+  "id": "bata_putih",
+  "name": "Bata cat putih",
+  "category": "bata",
+  "uses": [
+   "wall"
+  ],
+  "color": "#e3dfd6",
+  "roughness": 0.75,
+  "metallic": 0,
+  "tile": 1.2,
+  "pricePerM2": 170000
+ },
+ {
+  "id": "roster_beton",
+  "name": "Beton roster",
+  "category": "bata",
+  "uses": [
+   "wall",
+   "furniture"
+  ],
+  "color": "#b9b2a6",
+  "roughness": 0.85,
+  "metallic": 0,
+  "tile": 1,
+  "pricePerM2": 190000
+ },
+ {
+  "id": "batu_alam",
+  "name": "Batu alam andesit",
+  "category": "batu",
+  "uses": [
+   "wall",
+   "ground",
+   "furniture"
+  ],
+  "color": "#5f605e",
+  "roughness": 0.85,
+  "metallic": 0,
+  "tile": 1.5,
+  "pricePerM2": 280000
+ },
+ {
+  "id": "batu_candi",
+  "name": "Batu candi susun",
+  "category": "batu",
+  "uses": [
+   "wall"
+  ],
+  "color": "#4b4c4c",
+  "roughness": 0.85,
+  "metallic": 0,
+  "tile": 1.2,
+  "pricePerM2": 320000
+ },
+ {
+  "id": "batu_kali",
+  "name": "Batu kali",
+  "category": "batu",
+  "uses": [
+   "wall",
+   "ground"
+  ],
+  "color": "#77726a",
+  "roughness": 0.88,
+  "metallic": 0,
+  "tile": 1.5,
+  "pricePerM2": 210000
+ },
+ {
+  "id": "koral",
+  "name": "Koral sikat",
+  "category": "batu",
+  "uses": [
+   "ground",
+   "floor"
+  ],
+  "color": "#a59c8d",
+  "roughness": 0.85,
+  "metallic": 0,
+  "tile": 0.8,
+  "pricePerM2": 160000
+ },
+ {
+  "id": "kaca_bening",
+  "name": "Kaca bening",
+  "category": "kaca",
+  "uses": [
+   "furniture",
+   "wall"
+  ],
+  "color": "#dcebea",
+  "roughness": 0.05,
+  "metallic": 0,
+  "tile": 1,
+  "pricePerM2": 380000,
+  "opacity": 0.25
+ },
+ {
+  "id": "kaca_buram",
+  "name": "Kaca buram",
+  "category": "kaca",
+  "uses": [
+   "furniture",
+   "wall"
+  ],
+  "color": "#e4eeee",
+  "roughness": 0.45,
+  "metallic": 0,
+  "tile": 1,
+  "pricePerM2": 420000,
+  "opacity": 0.6
+ },
+ {
+  "id": "cermin",
+  "name": "Cermin",
+  "category": "kaca",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#e6ebee",
+  "roughness": 0.03,
+  "metallic": 1,
+  "tile": 1,
+  "pricePerM2": 450000
+ },
+ {
+  "id": "baja_hitam",
+  "name": "Besi hitam",
+  "category": "logam",
+  "uses": [
+   "furniture",
+   "roof"
+  ],
+  "color": "#26272a",
+  "roughness": 0.45,
+  "metallic": 0.8,
+  "tile": 1,
+  "pricePerM2": 300000
+ },
+ {
+  "id": "baja_putih",
+  "name": "Besi cat putih",
+  "category": "logam",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#e8e8e6",
+  "roughness": 0.4,
+  "metallic": 0.1,
+  "tile": 1,
+  "pricePerM2": 290000
+ },
+ {
+  "id": "stainless",
+  "name": "Baja tahan karat",
+  "category": "logam",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#c3c6c9",
+  "roughness": 0.25,
+  "metallic": 1,
+  "tile": 1,
+  "pricePerM2": 520000
+ },
+ {
+  "id": "krom",
+  "name": "Krom",
+  "category": "logam",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#dfe2e5",
+  "roughness": 0.08,
+  "metallic": 1,
+  "tile": 1,
+  "pricePerM2": 600000
+ },
+ {
+  "id": "kuningan",
+  "name": "Kuningan",
+  "category": "logam",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#b98d3e",
+  "roughness": 0.28,
+  "metallic": 1,
+  "tile": 1,
+  "pricePerM2": 750000
+ },
+ {
+  "id": "aluminium",
+  "name": "Aluminium",
+  "category": "logam",
+  "uses": [
+   "furniture",
+   "wall"
+  ],
+  "color": "#a9adb1",
+  "roughness": 0.38,
+  "metallic": 1,
+  "tile": 1,
+  "pricePerM2": 340000
+ },
+ {
+  "id": "wallpaper_batik",
+  "name": "Wallpaper batik kawung",
+  "category": "wallpaper",
+  "uses": [
+   "wall"
+  ],
+  "color": "#c9b48b",
+  "roughness": 0.85,
+  "metallic": 0,
+  "tile": 0.6,
+  "pricePerM2": 185000
+ },
+ {
+  "id": "wallpaper_daun",
+  "name": "Wallpaper daun tropis",
+  "category": "wallpaper",
+  "uses": [
+   "wall"
+  ],
+  "color": "#7f9a7d",
+  "roughness": 0.85,
+  "metallic": 0,
+  "tile": 1.2,
+  "pricePerM2": 195000
+ },
+ {
+  "id": "wallpaper_garis",
+  "name": "Wallpaper garis lembut",
+  "category": "wallpaper",
+  "uses": [
+   "wall"
+  ],
+  "color": "#d8d3c6",
+  "roughness": 0.85,
+  "metallic": 0,
+  "tile": 0.6,
+  "pricePerM2": 150000
+ },
+ {
+  "id": "wallpaper_mega",
+  "name": "Wallpaper mega mendung",
+  "category": "wallpaper",
+  "uses": [
+   "wall"
+  ],
+  "color": "#5f86a3",
+  "roughness": 0.85,
+  "metallic": 0,
+  "tile": 1.2,
+  "pricePerM2": 210000
+ },
+ {
+  "id": "kain_abu",
+  "name": "Kain linen abu",
+  "category": "kain",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#8f9090",
+  "roughness": 0.95,
+  "metallic": 0,
+  "tile": 0.4,
+  "pricePerM2": 120000
+ },
+ {
+  "id": "kain_krem",
+  "name": "Kain linen krem",
+  "category": "kain",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#d9cdb8",
+  "roughness": 0.95,
+  "metallic": 0,
+  "tile": 0.4,
+  "pricePerM2": 120000
+ },
+ {
+  "id": "kain_putih",
+  "name": "Kain katun putih",
+  "category": "kain",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#efece5",
+  "roughness": 0.95,
+  "metallic": 0,
+  "tile": 0.4,
+  "pricePerM2": 110000
+ },
+ {
+  "id": "kain_biru",
+  "name": "Kain biru indigo",
+  "category": "kain",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#33506e",
+  "roughness": 0.95,
+  "metallic": 0,
+  "tile": 0.4,
+  "pricePerM2": 130000
+ },
+ {
+  "id": "kain_hijau",
+  "name": "Kain hijau sage",
+  "category": "kain",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#7d8f74",
+  "roughness": 0.95,
+  "metallic": 0,
+  "tile": 0.4,
+  "pricePerM2": 130000
+ },
+ {
+  "id": "kain_terakota",
+  "name": "Kain terakota",
+  "category": "kain",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#b5644a",
+  "roughness": 0.95,
+  "metallic": 0,
+  "tile": 0.4,
+  "pricePerM2": 130000
+ },
+ {
+  "id": "kain_batik",
+  "name": "Kain batik parang",
+  "category": "kain",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#6d4a2f",
+  "roughness": 0.9,
+  "metallic": 0,
+  "tile": 0.5,
+  "pricePerM2": 240000
+ },
+ {
+  "id": "kulit_coklat",
+  "name": "Kulit coklat",
+  "category": "kain",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#6b4027",
+  "roughness": 0.5,
+  "metallic": 0,
+  "tile": 0.6,
+  "pricePerM2": 480000
+ },
+ {
+  "id": "kulit_hitam",
+  "name": "Kulit hitam",
+  "category": "kain",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#222122",
+  "roughness": 0.45,
+  "metallic": 0,
+  "tile": 0.6,
+  "pricePerM2": 480000
+ },
+ {
+  "id": "cat_putih",
+  "name": "Cat putih tulang",
+  "category": "cat",
+  "uses": [
+   "wall",
+   "ceiling"
+  ],
+  "color": "#f2eee6",
+  "roughness": 0.9,
+  "metallic": 0,
+  "tile": 2,
+  "pricePerM2": 35000
+ },
+ {
+  "id": "cat_krem",
+  "name": "Cat krem",
+  "category": "cat",
+  "uses": [
+   "wall",
+   "ceiling"
+  ],
+  "color": "#e6d8bd",
+  "roughness": 0.9,
+  "metallic": 0,
+  "tile": 2,
+  "pricePerM2": 35000
+ },
+ {
+  "id": "cat_abu",
+  "name": "Cat abu muda",
+  "category": "cat",
+  "uses": [
+   "wall",
+   "ceiling"
+  ],
+  "color": "#c2c3c1",
+  "roughness": 0.9,
+  "metallic": 0,
+  "tile": 2,
+  "pricePerM2": 35000
+ },
+ {
+  "id": "cat_hijau_sage",
+  "name": "Cat hijau sage",
+  "category": "cat",
+  "uses": [
+   "wall"
+  ],
+  "color": "#a9b89f",
+  "roughness": 0.9,
+  "metallic": 0,
+  "tile": 2,
+  "pricePerM2": 38000
+ },
+ {
+  "id": "cat_biru_langit",
+  "name": "Cat biru langit",
+  "category": "cat",
+  "uses": [
+   "wall"
+  ],
+  "color": "#9fbccc",
+  "roughness": 0.9,
+  "metallic": 0,
+  "tile": 2,
+  "pricePerM2": 38000
+ },
+ {
+  "id": "cat_terakota",
+  "name": "Cat terakota",
+  "category": "cat",
+  "uses": [
+   "wall"
+  ],
+  "color": "#c5805f",
+  "roughness": 0.9,
+  "metallic": 0,
+  "tile": 2,
+  "pricePerM2": 38000
+ },
+ {
+  "id": "cat_kuning",
+  "name": "Cat kuning gading",
+  "category": "cat",
+  "uses": [
+   "wall"
+  ],
+  "color": "#ecd28f",
+  "roughness": 0.9,
+  "metallic": 0,
+  "tile": 2,
+  "pricePerM2": 36000
+ },
+ {
+  "id": "cat_arang",
+  "name": "Cat arang",
+  "category": "cat",
+  "uses": [
+   "wall"
+  ],
+  "color": "#45474a",
+  "roughness": 0.9,
+  "metallic": 0,
+  "tile": 2,
+  "pricePerM2": 38000
+ },
+ {
+  "id": "plafon_gypsum",
+  "name": "Plafon gypsum",
+  "category": "cat",
+  "uses": [
+   "ceiling"
+  ],
+  "color": "#f6f4ef",
+  "roughness": 0.95,
+  "metallic": 0,
+  "tile": 2,
+  "pricePerM2": 85000
+ },
+ {
+  "id": "genteng_tanah",
+  "name": "Genteng tanah liat",
+  "category": "atap",
+  "uses": [
+   "roof"
+  ],
+  "color": "#a5553a",
+  "roughness": 0.85,
+  "metallic": 0,
+  "tile": 1.2,
+  "pricePerM2": 145000
+ },
+ {
+  "id": "genteng_beton",
+  "name": "Genteng beton abu",
+  "category": "atap",
+  "uses": [
+   "roof"
+  ],
+  "color": "#5c5e60",
+  "roughness": 0.85,
+  "metallic": 0,
+  "tile": 1.2,
+  "pricePerM2": 165000
+ },
+ {
+  "id": "atap_spandek",
+  "name": "Atap spandek",
+  "category": "atap",
+  "uses": [
+   "roof"
+  ],
+  "color": "#7d8a92",
+  "roughness": 0.4,
+  "metallic": 0.7,
+  "tile": 1,
+  "pricePerM2": 110000
+ },
+ {
+  "id": "atap_sirap",
+  "name": "Atap sirap ulin",
+  "category": "atap",
+  "uses": [
+   "roof"
+  ],
+  "color": "#5a4636",
+  "roughness": 0.9,
+  "metallic": 0,
+  "tile": 1,
+  "pricePerM2": 390000
+ },
+ {
+  "id": "rumput",
+  "name": "Rumput gajah mini",
+  "category": "tanah",
+  "uses": [
+   "ground"
+  ],
+  "color": "#5f8a3c",
+  "roughness": 0.98,
+  "metallic": 0,
+  "tile": 2,
+  "pricePerM2": 45000
+ },
+ {
+  "id": "tanah",
+  "name": "Tanah kebun",
+  "category": "tanah",
+  "uses": [
+   "ground"
+  ],
+  "color": "#6b4e37",
+  "roughness": 0.98,
+  "metallic": 0,
+  "tile": 2,
+  "pricePerM2": 20000
+ },
+ {
+  "id": "pasir",
+  "name": "Pasir",
+  "category": "tanah",
+  "uses": [
+   "ground"
+  ],
+  "color": "#cbb48a",
+  "roughness": 0.98,
+  "metallic": 0,
+  "tile": 2,
+  "pricePerM2": 30000
+ },
+ {
+  "id": "daun_hijau",
+  "name": "Daun hijau",
+  "category": "tanah",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#4c7d36",
+  "roughness": 0.65,
+  "metallic": 0,
+  "tile": 0.5,
+  "pricePerM2": 0
+ },
+ {
+  "id": "daun_tua",
+  "name": "Daun hijau tua",
+  "category": "tanah",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#2f5a2c",
+  "roughness": 0.6,
+  "metallic": 0,
+  "tile": 0.5,
+  "pricePerM2": 0
+ },
+ {
+  "id": "daun_muda",
+  "name": "Daun hijau muda",
+  "category": "tanah",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#86a93f",
+  "roughness": 0.65,
+  "metallic": 0,
+  "tile": 0.5,
+  "pricePerM2": 0
+ },
+ {
+  "id": "kulit_pohon",
+  "name": "Kulit pohon",
+  "category": "tanah",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#6a5441",
+  "roughness": 0.95,
+  "metallic": 0,
+  "tile": 0.6,
+  "pricePerM2": 0
+ },
+ {
+  "id": "bunga_merah",
+  "name": "Kelopak merah",
+  "category": "tanah",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#c6304a",
+  "roughness": 0.7,
+  "metallic": 0,
+  "tile": 0.5,
+  "pricePerM2": 0
+ },
+ {
+  "id": "bunga_kuning",
+  "name": "Kelopak kuning",
+  "category": "tanah",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#e9b93a",
+  "roughness": 0.7,
+  "metallic": 0,
+  "tile": 0.5,
+  "pricePerM2": 0
+ },
+ {
+  "id": "bunga_putih",
+  "name": "Kelopak putih",
+  "category": "tanah",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#f3efe4",
+  "roughness": 0.7,
+  "metallic": 0,
+  "tile": 0.5,
+  "pricePerM2": 0
+ },
+ {
+  "id": "air",
+  "name": "Air",
+  "category": "lain",
+  "uses": [
+   "ground"
+  ],
+  "color": "#4f93a0",
+  "roughness": 0.06,
+  "metallic": 0,
+  "tile": 2,
+  "pricePerM2": 0,
+  "opacity": 0.72
+ },
+ {
+  "id": "plastik_putih",
+  "name": "Plastik putih",
+  "category": "plastik",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#ecebe7",
+  "roughness": 0.4,
+  "metallic": 0,
+  "tile": 1,
+  "pricePerM2": 60000
+ },
+ {
+  "id": "plastik_hitam",
+  "name": "Plastik hitam",
+  "category": "plastik",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#1e1f21",
+  "roughness": 0.4,
+  "metallic": 0,
+  "tile": 1,
+  "pricePerM2": 60000
+ },
+ {
+  "id": "plastik_merah",
+  "name": "Plastik merah",
+  "category": "plastik",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#c0392f",
+  "roughness": 0.4,
+  "metallic": 0,
+  "tile": 1,
+  "pricePerM2": 60000
+ },
+ {
+  "id": "plastik_biru",
+  "name": "Plastik biru",
+  "category": "plastik",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#2f6fa8",
+  "roughness": 0.4,
+  "metallic": 0,
+  "tile": 1,
+  "pricePerM2": 60000
+ },
+ {
+  "id": "plastik_hijau",
+  "name": "Plastik hijau",
+  "category": "plastik",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#3f8f5a",
+  "roughness": 0.4,
+  "metallic": 0,
+  "tile": 1,
+  "pricePerM2": 60000
+ },
+ {
+  "id": "karet_hitam",
+  "name": "Karet hitam",
+  "category": "plastik",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#19191a",
+  "roughness": 0.85,
+  "metallic": 0,
+  "tile": 1,
+  "pricePerM2": 70000
+ },
+ {
+  "id": "layar",
+  "name": "Layar elektronik",
+  "category": "lain",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#0d1014",
+  "roughness": 0.1,
+  "metallic": 0,
+  "tile": 1,
+  "pricePerM2": 0,
+  "emissive": "#10202c"
+ },
+ {
+  "id": "lampu_hangat",
+  "name": "Lampu hangat",
+  "category": "lain",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#ffe2b0",
+  "roughness": 0.4,
+  "metallic": 0,
+  "tile": 1,
+  "pricePerM2": 0,
+  "emissive": "#ffcf8a"
+ },
+ {
+  "id": "lampu_putih",
+  "name": "Lampu putih",
+  "category": "lain",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#f6faff",
+  "roughness": 0.4,
+  "metallic": 0,
+  "tile": 1,
+  "pricePerM2": 0,
+  "emissive": "#eaf3ff"
+ },
+ {
+  "id": "kertas",
+  "name": "Kertas & buku",
+  "category": "lain",
+  "uses": [
+   "furniture"
+  ],
+  "color": "#e8dfca",
+  "roughness": 0.9,
+  "metallic": 0,
+  "tile": 0.3,
+  "pricePerM2": 0
+ }
+]

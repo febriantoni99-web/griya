@@ -1,0 +1,51 @@
+{
+ "id": "helm_ojek",
+ "name": "Helm Ojek",
+ "pack": "wearable",
+ "category": "kepala",
+ "placement": "ground",
+ "dims": [
+  0.272,
+  0.2908,
+  0.3075
+ ],
+ "bbox": {
+  "min": [
+   -0.136,
+   -0.2568,
+   -0.1415
+  ],
+  "max": [
+   0.136,
+   0.034,
+   0.166
+  ]
+ },
+ "price": 285000,
+ "styles": [],
+ "tags": [
+  "aksesori"
+ ],
+ "materials": [
+  "plastik_hijau",
+  "kain_abu",
+  "plastik_hitam",
+  "cat_abu",
+  "kulit_hitam",
+  "plastik_putih"
+ ],
+ "colliders": [],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "glb": "/assets/game-glb/wearable/helm_ojek.glb",
+ "thumb": "/assets/thumbnails/wearable/helm_ojek.png",
+ "blend": "/assets/source-blender/wearable/helm_ojek.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 689
+  }
+ ],
+ "version": 1
+}

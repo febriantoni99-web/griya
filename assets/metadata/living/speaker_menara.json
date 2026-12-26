@@ -1,0 +1,108 @@
+{
+ "id": "speaker_menara",
+ "name": "Speaker Menara Walnut",
+ "pack": "living",
+ "category": "elektronik",
+ "placement": "floor",
+ "dims": [
+  0.28,
+  0.965,
+  0.34
+ ],
+ "bbox": {
+  "min": [
+   -0.14,
+   0.0,
+   -0.17
+  ],
+  "max": [
+   0.14,
+   0.965,
+   0.17
+  ]
+ },
+ "price": 2400000,
+ "styles": [
+  "minimalis",
+  "industrial"
+ ],
+ "tags": [
+  "speaker",
+  "musik",
+  "elektronik"
+ ],
+ "materials": [
+  "kayu_walnut",
+  "plastik_hitam",
+  "aluminium",
+  "karet_hitam",
+  "kuningan",
+  "baja_hitam",
+  "stainless",
+  "plastik_merah"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.4825,
+    -0.0
+   ],
+   "size": [
+    0.28,
+    0.965,
+    0.34
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "dengar",
+   "actions": [
+    "relax"
+   ],
+   "pos": [
+    0,
+    0,
+    1.0
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    1.0
+   ]
+  }
+ ],
+ "movingParts": [],
+ "utilities": {
+  "watts": 60
+ },
+ "effects": {
+  "hiburan": 9,
+  "beauty": 4
+ },
+ "clearance": {
+  "front": 0.4
+ },
+ "glb": "/assets/game-glb/living/speaker_menara.glb",
+ "thumb": "/assets/thumbnails/living/speaker_menara.png",
+ "blend": "/assets/source-blender/living/speaker_menara.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 4812
+  },
+  {
+   "level": 1,
+   "tris": 2136
+  },
+  {
+   "level": 2,
+   "tris": 744
+  }
+ ],
+ "version": 1
+}

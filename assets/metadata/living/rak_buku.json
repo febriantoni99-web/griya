@@ -1,0 +1,143 @@
+{
+ "id": "rak_buku",
+ "name": "Rak Buku Berisi",
+ "pack": "living",
+ "category": "rak",
+ "placement": "floor",
+ "dims": [
+  0.9,
+  1.82,
+  0.3
+ ],
+ "bbox": {
+  "min": [
+   -0.45,
+   0.0,
+   -0.15
+  ],
+  "max": [
+   0.45,
+   1.82,
+   0.15
+  ]
+ },
+ "price": 1950000,
+ "styles": [
+  "scandinavian",
+  "minimalis",
+  "klasik"
+ ],
+ "tags": [
+  "rak",
+  "buku",
+  "penyimpanan",
+  "kayu"
+ ],
+ "materials": [
+  "kayu_walnut",
+  "rotan",
+  "kain_krem",
+  "plastik_merah",
+  "kertas",
+  "kain_hijau",
+  "cat_arang",
+  "kulit_coklat",
+  "plastik_biru",
+  "kuningan",
+  "cat_terakota",
+  "kain_terakota",
+  "kain_biru",
+  "kulit_hitam",
+  "plastik_hijau",
+  "cat_kuning",
+  "keramik_putih",
+  "daun_hijau",
+  "daun_muda"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.91,
+    -0.0
+   ],
+   "size": [
+    0.9,
+    1.82,
+    0.3
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "belakang",
+   "type": "wall-back",
+   "pos": [
+    0,
+    0,
+    -0.15
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "baca",
+   "actions": [
+    "read"
+   ],
+   "pos": [
+    0,
+    0,
+    0.57
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    0,
+    0,
+    0.57
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "hiburan": 8,
+  "comfort": 1,
+  "beauty": 6
+ },
+ "clearance": {
+  "front": 0.55
+ },
+ "glb": "/assets/game-glb/living/rak_buku.glb",
+ "thumb": "/assets/thumbnails/living/rak_buku.png",
+ "blend": "/assets/source-blender/living/rak_buku.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 11836
+  },
+  {
+   "level": 1,
+   "tris": 6904
+  },
+  {
+   "level": 2,
+   "tris": 1456
+  }
+ ],
+ "version": 1,
+ "surfaces": [
+  [
+   -0.42,
+   -0.12,
+   0.42,
+   0.13,
+   1.808
+  ]
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "id": "bangku_rias",
+ "name": "Bangku Rias Bulat Berumbai",
+ "pack": "bedroom",
+ "category": "kursi",
+ "placement": "floor",
+ "dims": [
+  0.427,
+  0.4621,
+  0.427
+ ],
+ "bbox": {
+  "min": [
+   -0.2135,
+   -0.0011,
+   -0.2135
+  ],
+  "max": [
+   0.2135,
+   0.461,
+   0.2135
+  ]
+ },
+ "price": 585000,
+ "styles": [
+  "klasik",
+  "scandinavian"
+ ],
+ "tags": [
+  "duduk",
+  "rias"
+ ],
+ "materials": [
+  "kain_terakota",
+  "kuningan",
+  "kain_krem",
+  "kayu_walnut"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.225,
+    -0.0
+   ],
+   "size": [
+    0.4,
+    0.45,
+    0.4
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [
+  {
+   "id": "duduk",
+   "actions": [
+    "sit"
+   ],
+   "pos": [
+    0,
+    0.455,
+    0
+   ],
+   "facing": 0.0,
+   "pose": "sit",
+   "approach": [
+    0,
+    0,
+    0.5
+   ]
+  }
+ ],
+ "movingParts": [],
+ "effects": {
+  "kenyamanan": 9,
+  "comfort": 3,
+  "beauty": 4
+ },
+ "glb": "/assets/game-glb/bedroom/bangku_rias.glb",
+ "thumb": "/assets/thumbnails/bedroom/bangku_rias.png",
+ "blend": "/assets/source-blender/bedroom/bangku_rias.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2904
+  },
+  {
+   "level": 1,
+   "tris": 1186
+  },
+  {
+   "level": 2,
+   "tris": 974
+  }
+ ],
+ "version": 1
+}

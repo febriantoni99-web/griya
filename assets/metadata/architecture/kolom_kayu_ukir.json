@@ -1,0 +1,77 @@
+{
+ "id": "kolom_kayu_ukir",
+ "name": "Kolom Kayu Ukir Pendapa",
+ "pack": "architecture",
+ "category": "kolom",
+ "placement": "floor",
+ "dims": [
+  0.36,
+  3.0,
+  0.36
+ ],
+ "bbox": {
+  "min": [
+   -0.18,
+   0.0,
+   -0.18
+  ],
+  "max": [
+   0.18,
+   3.0,
+   0.18
+  ]
+ },
+ "price": 3800000,
+ "styles": [
+  "klasik",
+  "tropis"
+ ],
+ "tags": [
+  "kolom",
+  "kayu",
+  "ukir",
+  "pendapa"
+ ],
+ "materials": [
+  "granit_abu",
+  "kayu_jati"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    1.5,
+    -0.0
+   ],
+   "size": [
+    0.32,
+    3.0,
+    0.32
+   ]
+  }
+ ],
+ "snapPoints": [],
+ "interactionPoints": [],
+ "movingParts": [],
+ "effects": {
+  "beauty": 8
+ },
+ "glb": "/assets/game-glb/architecture/kolom_kayu_ukir.glb",
+ "thumb": "/assets/thumbnails/architecture/kolom_kayu_ukir.png",
+ "blend": "/assets/source-blender/architecture/kolom_kayu_ukir.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2552
+  },
+  {
+   "level": 1,
+   "tris": 1058
+  },
+  {
+   "level": 2,
+   "tris": 502
+  }
+ ],
+ "version": 1
+}

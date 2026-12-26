@@ -1,0 +1,126 @@
+{
+ "id": "bak_cuci_luar",
+ "name": "Bak Cuci Tangan Luar",
+ "pack": "outdoor",
+ "category": "wastafel_luar",
+ "placement": "ground",
+ "dims": [
+  1.235,
+  1.195,
+  0.575
+ ],
+ "bbox": {
+  "min": [
+   -0.48,
+   0.0,
+   -0.295
+  ],
+  "max": [
+   0.755,
+   1.195,
+   0.28
+  ]
+ },
+ "price": 1250000,
+ "styles": [
+  "kampung",
+  "tropis"
+ ],
+ "tags": [
+  "cuci",
+  "taman"
+ ],
+ "materials": [
+  "bata_merah",
+  "beton_halus",
+  "teraso",
+  "stainless",
+  "kuningan",
+  "keramik_putih",
+  "kain_hijau",
+  "plastik_biru",
+  "air",
+  "plastik_merah"
+ ],
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    0.55,
+    -0.0
+   ],
+   "size": [
+    0.92,
+    1.1,
+    0.56
+   ]
+  }
+ ],
+ "snapPoints": [
+  {
+   "id": "air",
+   "type": "air",
+   "pos": [
+    -0.1,
+    1.0,
+    -0.28
+   ],
+   "dir": [
+    0,
+    0,
+    -1
+   ]
+  }
+ ],
+ "interactionPoints": [
+  {
+   "id": "cuci",
+   "actions": [
+    "wash_hands",
+    "wash_dishes"
+   ],
+   "pos": [
+    -0.1,
+    0,
+    0.55
+   ],
+   "facing": 3.1416,
+   "pose": "stand",
+   "approach": [
+    -0.1,
+    0,
+    0.55
+   ]
+  }
+ ],
+ "movingParts": [],
+ "utilities": {
+  "water": true,
+  "drain": true
+ },
+ "effects": {
+  "kebersihan": 5,
+  "beauty": 3
+ },
+ "clearance": {
+  "front": 0.6
+ },
+ "glb": "/assets/game-glb/outdoor/bak_cuci_luar.glb",
+ "thumb": "/assets/thumbnails/outdoor/bak_cuci_luar.png",
+ "blend": "/assets/source-blender/outdoor/bak_cuci_luar.blend",
+ "lods": [
+  {
+   "level": 0,
+   "tris": 2688
+  },
+  {
+   "level": 1,
+   "tris": 1186
+  },
+  {
+   "level": 2,
+   "tris": 458
+  }
+ ],
+ "version": 1
+}
