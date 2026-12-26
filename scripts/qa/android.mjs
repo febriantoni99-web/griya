@@ -32,7 +32,7 @@ async function sambung() {
   await send('Runtime.enable');
   const ev = async (e) => { const r = (await send('Runtime.evaluate', { expression: e, awaitPromise: true, returnByValue: true, userGesture: true })).result; if (r.exceptionDetails) throw new Error(r.exceptionDetails.exception?.description ?? r.exceptionDetails.text); return r.result.value; };
   const until = async (e, ms, w) => { const end = Date.now() + ms; while (Date.now() < end) { if (await ev(e).catch(() => false)) return; await sleep(1000); } throw new Error(`Batas waktu: ${w}`); };
-  await until('!!window.griya&&[...document.querySelectorAll(".mi")].some(e=>e.checkVisibility())', 240000, 'menu utama');
+  await until('!!window.griya&&[...document.querySelectorAll(".mi")].some(e=>e.checkVisibility({visibilityProperty:true}))', 240000, 'menu utama');
   return { ev, until, tutup: () => ws.close(), klik: (t) => ev(`[...document.querySelectorAll('.mi')].find(e=>e.checkVisibility()&&e.textContent.trim().startsWith(${JSON.stringify(t)})).click()`) };
 }
 /** ragam warna gambar yang dibuat mesin sendiri: layar kosong hanya punya segelintir warna */
@@ -40,6 +40,7 @@ const ragam = (p) => p.ev(`(async()=>{const i=new Image();i.src=griya.engine.scr
 try {
   adb('install', '-r', apk); check('APK terpasang', true);
   sh('settings put secure immersive_mode_confirmations confirmed');         // petunjuk layar penuh bawaan Android
+  sh('settings put global hide_error_dialogs 1');                           // kotak galat milik emulator, bukan aplikasi ini
   sh('svc wifi disable'); sh('svc data disable'); await sleep(3000);
   let p = await sambung();
   check('menu utama terbuka', true, await p.ev(`({ua:navigator.userAgent.match(/Android[^;]*|Chrome\\/\\d+/g),layar:[innerWidth,innerHeight,devicePixelRatio],sentuh:document.querySelector('.gr').classList.contains('touch'),huruf:getComputedStyle(document.documentElement).fontSize,gpu:griya.engine.gpu,mutu:griya.engine.quality,online:navigator.onLine})`));
@@ -51,12 +52,15 @@ try {
   let w = await ragam(p); check('rumah 3D tergambar', w > 40, { warna: w, stat: await p.ev('griya.engine.stats()') });
   await p.ev(`griya.setMode('city')`); await sleep(45000); foto('3-kota');
   w = await ragam(p); check('kota 3D tergambar', w > 40, { warna: w });
+  await p.ev(`griya.engine.setQuality('medium')`); await sleep(40000); foto('4-kota-medium');
+  w = await ragam(p); check('mutu Medium juga tergambar', w > 40, { warna: w, stat: await p.ev('griya.engine.stats()') });
+  await p.ev(`griya.engine.setQuality('low')`);
   await p.ev(`(async()=>{griya.sim.setSpeed(0);await griya.save('Uji Android')})()`); check('permainan tersimpan', true);
   writeFileSync('bukti/memori.txt', sh(`dumpsys meminfo ${P} | grep -E "TOTAL|Graphics" || true`));
   p.tutup(); await sleep(1500); sh(`am force-stop ${P}`); await sleep(2000);
   p = await sambung();
   check('simpanan masih ada setelah aplikasi ditutup', (await p.ev(`griya.listSaves().then(l=>l.map(s=>s.name))`)).includes('Uji Android'));
-  foto('4-buka-lagi'); p.tutup();
+  foto('5-buka-lagi'); p.tutup();
 } catch (e) { check('skenario selesai', false, e.message); foto('gagal'); }
 writeFileSync('bukti/konsol.txt', `GALAT\n${errors.join('\n---\n')}\n\nCATATAN\n${logs.join('\n')}`);
 check('tanpa galat', errors.length === 0, errors.slice(0, 4).map((e) => e.slice(0, 700)));
