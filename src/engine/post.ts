@@ -130,7 +130,7 @@ vec3 toSRGB(vec3 c) {
   return mix(1.055 * pow(c, vec3(0.41666)) - 0.055, c * 12.92, vec3(lessThanEqual(c, vec3(0.0031308))));
 }
 // piksel rusak (NaN) dibuang di sini supaya tidak merembet ke tetangganya lewat FXAA
-vec3 colorAt(vec2 uv) { vec3 c = textureLod(tColor, clamp(uv, uTexelC * 0.5, uMaxUv), 0.0).rgb; return any(isnan(c)) ? vec3(0.0) : c; }
+vec3 colorAt(vec2 uv) { return max(textureLod(tColor, clamp(uv, uTexelC * 0.5, uMaxUv), 0.0).rgb, vec3(0.0)); }
 
 #ifdef FXAA
 float lum(vec3 c) { float l = dot(c, vec3(0.299, 0.587, 0.114)) * uExposure; return sqrt(l / (1.0 + l)); }
