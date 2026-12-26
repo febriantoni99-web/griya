@@ -1,9 +1,9 @@
 # Membangun versi web, PC, dan Android dari kode yang sama.
 #   push ke main        -> tes, lalu versi web diterbitkan di GitHub Pages
-#   tag vX.Y.Z atau tombol "Run workflow" -> juga .exe dan .apk; pada tag keduanya dilampirkan ke halaman Releases
+#   tombol "Run workflow" -> juga .exe dan .apk sebagai artifact, untuk dicoba. Berkas di halaman Releases dibuat dan ditandatangani di komputer pemilik.
 name: Kemas Griya
 on:
-  push: { branches: [main], tags: ['v*'] }
+  push: { branches: [main] }
   workflow_dispatch:
 permissions: { contents: read }
 concurrency: { group: '${{ github.workflow }}-${{ github.ref }}', cancel-in-progress: true }
@@ -36,7 +36,7 @@ jobs:
 
   pc:
     needs: web
-    if: startsWith(github.ref, 'refs/tags/') || github.event_name == 'workflow_dispatch'
+    if: github.event_name == 'workflow_dispatch'
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
@@ -54,7 +54,7 @@ jobs:
 
   android:
     needs: web
-    if: startsWith(github.ref, 'refs/tags/') || github.event_name == 'workflow_dispatch'
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -79,14 +79,3 @@ jobs:
       - run: cp mobile/android/app/build/outputs/apk/release/*.apk "Griya-Android.apk"
       - uses: actions/upload-artifact@v4
         with: { name: android, path: Griya-Android.apk, compression-level: 0 }
-
-  rilis:
-    needs: [pc, android]
-    if: startsWith(github.ref, 'refs/tags/')
-    runs-on: ubuntu-latest
-    permissions: { contents: write }
-    steps:
-      - uses: actions/download-artifact@v4
-        with: { path: berkas, pattern: '{pc,android}', merge-multiple: true }
-      - run: gh release create "$GITHUB_REF_NAME" berkas/* --title "Griya $GITHUB_REF_NAME" --generate-notes || gh release upload "$GITHUB_REF_NAME" berkas/* --clobber
-        env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }

@@ -4,11 +4,12 @@ Ketiga versi memakai isi yang sama: folder `dist/` hasil `npm run build`.
 
 ## Lewat GitHub
 
-`.github/workflows/kemas.yml` mengerjakan semuanya di server GitHub:
+`.github/workflows/kemas.yml` berjalan di server GitHub:
 
 - setiap unggahan ke `main` menjalankan tes lalu memperbarui versi web di GitHub Pages;
-- setiap tag `v*` juga membuat `.exe` dan `.apk`, lalu melampirkannya ke halaman Releases;
-- tombol **Run workflow** di tab Actions membuat keduanya tanpa rilis.
+- tombol **Run workflow** di tab Actions juga membuat `.exe` dan `.apk` percobaan sebagai artifact.
+
+Berkas di halaman Releases dibuat di komputer pemilik dengan perintah di bawah, supaya APK selalu memakai kunci tanda tangan yang sama.
 
 ## PC Windows
 

@@ -1,0 +1,12 @@
+{
+  "appId": "id.griya.game",
+  "appName": "Griya",
+  "webDir": "../dist",
+  "backgroundColor": "#24352c",
+  "android": {
+    "allowMixedContent": true
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
