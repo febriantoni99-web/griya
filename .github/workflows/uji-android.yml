@@ -5,12 +5,13 @@ on:
   workflow_dispatch:
     inputs:
       run: { description: 'Nomor run Kemas Griya', required: true }
+      diagnosis: { description: 'Hanya diagnosis gambar', type: boolean, default: false }
 permissions: { contents: read, actions: read }
 jobs:
   emulator:
     runs-on: ubuntu-latest
     timeout-minutes: 40
-    env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}', RUN: '${{ inputs.run }}' }
+    env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}', RUN: '${{ inputs.run }}', DIAGNOSIS: '${{ inputs.diagnosis }}' }
     steps:
       - uses: actions/checkout@v4
         with: { sparse-checkout: scripts/qa }

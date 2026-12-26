@@ -3,6 +3,7 @@
 //   node scripts/qa/android.mjs <griya-debug.apk>        hasil di bukti/
 import { execFileSync } from 'node:child_process';
 import { mkdirSync, writeFileSync } from 'node:fs';
+import { diagnosis } from './android-gambar.mjs';
 
 const apk = process.argv[2], P = 'id.griya.game', sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const adb = (...a) => execFileSync('adb', a, { maxBuffer: 1e8 }), sh = (c) => adb('shell', c).toString().trim();
@@ -50,6 +51,7 @@ try {
   await p.klik('Rumah demo'); await p.until('!document.querySelector(".screen:not([hidden])")', 300000, 'rumah demo terbuka'); await sleep(30000);
   foto('2-hidup');
   let w = await ragam(p); check('rumah 3D tergambar', w > 40, { warna: w, stat: await p.ev('griya.engine.stats()') });
+  if (process.env.DIAGNOSIS === 'true') { await diagnosis(p, foto, sleep, (n, t) => writeFileSync(`bukti/${n}`, t)); throw new Error('diagnosis selesai'); }
   await p.ev(`griya.setMode('city')`); await sleep(45000); foto('3-kota');
   w = await ragam(p); check('kota 3D tergambar', w > 40, { warna: w });
   await p.ev(`griya.engine.setQuality('medium')`); await sleep(40000); foto('4-kota-medium');
