@@ -18,7 +18,7 @@ Kota tetap berjalan selama kamu membangun atau menjalani rumah. Main bersama dal
 |---|---|---|
 | Web | <https://febriantoni99-web.github.io/griya/> | Perlu saat pertama dibuka. Di **Pengaturan** ada tombol untuk menyimpan seluruh game (± 250 MB) supaya bisa dibuka tanpa internet |
 | PC Windows | `Griya-Pasang-*.exe` (dipasang) atau `Griya-Portabel-*.exe` (langsung jalan) di halaman [Releases](https://github.com/febriantoni99-web/griya/releases) | Tidak perlu |
-| Android | `Griya-Android.apk` di halaman [Releases](https://github.com/febriantoni99-web/griya/releases) | Tidak perlu |
+| Android | `Griya-Android-*.apk` di halaman [Releases](https://github.com/febriantoni99-web/griya/releases) | Tidak perlu |
 
 Simpanan setiap pemain berada di perangkatnya sendiri dan tidak dikirim ke mana pun. Untuk memindahkannya ke perangkat lain, pakai **Ekspor simpanan** lalu **Impor simpanan** di menu.
 
