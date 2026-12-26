@@ -1,24 +1,32 @@
-// Diagnosis gambar di Android: apa yang membuat piksel hitam atau NaN pada tiap mutu. Dijalankan uji-android.yml bila `diagnosis` dicentang.
-// Dipanggil dari android.mjs dengan halaman yang sudah terhubung.
-export async function diagnosis(p, foto, sleep, tulis) {
-  const out = [], catat = (n, v) => { out.push(`${n}: ${typeof v === 'string' ? v : JSON.stringify(v)}`); console.log('DIAG', n, typeof v === 'string' ? v : JSON.stringify(v)); };
-  await p.ev(`(()=>{const e=griya.engine,r=e.renderer,gl=r.getContext();
-    window.__R=(jenis,ubah)=>{ // render adegan apa adanya ke target setengah presisi, hitung piksel hitam, NaN, dan tak hingga
-      const T=r.constructor,W=96,H=54,C=e.scene.constructor;const rt=new window.__RT(W,H,{type:jenis});const lama=r.getRenderTarget();ubah?.();r.setRenderTarget(rt);r.clear();r.render(e.scene,e.camera);
-      const f=jenis===1016,b=f?new Uint16Array(W*H*4):new Uint8Array(W*H*4);r.readRenderTargetPixels(rt,0,0,W,H,b);const g=gl.getError();r.setRenderTarget(lama);rt.dispose();
-      let hitam=0,nan=0,inf=0;const s=new Set();for(let i=0;i<b.length;i+=4){if(f){let bad=0;for(let k=0;k<3;k++){const h=b[i+k];if((h&0x7c00)===0x7c00){if(h&0x3ff)bad=2;else bad=Math.max(bad,1)}}if(bad===2)nan++;else if(bad)inf++;if(!b[i]&&!b[i+1]&&!b[i+2])hitam++;s.add((b[i]>>7)+','+(b[i+1]>>7)+','+(b[i+2]>>7))}else{if(b[i]+b[i+1]+b[i+2]<6)hitam++;s.add((b[i]>>4)+','+(b[i+1]>>4)+','+(b[i+2]>>4))}}
-      return {total:W*H,hitam,nan,inf,warna:s.size,gl:g}};
-    let q=null;e.scene.traverse(o=>{if(!q&&o.isLight&&o.shadow?.map)q=o.shadow.map.constructor});window.__RT=q??e.scene.environment?.constructor;return !!q})()`);
-  catat('kemampuan', await p.ev(`(()=>{const r=griya.engine.renderer,g=r.getContext(),s=(f)=>[...(g.getInternalformatParameter(g.RENDERBUFFER,f,g.SAMPLES)??[])];return {versi:g.getParameter(g.VERSION),presisi:r.capabilities.precision,tekstur:g.getParameter(g.MAX_TEXTURE_SIZE),unit:g.getParameter(g.MAX_TEXTURE_IMAGE_UNITS),varying:g.getParameter(g.MAX_VARYING_VECTORS),r11f:s(g.R11F_G11F_B10F),rgba16f:s(g.RGBA16F),ext:g.getSupportedExtensions().filter(x=>/color_buffer|float|multi_draw|clip/.test(x))}})()`));
-  const uji = async (nama, jenis, ubah = '', balik = '') => { try { catat(nama, await p.ev(`(()=>{const e=griya.engine,s=e.scene;${ubah};const h=__R(${jenis});${balik};return h})()`)); } catch (e) { catat(nama, `galat ${e.message}`); } };
-  for (const m of ['awal', 'medium', 'low']) {
-    if (m !== 'awal') { await p.ev(`griya.engine.setQuality('${m}')`); await sleep(15000); }
-    foto(`diag-${m}`);
-    await uji(`${m} 16f`, 1016); await uji(`${m} 8 bit`, 1009);
-    await uji(`${m} tanpa lingkungan`, 1016, 'const v=s.environment;s.environment=null', 's.environment=v');
-    await uji(`${m} tanpa bayangan`, 1016, 'const l=[];s.traverse(o=>{if(o.isLight&&o.castShadow){l.push(o);o.castShadow=false}})', 'l.forEach(o=>o.castShadow=true)');
-    await uji(`${m} tanpa kabut`, 1016, 'const f=s.fog;s.fog=null', 's.fog=f');
-    for (const n of await p.ev(`griya.engine.scene.children.map(o=>o.name||o.type)`)) await uji(`${m} hanya ${n}`, 1016, `const l=s.children.filter(o=>(o.name||o.type)!==${JSON.stringify(n)}&&!o.isLight&&o.visible);l.forEach(o=>o.visible=false)`, 'l.forEach(o=>o.visible=true)');
+// Diagnosis gambar di Android: aplikasi dibuka berulang kali; bila dunia 3D rusak, tiap obat dicoba satu per satu untuk mengetahui sebabnya.
+// Dijalankan uji-android.yml bila `diagnosis` dicentang, dipanggil dari android.mjs.
+const UKUR = `(async()=>{const e=griya.engine,r=e.renderer,gl=r.getContext(),lukis=async(u)=>{const i=new Image();i.src=u;await i.decode();const c=document.createElement('canvas');c.width=160;c.height=90;const x=c.getContext('2d');x.drawImage(i,0,0,160,90);const d=x.getImageData(0,0,160,90).data,s=new Set();let t=0;for(let k=0;k<d.length;k+=4){s.add((d[k]>>4)*256+(d[k+1]>>4)*16+(d[k+2]>>4));t+=d[k]+d[k+1]+d[k+2]}return [s.size,Math.round(t/43200)]};
+  const foto=await lukis(e.screenshot(160,90)),kanvas=await new Promise(ok=>requestAnimationFrame(()=>{try{lukis(e.canvas.toDataURL()).then(ok)}catch(q){ok(String(q))}}));
+  let rusak=0,tekstur=0;const lihat=new Set();e.scene.traverse(o=>{for(const m of [].concat(o.material??[]))for(const k of ['map','normalMap','aoMap']){const t=m[k];if(!t||lihat.has(t))continue;lihat.add(t);tekstur++;if(!r.properties.get(t).__webglTexture)rusak++}});
+  const env=e.scene.environment,bay=[];e.scene.traverse(o=>{if(o.isLight&&o.castShadow)bay.push([o.intensity.toFixed(2),!!o.shadow.map,o.shadow.mapSize.x])});
+  return {foto,kanvas,hilang:gl.isContextLost(),galat:gl.getError(),bingkai:r.info.render.frame,program:r.info.programs?.length,tekstur,belumUnggah:rusak,lingkungan:!!env,kuatEnv:+e.scene.environmentIntensity.toFixed(2),bayangan:bay,kamera:e.camera.position.toArray().map(v=>Math.round(v)),lihat:e.view(),ukuran:[e.canvas.width,e.canvas.height],kejadian:window.__kejadian??[]}})()`;
+const OBAT = {
+  'tunggu 30 detik': '0',
+  'unggah ulang tekstur': `(()=>{const l=new Set();griya.engine.scene.traverse(o=>{for(const m of [].concat(o.material??[]))for(const v of Object.values(m))if(v?.isTexture&&v.image&&!v.isRenderTargetTexture&&!l.has(v)){l.add(v);v.needsUpdate=true}});return l.size})()`,
+  'susun ulang shader': `(()=>{let n=0;griya.engine.scene.traverse(o=>{for(const m of [].concat(o.material??[])){m.needsUpdate=true;n++}});return n})()`,
+  'buat ulang bayangan': `(()=>{griya.engine.scene.traverse(o=>{if(o.isLight&&o.shadow?.map){o.shadow.map.dispose();o.shadow.map=null}});griya.engine.renderer.shadowMap.needsUpdate=true})()`,
+  'ganti mutu': `griya.engine.setQuality('medium')`,
+};
+export async function diagnosis({ sambung, sh, sleep, foto, tulis }) {
+  const out = [], catat = (n, v) => { out.push(`${n}: ${JSON.stringify(v)}`); console.log('DIAG', n, JSON.stringify(v)); };
+  let diobati = 0;
+  for (let k = 1; k <= 6 && diobati < 2; k++) {
+    sh('am force-stop id.griya.game'); await sleep(2000);
+    const p = await sambung();
+    await p.ev(`(()=>{window.__kejadian=[];const t0=performance.now(),c=griya.engine.canvas,n=(q)=>__kejadian.push([Math.round(performance.now()-t0),q]);for(const q of ['webglcontextlost','webglcontextrestored'])c.addEventListener(q,()=>n(q));new ResizeObserver(()=>n('ukuran '+c.clientWidth+'x'+c.clientHeight)).observe(c)})()`);
+    await p.klik('Rumah demo'); await p.until('!document.querySelector(".screen:not([hidden])")', 300000, 'rumah'); await sleep(25000);
+    let u = await p.ev(UKUR); catat(`buka ${k}`, u); foto(`diag-${k}`);
+    if (u.foto[0] < 150 || u.kanvas[0] < 60) {
+      diobati++;
+      for (const [nama, js] of Object.entries(OBAT)) { await p.ev(js); await sleep(nama.startsWith('tunggu') ? 30000 : 12000); u = await p.ev(UKUR); catat(`buka ${k} sesudah ${nama}`, { foto: u.foto, kanvas: u.kanvas, galat: u.galat, kamera: u.kamera }); if (u.foto[0] > 200) break; }
+      foto(`diag-${k}-sesudah`);
+    }
+    p.tutup();
   }
   tulis('diagnosis.txt', out.join('\n'));
 }

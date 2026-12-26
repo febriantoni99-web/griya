@@ -43,6 +43,7 @@ try {
   sh('settings put secure immersive_mode_confirmations confirmed');         // petunjuk layar penuh bawaan Android
   sh('settings put global hide_error_dialogs 1');                           // kotak galat milik emulator, bukan aplikasi ini
   sh('svc wifi disable'); sh('svc data disable'); await sleep(3000);
+  if (process.env.DIAGNOSIS === 'true') { await diagnosis({ sambung, sh, sleep, foto, tulis: (n, t) => writeFileSync(`bukti/${n}`, t) }); throw new Error('diagnosis selesai'); }
   let p = await sambung();
   check('menu utama terbuka', true, await p.ev(`({ua:navigator.userAgent.match(/Android[^;]*|Chrome\\/\\d+/g),layar:[innerWidth,innerHeight,devicePixelRatio],sentuh:document.querySelector('.gr').classList.contains('touch'),huruf:getComputedStyle(document.documentElement).fontSize,gpu:griya.engine.gpu,mutu:griya.engine.quality,online:navigator.onLine})`));
   check('antarmuka sentuh dipakai', await p.ev(`document.querySelector('.gr').classList.contains('touch')`));
@@ -50,12 +51,11 @@ try {
   foto('1-menu');
   await p.klik('Rumah demo'); await p.until('!document.querySelector(".screen:not([hidden])")', 300000, 'rumah demo terbuka'); await sleep(30000);
   foto('2-hidup');
-  let w = await ragam(p); check('rumah 3D tergambar', w > 40, { warna: w, stat: await p.ev('griya.engine.stats()') });
-  if (process.env.DIAGNOSIS === 'true') { await diagnosis(p, foto, sleep, (n, t) => writeFileSync(`bukti/${n}`, t)); throw new Error('diagnosis selesai'); }
+  let w = await ragam(p); check('rumah 3D tergambar', w > 200, { warna: w, stat: await p.ev('griya.engine.stats()') });
   await p.ev(`griya.setMode('city')`); await sleep(45000); foto('3-kota');
-  w = await ragam(p); check('kota 3D tergambar', w > 40, { warna: w });
+  w = await ragam(p); check('kota 3D tergambar', w > 150, { warna: w });
   await p.ev(`griya.engine.setQuality('medium')`); await sleep(40000); foto('4-kota-medium');
-  w = await ragam(p); check('mutu Medium juga tergambar', w > 40, { warna: w, stat: await p.ev('griya.engine.stats()') });
+  w = await ragam(p); check('mutu Medium juga tergambar', w > 150, { warna: w, stat: await p.ev('griya.engine.stats()') });
   await p.ev(`griya.engine.setQuality('low')`);
   await p.ev(`(async()=>{griya.sim.setSpeed(0);await griya.save('Uji Android')})()`); check('permainan tersimpan', true);
   writeFileSync('bukti/memori.txt', sh(`dumpsys meminfo ${P} | grep -E "TOTAL|Graphics" || true`));
