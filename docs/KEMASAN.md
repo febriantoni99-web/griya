@@ -31,7 +31,7 @@ Berkas `.exe` ini belum ditandatangani dengan sertifikat berbayar, jadi Windows 
 
 ## Android
 
-Butuh JDK 21 dan Android SDK (`ANDROID_HOME`).
+Butuh Node.js 24, JDK 21, dan Android SDK (`ANDROID_HOME`: platform 37, build-tools 37). Di Windows, taruh proyeknya di folder beralamat pendek; Gradle gagal pada alamat lebih dari 260 huruf.
 
 ```powershell
 npm --prefix mobile ci

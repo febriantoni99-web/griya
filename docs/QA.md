@@ -19,6 +19,17 @@ Uji browser memakai build produksi di Edge tanpa jendela, GTX 1050.
 
 `kota`, `kota-ui-asli`, dan `kota-online` dijalankan sebelum kendali sentuh ditambahkan.
 
+### Kemasan
+
+| Uji | Hasil |
+|---|---|
+| `scripts/qa/pc.mjs` pada `Griya.exe` terpasang: buka, kota contoh, simpan, tutup, lanjutkan, tanpa permintaan internet | 8 dari 8 |
+| `scripts/qa/pc.mjs` pada versi portabel | Semua langkah permainan lulus; perlu 47 detik untuk terbuka karena mengekstrak isinya lebih dulu |
+| `scripts/qa/luring.mjs`: simpan 1.910 berkas, matikan server, buka lagi, jalankan kota contoh | 6 dari 6 |
+| `scripts/qa/luring.mjs --terbit` pada alamat GitHub Pages | 4 dari 4 |
+
+Bug yang ditemukan: pekerja luring memindai seluruh simpanan untuk tiap permintaan, sehingga kota contoh tidak selesai dimuat tanpa internet; diperbaiki di `web/sw.js`.
+
 Gambar: [stasiun](qa/rel-1-stasiun.jpg), [perlintasan](qa/rel-2-perlintasan.jpg), [MRT](qa/rel-3-mrt.jpg), [halte](qa/rel-4-halte.jpg), [malam](qa/rel-5-malam.jpg), [alat](qa/rel-6-alat.jpg), [ponsel: kota](qa/sentuh-4-alat.jpg), [ponsel: bangun](qa/sentuh-6-bangun.jpg).
 
 | Bug yang ditemukan saat uji | Perbaikan |
