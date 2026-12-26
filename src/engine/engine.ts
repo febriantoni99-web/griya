@@ -49,10 +49,13 @@ export function createEngine(canvas: HTMLCanvasElement): GriyaEngine {
   const gl = renderer.getContext() as WebGL2RenderingContext;
   const gpu = gpuName(gl);
   const nav = navigator as Navigator & { deviceMemory?: number };
+  const phone = isPhone();
   let quality: Quality = detectQuality(gpu, {
-    memoryGB: nav.deviceMemory, cores: nav.hardwareConcurrency, mobile: isPhone(),
+    memoryGB: nav.deviceMemory, cores: nav.hardwareConcurrency, mobile: phone,
   });
-  let settings = QUALITY[quality];
+  // GPU ponsel bekerja per ubin: MSAA hampir gratis di sana, sedangkan jalur tanpa MSAA terbukti menghitamkan tanah dan langit di Android
+  const settingsOf = (q: Quality): QualitySettings => (phone && QUALITY[q].samples === 0 ? { ...QUALITY[q], samples: 4 } : QUALITY[q]);
+  let settings = settingsOf(quality);
 
   const scene = new THREE.Scene();
   scene.name = 'griya';
@@ -88,7 +91,7 @@ export function createEngine(canvas: HTMLCanvasElement): GriyaEngine {
   let resized = true;
 
   function applyQuality(): void {
-    settings = QUALITY[quality];
+    settings = settingsOf(quality);
     THREE.Texture.DEFAULT_ANISOTROPY = Math.min(settings.anisotropy, renderer.capabilities.getMaxAnisotropy());
     post.setQuality(settings);
     weather.setDrops(settings.rainDrops);
