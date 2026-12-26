@@ -30,8 +30,9 @@ try {
   await run(9333, async (p) => {
     check('menu utama terbuka', true, { detik: Math.round(p.detik) });
     check('dijalankan sebagai aplikasi', await p.ev(`location.href`) === 'griya://game/index.html');
-    await p.ev(`document.querySelector('.mi.first')?.click();[...document.querySelectorAll('.mi')].find(e=>e.textContent.includes('Rumah demo')).click()`); await sleep(1200);
-    await p.ev(`(async()=>{const s=await (await fetch('assets/saves/kota-4.json')).json();document.querySelector('.phead button')?.click();griya.city.open(s,griya.store.doc.lot,s.name);griya.setMode('city');await griya.city.view.settled()})()`); await sleep(4000);
+    const pilih = (teks) => p.ev(`[...document.querySelectorAll('.mi')].find(e=>e.checkVisibility()&&e.textContent.trim().startsWith(${JSON.stringify(teks)})).click()`);
+    await pilih('Kota contoh'); await sleep(900); await pilih('Metropolitan');
+    await p.until('!document.querySelector(".screen:not([hidden])")', 120000, 'kota contoh terbuka'); await sleep(5000);
     const g = await p.ev(`({mode:griya.mode,warga:griya.city.sim.state.citizens.size,gpu:griya.engine.gpu,kereta:griya.city.view.stats()})`);
     check('kota contoh dengan kereta berjalan', g.mode === 'city' && g.warga > 1000, g);
     hash = await p.ev(`(async()=>{griya.sim.setSpeed(0);await griya.save('Uji PC');return griya.city.sim.hash()})()`);

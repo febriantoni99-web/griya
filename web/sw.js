@@ -7,7 +7,8 @@ self.addEventListener('fetch', (e) => {
   const u = new URL(e.request.url);
   if (e.request.method !== 'GET' || u.origin !== location.origin || e.request.headers.has('range')) return;
   e.respondWith((async () => {
-    const lemari = await caches.open(LEMARI), ada = await lemari.match(e.request, { ignoreSearch: true });
+    // tanpa ignoreSearch: pilihan itu memindai seluruh lemari untuk tiap permintaan (hampir 2.000 berkas)
+    const lemari = await caches.open(LEMARI), ada = await lemari.match(e.request.mode === 'navigate' ? u.origin + u.pathname : e.request);
     // halaman utama selalu dicoba dari jaringan dulu supaya pembaruan sampai
     if (ada && e.request.mode !== 'navigate') return ada;
     try {
